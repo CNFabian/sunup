@@ -1,0 +1,2385 @@
+[
+ {
+  "id": "mind-1",
+  "topic": "mind",
+  "title": "When what you do clashes with what you believe",
+  "body": [
+   "Cognitive dissonance is the uncomfortable feeling that comes when two things you hold in mind do not fit together, such as a belief and an action. Leon Festinger proposed the idea in the 1950s. His point was that people want to feel consistent inside, so a clash pushes them to fix it. They might change a belief, explain the problem away, or avoid information that makes it worse.",
+   "In a well-known 1959 experiment, Festinger and Carlsmith had students spend an hour on a dull peg-turning task. Each was then asked to tell the next person it was fun. Some were paid $1 for this and some $20. Afterward, the $1 group rated the task more positively than the $20 group did.",
+   "The explanation is about justification. The $20 group had an obvious reason for saying the task was fun. The $1 group did not, so they quietly adjusted their own opinion to match what they had said. The article adds that a rival theory, self-perception, makes the same prediction, but only dissonance theory predicts real psychological distress."
+  ],
+  "takeaway": "When your behavior and your beliefs disagree, you often change the belief to ease the discomfort, especially if you have no other excuse.",
+  "source": {
+   "title": "Cognitive dissonance",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1387338351, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In the 1959 experiment, which group rated the dull task more positively afterward?",
+    "options": [
+     "The group paid $20",
+     "The group paid nothing",
+     "All groups rated it the same",
+     "The group paid $1"
+    ],
+    "answer": 3,
+    "why": "With only $1 as a reason, they changed their own opinion to fit what they had said."
+   },
+   {
+    "q": "What does cognitive dissonance describe?",
+    "options": [
+     "Discomfort when two cognitions conflict",
+     "Forgetting old information",
+     "Choosing the cheapest option",
+     "Learning faster with practice"
+    ],
+    "answer": 0,
+    "why": "It is the discomfort of holding conflicting beliefs, attitudes or actions."
+   },
+   {
+    "q": "Who proposed the theory in the 1950s?",
+    "options": [
+     "Hermann Ebbinghaus",
+     "Leon Festinger",
+     "Daniel Kahneman",
+     "Peter Wason"
+    ],
+    "answer": 1,
+    "why": "Leon Festinger introduced cognitive dissonance theory."
+   }
+  ],
+  "day": 1,
+  "order": 0,
+  "share": true
+ },
+ {
+  "id": "money-1",
+  "topic": "money",
+  "title": "Interest that earns interest",
+  "body": [
+   "Compound interest means interest is figured on your starting amount plus all the interest already added to it. Simple interest skips that second part and only ever counts the starting amount. The same mechanism works on debts too, since unpaid interest on a loan can build up in the same way.",
+   "Take $1,000 earning 5% a year. After one year it is worth $1,050. In year two the 5% is applied to $1,050, not to the original $1,000, so the balance reaches $1,102.50 rather than $1,100. That extra $2.50 is interest earned on interest, and each later year builds on the one before it.",
+   "How often interest is added to the balance also matters, whether yearly, quarterly, monthly or daily. Because of that, many countries require lenders to publish an annual equivalent rate so products can be compared fairly. Not every loan works this way. U.S. mortgages use an amortizing schedule, where interest is paid off as payments are applied instead of being added to the balance. An old shortcut called the Rule of 72, written down in 1494, says dividing 72 by the interest rate estimates the years it takes to double."
+  ],
+  "takeaway": "With compounding, each period's interest is calculated on a bigger balance than the last, so growth builds on itself.",
+  "source": {
+   "title": "Compound interest",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Compound_interest",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1377563152, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does compound interest add that simple interest does not?",
+    "options": [
+     "It counts only the starting amount",
+     "It counts the starting amount plus interest already added",
+     "It charges a fixed fee each year",
+     "It stops growing after one year"
+    ],
+    "answer": 1,
+    "why": "Compound interest is figured on the principal and the interest already accumulated."
+   },
+   {
+    "q": "$1,000 earns 5% a year, compounded yearly. What is it worth after two years?",
+    "options": [
+     "$1,100",
+     "$1,105",
+     "$1,050",
+     "$1,102.50"
+    ],
+    "answer": 3,
+    "why": "Year two's 5% applies to $1,050, giving $1,102.50."
+   },
+   {
+    "q": "According to the Rule of 72, what do you divide 72 by to estimate years to double?",
+    "options": [
+     "The starting amount",
+     "The number of compounding periods",
+     "The interest rate",
+     "The loan term"
+    ],
+    "answer": 2,
+    "why": "Dividing 72 by the interest rate estimates how long an investment takes to double."
+   }
+  ],
+  "day": 1,
+  "order": 1,
+  "share": true
+ },
+ {
+  "id": "science-1",
+  "topic": "science",
+  "title": "The idea that had to wait for a mechanism",
+  "body": [
+   "In 1912 the meteorologist Alfred Wegener described continental drift: the idea that today's continents were once a single landmass that split and moved apart. He pointed to the matching shapes of South America and Africa, to similar rock formations on both sides of the Atlantic, and to the same fossil plants and animals turning up on several southern continents.",
+   "Many geologists still said no. The trouble was less the evidence than the missing force. Nobody could see how continents could plow through the dense rock of the ocean floor. Wegener suggested tidal and centrifugal forces, but these were judged far too small, and he later leaned toward convection currents in the mantle instead.",
+   "The turning point came in the late 1950s and 1960s, when mapping of the ocean floor and magnetic data showed seafloor spreading. By around 1965 drift looked workable, and plate tectonics was laid out in papers from 1965 to 1967. Plates typically move from nothing to about 10 centimetres a year, and at the slow end of the Mid-Atlantic Ridge that is about as fast as fingernails grow. What drives them is still studied, though sinking cold slabs at subduction zones are widely thought to matter most."
+  ],
+  "takeaway": "Wegener's evidence was good, but science accepted drift only once the ocean floor supplied a believable way for continents to move.",
+  "source": {
+   "title": "Plate tectonics",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plate_tectonics",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390066015, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What was the main objection to Wegener's continental drift?",
+    "options": [
+     "The coastlines did not actually match",
+     "No fossils had been found on other continents",
+     "Nobody could explain a force that could move continents",
+     "He had not published his idea in a book"
+    ],
+    "answer": 2,
+    "why": "Critics saw no physically reasonable mechanism, even though the evidence of matching rocks and fossils was strong."
+   },
+   {
+    "q": "What helped turn the tide for the theory in the 1950s and 1960s?",
+    "options": [
+     "Satellite photographs of Earth",
+     "Ocean floor mapping and magnetic data showing seafloor spreading",
+     "The discovery of Pangaea fossils in Europe",
+     "New measurements of the Moon's tides"
+    ],
+    "answer": 1,
+    "why": "Evidence from the ocean floor made drift feasible by about 1965."
+   },
+   {
+    "q": "About how fast do plates move at the Mid-Atlantic Ridge, according to the article?",
+    "options": [
+     "About as fast as fingernails grow",
+     "About as fast as a walking person",
+     "About a metre a year",
+     "Too slowly to ever measure"
+    ],
+    "answer": 0,
+    "why": "The article compares 10 to 40 millimetres a year there to fingernail growth."
+   }
+  ],
+  "day": 1,
+  "order": 2,
+  "share": true
+ },
+ {
+  "id": "history-1",
+  "topic": "history",
+  "title": "The Rosetta Stone: one decree, three scripts",
+  "body": [
+   "The Rosetta Stone is a slab of granodiorite carved with one royal decree written three times. It dates to 196 BC and was issued for the Egyptian king Ptolemy V. The top text is in hieroglyphs, the middle in Demotic (another Egyptian script), and the bottom in Ancient Greek. Scholars could already read Greek, which made the stone a way in. French soldiers found it in July 1799 while repairing a fort near the town of Rosetta, and Britain took it after the French defeat in 1801.",
+   "Reading Egyptian took decades. The first full translation of the Greek came out in 1803. The real breakthrough was that hieroglyphs could spell sounds, not only show ideas. Thomas Young picked out the letters of the Greek name Ptolemaios inside the hieroglyphic text. Then Jean-François Champollion matched the names Ptolemaios and Kleopatra on another monument and built a sound alphabet from them, announcing it in Paris in 1822.",
+   "Even then, confident reading of Egyptian inscriptions took longer. Historians also still argue over how much credit Young deserves next to Champollion. The stone is now known not to be unique, since similar multilingual decrees exist, but its name has become a phrase for any key clue that opens a new field."
+  ],
+  "takeaway": "A single decree in three scripts let scholars use known Greek to crack hieroglyphs, once they realised names in them were spelled by sound.",
+  "source": {
+   "title": "Rosetta Stone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390210511, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Which language on the stone could scholars already read?",
+    "options": [
+     "Latin",
+     "Ancient Greek",
+     "Hebrew",
+     "Arabic"
+    ],
+    "answer": 1,
+    "why": "The bottom text was in Ancient Greek, so it gave scholars a known version to compare."
+   },
+   {
+    "q": "What key idea helped unlock hieroglyphs?",
+    "options": [
+     "They were only pictures of objects",
+     "They were copied from Greek letters",
+     "They were a secret code known to priests",
+     "They could spell sounds, such as foreign names"
+    ],
+    "answer": 3,
+    "why": "Names like Ptolemaios and Kleopatra were spelled with sound signs, which gave decipherers a foothold."
+   },
+   {
+    "q": "What happened to the stone in 1801?",
+    "options": [
+     "Britain took it after defeating the French",
+     "It was buried in the Nile Delta",
+     "It was carved for Ptolemy V",
+     "The first full Greek translation was published"
+    ],
+    "answer": 0,
+    "why": "The stone was surrendered to British forces under the terms of the 1801 surrender at Alexandria."
+   }
+  ],
+  "day": 2,
+  "order": 3,
+  "share": true
+ },
+ {
+  "id": "health-1",
+  "topic": "health",
+  "title": "Sleep is about quality, not just hours",
+  "body": [
+   "While you sleep, your brain and body stay busy. Sleep is a natural process that helps restore your energy, supports learning and memory, and keeps you healthy. Through the night your brain cycles between stages called non-REM and REM sleep.",
+   "That is why the number on the clock tells only part of the story. If your sleep keeps getting interrupted, you may miss out on time in certain stages, and poor-quality sleep can affect your physical and mental health, your thinking and your day. Most adults need about 7 to 9 hours each night, though the right amount depends on age, lifestyle, health and sleep patterns.",
+   "Picture someone who is in bed for eight hours but wakes several times and struggles to drift off again. MedlinePlus lists signs worth raising with a provider, such as regularly taking more than 30 minutes to fall asleep, waking too early, or feeling sleepy during the day. Treatment depends on the disorder, and often starts with good sleep habits."
+  ],
+  "takeaway": "Good sleep means enough hours and unbroken stages, and ongoing trouble sleeping is worth mentioning to a provider.",
+  "source": {
+   "title": "Sleep Disorders",
+   "publisher": "MedlinePlus, National Library of Medicine",
+   "url": "https://medlineplus.gov/sleepdisorders.html",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://medlineplus.gov/about/using/usingcontent/",
+   "note": "Summarized from the page, read 2026-12-07. General information, not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "Besides the number of hours, what else matters for sleep?",
+    "options": [
+     "The brightness of the room only",
+     "The quality of your sleep",
+     "How early you go to bed",
+     "Whether you nap daily"
+    ],
+    "answer": 1,
+    "why": "The page says it is not just hours that matter, because quality is also important."
+   },
+   {
+    "q": "About how many hours do most adults need each night?",
+    "options": [
+     "4 to 5",
+     "5 to 6",
+     "7 to 9",
+     "10 to 12"
+    ],
+    "answer": 2,
+    "why": "Most adults need about 7 to 9 hours, depending on age, lifestyle, health and sleep patterns."
+   },
+   {
+    "q": "Which is listed as a sign of a possible sleep disorder?",
+    "options": [
+     "Regularly taking more than 30 minutes to fall asleep",
+     "Dreaming at night",
+     "Waking once to drink water",
+     "Sleeping in on weekends"
+    ],
+    "answer": 0,
+    "why": "Regularly taking more than 30 minutes to fall asleep is one listed sign."
+   }
+  ],
+  "day": 2,
+  "order": 4,
+  "share": true
+ },
+ {
+  "id": "think-1",
+  "topic": "think",
+  "title": "Attack the point, not the person",
+  "body": [
+   "An ad hominem argument goes after the person making a claim instead of the claim itself. Someone says a bridge is unsafe, and the reply is that they are a nobody, or a hypocrite, or have a silly haircut. Nothing in that reply says anything about the bridge.",
+   "The trick comes in several versions. In tu quoque, which means \"you also\", the answer to a criticism is to point at a flaw in the critic. A doctor tells a patient to lose weight, and the patient says the doctor is overweight too. The doctor may be a hypocrite, but that does not make the advice wrong.",
+   "Not every mention of a person is a fallacy, though. The article explains that a point about someone's job, money or ties can be fair when that background really bears on the claim. A witness who has been caught lying and cheating is one example a jury might reasonably weigh. The test is relevance: does the trait connect to what is being argued?"
+  ],
+  "takeaway": "Judge a claim by its evidence, and bring up the speaker only when something about them truly bears on the claim.",
+  "source": {
+   "title": "Ad hominem",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ad_hominem",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389834083, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does an ad hominem argument do?",
+    "options": [
+     "Questions the evidence behind a claim",
+     "Offers a stronger claim in its place",
+     "Attacks the person making the claim instead of the claim",
+     "Agrees with the claim but dislikes the speaker's tone"
+    ],
+    "answer": 2,
+    "why": "It shifts attention from the substance of the argument to a trait of the arguer."
+   },
+   {
+    "q": "A patient ignores a doctor's advice to lose weight because the doctor is overweight too. Which type is this?",
+    "options": [
+     "Tu quoque",
+     "Guilt by association",
+     "Steelmanning",
+     "Circumstantial support"
+    ],
+    "answer": 0,
+    "why": "Tu quoque answers a criticism by pointing at the critic's own flaw, which does not disprove the advice."
+   },
+   {
+    "q": "When can mentioning a person's background be fair?",
+    "options": [
+     "Never, it is always a fallacy",
+     "Whenever the person is rude",
+     "Whenever the claim is controversial",
+     "When the background is relevant to the claim, such as a witness caught lying"
+    ],
+    "answer": 3,
+    "why": "Relevance is the test; a witness's honesty bears on whether to believe their testimony."
+   }
+  ],
+  "day": 2,
+  "order": 5,
+  "share": true
+ },
+ {
+  "id": "mind-2",
+  "topic": "mind",
+  "title": "Why we test our ideas the easy way",
+  "body": [
+   "Confirmation bias is the habit of searching for, reading and remembering information in ways that back up what we already believe. It is strongest for emotional topics and deeply held views. The article stresses that it comes from automatic mental habits, not from deliberate dishonesty.",
+   "Peter Wason's 1960 number puzzle shows it. People were told the triple (2,4,6) fit a hidden rule and could test their own triples. The real rule was just any ascending sequence. But many guessed something narrower, like numbers going up by two, and then tested only triples that fit that guess, such as (11,13,15), rather than one that might break it.",
+   "There is a twist. Klayman and Ha argued in 1987 that Wason's results show a positive test strategy, a simple shortcut that works well on realistic problems, more than a love of being right. The strategy backfires when the true answer is very broad, as in Wason's puzzle. In a Stanford study on capital punishment, both sides also rated studies that agreed with them as better done."
+  ],
+  "takeaway": "Before settling on an idea, deliberately try a test that could prove it wrong, not only ones that fit it.",
+  "source": {
+   "title": "Confirmation bias",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Confirmation_bias",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1385834609, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In Wason's puzzle, what was the actual hidden rule?",
+    "options": [
+     "Any ascending sequence",
+     "Each number is two greater",
+     "Only even numbers",
+     "The middle number is the average"
+    ],
+    "answer": 0,
+    "why": "The rule was simply any ascending sequence, which is very broad."
+   },
+   {
+    "q": "What did Klayman and Ha call the habit of testing examples that fit your hypothesis?",
+    "options": [
+     "Belief perseverance",
+     "Illusory correlation",
+     "Attitude polarization",
+     "Positive test strategy"
+    ],
+    "answer": 3,
+    "why": "They argued it is a shortcut they named the positive test strategy."
+   },
+   {
+    "q": "According to the lesson, where does confirmation bias come from?",
+    "options": [
+     "Deliberate lying",
+     "Lack of any education",
+     "Automatic mental habits",
+     "Fear of numbers"
+    ],
+    "answer": 2,
+    "why": "It is a product of automatic, unintentional strategies, not deliberate deception."
+   }
+  ],
+  "day": 3,
+  "order": 6,
+  "share": true
+ },
+ {
+  "id": "money-2",
+  "topic": "money",
+  "title": "A fund that copies the market",
+  "body": [
+   "An index fund is a mutual fund or exchange-traded fund built to copy a market index, such as a stock index, by holding the same securities in the same proportions. It is passive: nobody is picking winners, and the goal is to match the index before fees rather than beat it.",
+   "Because the holdings are known in advance, an index fund costs less to run than a fund with managers choosing stocks. It also tends to buy and sell less, and trading has costs, and in some places taxes. John Bogle launched the First Index Investment Trust on December 31, 1975, tracking the S&P 500. Rivals mocked it as \"Bogle's folly\", and it began with $11 million.",
+   "There are trade-offs. A fund may not match its index exactly, and that gap is called tracking error. When an index changes, funds must trade, and fast traders can profit from knowing those trades are coming. Critics also worry that a few big firms now hold large stakes in many companies. The article notes many investors recommend index funds, but they aim for the average, not above it."
+  ],
+  "takeaway": "An index fund aims to match a market index at low cost, not to beat it, and it still has trade-offs.",
+  "source": {
+   "title": "Index fund",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Index_fund",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1387508716, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What is an index fund's main goal?",
+    "options": [
+     "To replicate an index's performance",
+     "To pick the best stocks each year",
+     "To avoid all market risk",
+     "To hold only one company"
+    ],
+    "answer": 0,
+    "why": "Index funds hold the index's securities to mirror its results, before fees."
+   },
+   {
+    "q": "Why does an index fund usually cost less to run?",
+    "options": [
+     "It never pays any fees",
+     "It holds only bonds",
+     "Its holdings are known and need little managing",
+     "It trades constantly"
+    ],
+    "answer": 2,
+    "why": "With a known target index, there is less picking and less trading to pay for."
+   },
+   {
+    "q": "What is tracking error?",
+    "options": [
+     "A fee paid to the fund manager",
+     "A gap between the fund's results and the index",
+     "A mistake in a tax form",
+     "A stock leaving an index"
+    ],
+    "answer": 1,
+    "why": "Tracking error is under- or over-performance compared with the index being tracked."
+   }
+  ],
+  "day": 3,
+  "order": 7,
+  "share": true
+ },
+ {
+  "id": "science-2",
+  "topic": "science",
+  "title": "How a leaf turns sunlight into food",
+  "body": [
+   "Photosynthesis is how plants, algae and cyanobacteria turn light into chemical energy they can store in sugars. In plants the work starts in chloroplasts, where chlorophyll absorbs mostly red and blue light and reflects green. That reflected green is why leaves look the way they do.",
+   "There are two stages. In the light reactions, captured light energy pulls electrons off water molecules. Oxygen is released as a byproduct, and two energy-carrying molecules, ATP and NADPH, are made. In the second stage, called the Calvin cycle, those molecules power the building of sugars from carbon dioxide taken from the air.",
+   "The scale is huge. Global photosynthesis captures energy at an average rate of about 130 terawatts, roughly eight times the power used by all of human civilization. The process was first worked out in part in 1779, when Jan Ingenhousz showed that plants need light, not just soil and water. And the oxygen from early cyanobacteria helped make the evolution of complex life possible."
+  ],
+  "takeaway": "Plants use light energy to split water and build sugar from carbon dioxide, and the oxygen they release is a byproduct.",
+  "source": {
+   "title": "Photosynthesis",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389142709, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Why do most leaves look green?",
+    "options": [
+     "Chlorophyll absorbs green light and reflects red",
+     "Chlorophyll absorbs mostly red and blue light and reflects green",
+     "Leaves contain green sugar",
+     "Sunlight itself is green"
+    ],
+    "answer": 1,
+    "why": "Chlorophyll absorbs the red and blue parts of the spectrum, so green is reflected."
+   },
+   {
+    "q": "Where does the oxygen released in photosynthesis come from?",
+    "options": [
+     "Carbon dioxide",
+     "Sugar",
+     "Soil minerals",
+     "Water"
+    ],
+    "answer": 3,
+    "why": "The light reactions strip electrons from water, which releases oxygen."
+   },
+   {
+    "q": "What did Jan Ingenhousz show in 1779?",
+    "options": [
+     "Plants need light, not just soil and water",
+     "Plants make oxygen at night",
+     "Chlorophyll is found only in leaves",
+     "Sugar is made from soil"
+    ],
+    "answer": 0,
+    "why": "He showed that light is required for plants to make their food."
+   }
+  ],
+  "day": 3,
+  "order": 8,
+  "share": true
+ },
+ {
+  "id": "history-2",
+  "topic": "history",
+  "title": "The Silk Road was a web, not a road",
+  "body": [
+   "Picture the Silk Road as one highway from China to Rome and you are picturing something that never existed. It was a network of land and sea routes used from about the second century BCE until the mid-15th century. It began to grow when China's Han dynasty pushed into Central Asia around 114 BCE, after missions led by the envoy Zhang Qian.",
+   "Hardly anyone travelled the whole way. Goods passed through a chain of middlemen at stopping points, while bandits, raiders and rough terrain made every stretch risky. Silk was the famous cargo, but horses, camels, honey, wine and gold went east too. Ideas travelled with the goods, especially Buddhist ones, and paper and gunpowder spread along the routes. So did disease, and plague may have moved this way, possibly feeding the Black Death.",
+   "Even the name is younger than the trade. The German geographer Ferdinand von Richthofen popularised \"Silk Road\" in 1877, and Marco Polo never used it. Some historians now prefer \"Silk Routes\", and argue that the classic picture overlooks steppe nomads, India and Iran."
+  ],
+  "takeaway": "The Silk Road was a decentralised web of routes, run by relays of middlemen, that carried ideas and disease as well as silk.",
+  "source": {
+   "title": "Silk Road",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Silk_Road",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1384733341, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "How did most goods travel along the Silk Road?",
+    "options": [
+     "One merchant carried them the full distance",
+     "Through a chain of middlemen at stopping points",
+     "On a single paved highway",
+     "Only by sea"
+    ],
+    "answer": 1,
+    "why": "Few people travelled the whole length; trade passed hand to hand through middlemen."
+   },
+   {
+    "q": "When was the name \"Silk Road\" popularised?",
+    "options": [
+     "In the second century BCE",
+     "During the Han dynasty",
+     "In 1877",
+     "In the mid-15th century"
+    ],
+    "answer": 2,
+    "why": "Ferdinand von Richthofen popularised the name in 1877, long after the trade began."
+   },
+   {
+    "q": "Why do some historians prefer \"Silk Routes\"?",
+    "options": [
+     "Silk was not traded at all",
+     "The trade only used sea lanes",
+     "Marco Polo used that term",
+     "It describes a web of routes, not one road"
+    ],
+    "answer": 3,
+    "why": "The trade was an intricate network of land and sea routes, never a single road."
+   }
+  ],
+  "day": 4,
+  "order": 9,
+  "share": true
+ },
+ {
+  "id": "health-2",
+  "topic": "health",
+  "title": "Four kinds of exercise, one habit",
+  "body": [
+   "Exercise is anything that gets your body moving, and regular exercise is described as one of the best things you can do for your health. A few simple ideas sit under every routine: make it a habit, build up slowly, challenge yourself a little, and mix things up so you avoid injury or burnout.",
+   "There are four main types. Aerobic exercise, such as walking, running or swimming, raises your breathing and heart rate. Strength training uses weights, bands or your own body weight to build muscle. Balance work, like tai chi or standing on one leg, improves stability and may help prevent falls. Flexibility work, like stretching or yoga, helps joints move more easily. Most people benefit from a mix.",
+   "You do not need fancy equipment. Even small amounts help, and you can break your exercise into chunks. Say you walk to the park, then add a few minutes each week and finish with stretching. If you have not exercised in a while, start slowly, and check with your provider if you have health concerns."
+  ],
+  "takeaway": "Mix aerobic, strength, balance and flexibility work, build up slowly, and keep showing up, even for short sessions.",
+  "source": {
+   "title": "Exercise and Physical Fitness",
+   "publisher": "MedlinePlus, National Library of Medicine",
+   "url": "https://medlineplus.gov/exerciseandphysicalfitness.html",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://medlineplus.gov/about/using/usingcontent/",
+   "note": "Summarized from the page, read 2026-12-07. General information, not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "Which type of exercise is mainly aimed at stability and fall prevention?",
+    "options": [
+     "Aerobic",
+     "Strength training",
+     "Flexibility",
+     "Balance exercises"
+    ],
+    "answer": 3,
+    "why": "Balance exercises such as tai chi improve stability and coordination and may help prevent falls."
+   },
+   {
+    "q": "What does the page say about small amounts of exercise?",
+    "options": [
+     "They do not count",
+     "Even small amounts can be helpful",
+     "They only help beginners",
+     "They are unsafe"
+    ],
+    "answer": 1,
+    "why": "The page says even small amounts of exercise can be helpful and you can break time into chunks."
+   },
+   {
+    "q": "Which is a basic idea behind a fitness routine?",
+    "options": [
+     "Push as hard as possible from day one",
+     "Do only one type of workout",
+     "Build up your activity level slowly",
+     "Avoid short sessions"
+    ],
+    "answer": 2,
+    "why": "Building up slowly lets you keep getting stronger without pushing too hard at once."
+   }
+  ],
+  "day": 4,
+  "order": 10,
+  "share": true
+ },
+ {
+  "id": "think-2",
+  "topic": "think",
+  "title": "The straw man: beating an argument nobody made",
+  "body": [
+   "A straw man is a fake version of someone's argument, built because it is easy to knock over. Person 1 says X. Person 2 argues against a similar but weaker Y, then acts as if X has been defeated. The audience sees a tidy win, but the real point was never touched.",
+   "The article lists a few ways it happens: quoting someone out of context, oversimplifying their position, or exaggerating it. One example comes from a 1977 bank robbery appeal. The prosecutor told the judges that if this evidence could not support a guilty verdict, they might as well open all the banks. The article calls this a straw man meant to alarm, since one case was very unlikely to make convicting any bank robber impossible.",
+   "There is also a \"weak man\" form, where someone picks the feeblest version of a view and treats beating it as beating the whole position. The opposite habit is called steelmanning: before you reply, you state the other person's argument in its strongest form, even if they did not put it that way themselves."
+  ],
+  "takeaway": "Before you answer an argument, restate it in its strongest form, then ask whether the other person would say you got it right.",
+  "source": {
+   "title": "Straw man",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Straw_man",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1383750267, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What is the core move of a straw man argument?",
+    "options": [
+     "Admitting the other side has a point",
+     "Refuting a different, weaker claim than the one actually made",
+     "Asking for more evidence",
+     "Attacking the speaker's character"
+    ],
+    "answer": 1,
+    "why": "The arguer swaps in a similar proposition and defeats that instead of the real one."
+   },
+   {
+    "q": "Which of these is an example of the pattern in the article?",
+    "options": [
+     "Asking someone to clarify their view",
+     "Citing a study that supports your side",
+     "Agreeing with an opponent on one point",
+     "Exaggerating an opponent's claim and then attacking the exaggeration"
+    ],
+    "answer": 3,
+    "why": "Exaggeration and oversimplification both create a version that is easier to refute."
+   },
+   {
+    "q": "What is steelmanning?",
+    "options": [
+     "Giving the other side's argument in its strongest form before replying",
+     "Repeating your own point more forcefully",
+     "Ending a debate early",
+     "Quoting an opponent word for word"
+    ],
+    "answer": 0,
+    "why": "It is the opposite of a straw man: you engage the best version of the argument."
+   }
+  ],
+  "day": 4,
+  "order": 11,
+  "share": true
+ },
+ {
+  "id": "mind-3",
+  "topic": "mind",
+  "title": "Why new things stop feeling new",
+  "body": [
+   "The hedonic treadmill is the idea that people drift back to a fairly steady level of happiness after big good or bad events. The article calls it a conjecture, not settled fact. Raise your salary and your expectations rise along with it, so you may end up not much happier. Like a treadmill, you run hard and stay in place.",
+   "One early test was a 1978 study of 22 lottery winners and 29 people with paraplegia. The winners reported being about as happy after winning as before, and expected that to continue. The paraplegic group was less happy, though still above the middle of the scale, and they expected to be about as happy as everyone else in a couple of years.",
+   "Later work complicated the story. A 2006 review argued that people do not all share one neutral baseline, that set points can differ between people and even change, and that people adapt at different speeds. Large studies of divorce, widowhood, unemployment and disability found lasting changes in well-being, even though some adaptation occurred. So the treadmill is real, but it is not a law."
+  ],
+  "takeaway": "People adapt to good and bad changes, but not completely, and not equally, so the treadmill is a tendency rather than a rule.",
+  "source": {
+   "title": "Hedonic treadmill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hedonic_treadmill",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390214613, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does the hedonic treadmill suggest happens after a big life event?",
+    "options": [
+     "Happiness rises forever",
+     "Happiness drops permanently",
+     "Nothing changes at all",
+     "People drift back toward a stable level"
+    ],
+    "answer": 3,
+    "why": "People tend to return to a relatively stable happiness level."
+   },
+   {
+    "q": "In the 1978 study, which group was compared with a control group?",
+    "options": [
+     "Lottery winners and people with paraplegia",
+     "Athletes and coaches",
+     "Teachers and nurses",
+     "Students and retirees"
+    ],
+    "answer": 0,
+    "why": "The study compared lottery winners and paraplegics with a control group."
+   },
+   {
+    "q": "What did later research suggest about set points?",
+    "options": [
+     "Everyone shares exactly one",
+     "They never change",
+     "They can differ between people and can change",
+     "They only apply to money"
+    ],
+    "answer": 2,
+    "why": "A 2006 review found individual set points that can vary and shift."
+   }
+  ],
+  "day": 5,
+  "order": 12,
+  "share": true
+ },
+ {
+  "id": "money-3",
+  "topic": "money",
+  "title": "A cushion for surprises",
+  "body": [
+   "An emergency fund, also called a contingency fund, is money set aside as a safety net for unexpected expenses. The idea is to be ready if something goes wrong, so you are less likely to end up leaning on credit, sinking into debt or running out of money altogether.",
+   "The article lists the usual reasons people dip into one: losing a job, a medical emergency, car trouble, repairs or replacements for home appliances, and unplanned travel. Picture a car that suddenly will not start. With a fund, the repair comes out of savings that were already set aside. Without one, the bill has to go somewhere else.",
+   "How many people actually have this cushion? In the Federal Reserve's October 2025 household survey, 55 percent of U.S. adults said they had set aside enough to cover three months of expenses. The same survey asked about a hypothetical $400 emergency expense. 63 percent said they would cover it entirely with cash or its equivalent, while 12 percent said they could not cover it by any means."
+  ],
+  "takeaway": "An emergency fund is savings kept apart for surprises, and surveys show many households are only partly covered.",
+  "source": {
+   "title": "Emergency fund",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emergency_fund",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1376364738, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What is an emergency fund for?",
+    "options": [
+     "Buying luxury items",
+     "Paying yearly taxes",
+     "Funding retirement only",
+     "Covering unexpected expenses"
+    ],
+    "answer": 3,
+    "why": "It is a safety net for unexpected costs, so you depend less on credit."
+   },
+   {
+    "q": "Which is listed as a typical reason to use one?",
+    "options": [
+     "A planned vacation",
+     "Job loss",
+     "A new phone release",
+     "A birthday party"
+    ],
+    "answer": 1,
+    "why": "Job loss is named, along with medical emergencies, car problems and appliance repairs."
+   }
+  ],
+  "day": 5,
+  "order": 13,
+  "share": true
+ },
+ {
+  "id": "science-3",
+  "topic": "science",
+  "title": "Finding a black hole you cannot see",
+  "body": [
+   "A black hole is an object so compact that its gravity lets nothing escape, not even light. The edge of no return is called the event horizon. According to general relativity, an object crossing it is trapped but notices no local change at that moment.",
+   "If nothing comes out, how do astronomers find one? By its effects on everything nearby. The idea goes back to 1784, when John Michell suggested that dark bodies might be detectable through their gravitational pull on visible ones. Today gas falling inward forms a hot accretion disk that glows, stars circling an unseen object reveal how heavy it is, and merging black holes send out gravitational waves.",
+   "The first widely accepted black hole was Cygnus X-1, an X-ray source studied in the early 1970s. Near home, the radio source Sagittarius A* at the center of the Milky Way holds a black hole of about 4.3 million times the Sun's mass. The Event Horizon Telescope published the first direct image of a black hole and its surroundings in 2019, in the galaxy M87, and an image of Sagittarius A* followed in 2022."
+  ],
+  "takeaway": "We find black holes by what they do to nearby gas, stars and spacetime, not by seeing the hole itself.",
+  "source": {
+   "title": "Black hole",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_hole",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1388698856, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What is the event horizon?",
+    "options": [
+     "The center of a black hole",
+     "The glowing disk of hot gas",
+     "The shadow cast by a star",
+     "The boundary beyond which nothing can escape"
+    ],
+    "answer": 3,
+    "why": "It is the boundary of no escape."
+   },
+   {
+    "q": "Which of these is a way astronomers detect black holes?",
+    "options": [
+     "Watching stars orbit an unseen heavy object",
+     "Listening for radio signals from inside the horizon",
+     "Measuring light escaping from the center",
+     "Counting nearby planets"
+    ],
+    "answer": 0,
+    "why": "Orbiting stars reveal the mass and location of a hidden object."
+   },
+   {
+    "q": "What does Sagittarius A* contain?",
+    "options": [
+     "A neutron star",
+     "A quasar billions of light-years away",
+     "A black hole of about 4.3 million solar masses",
+     "A white dwarf"
+    ],
+    "answer": 2,
+    "why": "It is a supermassive black hole at the core of the Milky Way."
+   }
+  ],
+  "day": 5,
+  "order": 14,
+  "share": true
+ },
+ {
+  "id": "history-3",
+  "topic": "history",
+  "title": "After the Black Death: wages, rents and quarantine",
+  "body": [
+   "The Black Death swept through Europe between 1346 and 1353, caused by the bacterium Yersinia pestis. Nobody knows the toll exactly. Estimates for Europe run from about 25 percent of the population to 60 percent, and it varied from place to place. Europe's population did not return to its 14th-century level until the 16th century.",
+   "With so many workers dead, the survivors were suddenly in demand. Wages rose because of the labour shortage, and in some places rents collapsed. One record notes land that once rented for five pounds now fetching one. Landowners began swapping labour duties for money rents to keep their tenants. Not everyone gained, though. People living on money wages alone could lose ground to rampant inflation.",
+   "The plague also shaped public health. In 1377 the city-state of Ragusa, now Dubrovnik, made arrivals from plague areas wait thirty days, later forty. The Italian word for forty, quarantino, gave us \"quarantine\", though isolating the sick was an older practice. How the disease spread, by rat fleas or by people and body lice, is still argued."
+  ],
+  "takeaway": "The Black Death killed a huge share of Europe's people, and the shortage of workers raised wages while its fear gave us the word quarantine.",
+  "source": {
+   "title": "Black Death",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Death",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389362009, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What happened to wages after the plague killed so many workers?",
+    "options": [
+     "They fell sharply everywhere",
+     "They rose because workers were scarce",
+     "They were set by the Pope",
+     "They stayed exactly the same"
+    ],
+    "answer": 1,
+    "why": "The labour shortage pushed wages up."
+   },
+   {
+    "q": "Where does the word \"quarantine\" come from?",
+    "options": [
+     "The Italian word for forty",
+     "A Latin word for plague",
+     "A Greek word for ship",
+     "A Danish word for black"
+    ],
+    "answer": 0,
+    "why": "Ragusa's isolation period grew to forty days, called quarantino from the Italian for forty."
+   },
+   {
+    "q": "Which statement about the death toll is accurate?",
+    "options": [
+     "Every town lost exactly one third",
+     "Records give one precise figure",
+     "Estimates vary widely, from about 25 to 60 percent of Europe",
+     "Europe recovered its population within a decade"
+    ],
+    "answer": 2,
+    "why": "There are no exact figures and the rate differed by locality."
+   }
+  ],
+  "day": 6,
+  "order": 15,
+  "share": true
+ },
+ {
+  "id": "health-3",
+  "topic": "health",
+  "title": "Fiber: the plant part that fills you up",
+  "body": [
+   "Fiber is a substance found in plants. The kind you eat is called dietary fiber, and it is a type of carbohydrate. On a food label you may see it split into soluble fiber and insoluble fiber, and both types have important health benefits.",
+   "Good sources include whole grains, nuts and seeds, and fruit and vegetables. Dietary fiber adds bulk to your diet and makes you feel full faster, which can help you control your weight. It also supports digestion and helps prevent constipation. The page notes that most Americans do not eat enough of it.",
+   "There is one catch. If you jump from very little fiber to a lot overnight, you can end up with gas, bloating and cramps. So add it to your diet slowly. A realistic plan is to add one fiber-rich food at a time, such as a handful of nuts or an extra serving of vegetables, and let your body adjust before adding more."
+  ],
+  "takeaway": "Fiber comes from plant foods like whole grains, nuts, fruit and vegetables, and it is best added to your diet gradually.",
+  "source": {
+   "title": "Dietary Fiber",
+   "publisher": "MedlinePlus, National Library of Medicine",
+   "url": "https://medlineplus.gov/dietaryfiber.html",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://medlineplus.gov/about/using/usingcontent/",
+   "note": "Summarized from the page, read 2026-12-07. General information, not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "What kind of nutrient is dietary fiber?",
+    "options": [
+     "A protein",
+     "A vitamin",
+     "A carbohydrate",
+     "A fat"
+    ],
+    "answer": 2,
+    "why": "The page describes dietary fiber as a type of carbohydrate."
+   },
+   {
+    "q": "What can happen if you increase fiber too quickly?",
+    "options": [
+     "Gas, bloating and cramps",
+     "Faster sleep",
+     "Weaker bones",
+     "Dry skin"
+    ],
+    "answer": 0,
+    "why": "Increasing fiber too quickly can lead to gas, bloating and cramps."
+   },
+   {
+    "q": "Which is listed as a good source of dietary fiber?",
+    "options": [
+     "White sugar",
+     "Whole grains",
+     "Butter",
+     "Soda"
+    ],
+    "answer": 1,
+    "why": "Whole grains, nuts and seeds, and fruit and vegetables are listed as good sources."
+   }
+  ],
+  "day": 6,
+  "order": 16,
+  "share": true
+ },
+ {
+  "id": "think-3",
+  "topic": "think",
+  "title": "The pictures of the drowned are not on the wall",
+  "body": [
+   "Survivorship bias is a statistical error that comes from looking only at the things that passed some selection process and ignoring the ones that did not. Because the data you see is incomplete, your conclusions drift.",
+   "An old story shows it. Diagoras of Melos was shown paintings of sailors who had survived shipwrecks and asked whether this proved the gods care about people. He replied that the pictures of those who were lost at sea are not on display, and that they are by far the greater number.",
+   "Money works the same way. If a study of investment funds counts only the funds that exist today, the ones that closed or merged are missing, and average performance looks better than it really was. The article cites a 1996 estimate of roughly 0.9% a year for the U.S. mutual fund industry. Business advice has the same gap. We hear from the founders who made it, and almost never from the many who tried the same things and failed."
+  ],
+  "takeaway": "Before learning from the winners, ask what happened to everyone who tried and is no longer in the data.",
+  "source": {
+   "title": "Survivorship bias",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1382852169, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What causes survivorship bias?",
+    "options": [
+     "Focusing on what passed a selection process and ignoring what did not",
+     "Using a sample that is too large",
+     "Measuring the same thing twice",
+     "Trusting experts too much"
+    ],
+    "answer": 0,
+    "why": "The missing failures leave the data incomplete and the picture too optimistic."
+   },
+   {
+    "q": "What was Diagoras's point about the paintings of shipwreck survivors?",
+    "options": [
+     "The gods protect sailors",
+     "Painters exaggerate",
+     "The drowned, who are not pictured, were much more numerous",
+     "Sailors should avoid the sea"
+    ],
+    "answer": 2,
+    "why": "The unseen cases, those who did not survive, are the larger group."
+   },
+   {
+    "q": "Why can fund performance studies look better than reality?",
+    "options": [
+     "Funds report their results late",
+     "Closed funds drop out of the data, leaving mostly successes",
+     "Investors choose the best funds",
+     "Index funds always win"
+    ],
+    "answer": 1,
+    "why": "Excluding funds that no longer exist skews the results upward."
+   }
+  ],
+  "day": 6,
+  "order": 17,
+  "share": true
+ },
+ {
+  "id": "mind-4",
+  "topic": "mind",
+  "title": "Study a little, wait, then study again",
+  "body": [
+   "The spacing effect says you remember more when study sessions are spread out than when you cram. Hermann Ebbinghaus first described it, publishing his work in 1885. His finding was that recalling something again after longer and longer gaps lowers the chance of forgetting it.",
+   "The evidence is broad. One analysis by Cepeda and colleagues found spaced practice beat massed practice in 259 of 271 cases. In a nine-year study of foreign vocabulary, recall was best with 56-day gaps between relearning sessions. Thirteen sessions spaced 56 days apart gave about the same retention as twenty-six sessions spaced 14 days apart, so wider gaps saved real effort.",
+   "There are limits. Researchers still do not agree on one explanation, and the article says a good account probably involves several factors. One study found the effect was not reliable when items were shown only twice and tested after 24 hours, though it appeared with four or six showings. The article also notes that textbooks, written in separate chapters, rarely build in this kind of revisiting."
+  ],
+  "takeaway": "Spread your reviews over days and weeks instead of cramming, and revisit old material, even though the exact reason it works is still debated.",
+  "source": {
+   "title": "Spacing effect",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spacing_effect",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1383341536, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Who first identified the spacing effect, in 1885?",
+    "options": [
+     "Robert Bjork",
+     "Hermann Ebbinghaus",
+     "Michael Kahana",
+     "Leon Festinger"
+    ],
+    "answer": 1,
+    "why": "Ebbinghaus published the finding in 1885."
+   },
+   {
+    "q": "In the nine-year vocabulary study, which gap gave the best recall?",
+    "options": [
+     "14 days",
+     "28 days",
+     "No gap",
+     "56 days"
+    ],
+    "answer": 3,
+    "why": "Recall was highest for the 56-day interval."
+   },
+   {
+    "q": "Which statement matches the article?",
+    "options": [
+     "The cause is probably multi-factor and still debated",
+     "Everyone agrees on one cause",
+     "Spacing never works with words",
+     "Cramming beat spacing in most cases"
+    ],
+    "answer": 0,
+    "why": "The article says an account should probably be multi-factorial."
+   }
+  ],
+  "day": 7,
+  "order": 18,
+  "share": true
+ },
+ {
+  "id": "money-4",
+  "topic": "money",
+  "title": "Why the same money buys less",
+  "body": [
+   "Inflation is a rise in the average price of goods and services, measured with a price index, most often a consumer price index. When the general price level climbs, each unit of money buys less, so inflation is also a drop in purchasing power. The opposite, a general fall in prices, is called deflation.",
+   "Inflation is about the overall trend, not one price. If people buy more cucumbers than tomatoes, cucumbers get pricier and tomatoes cheaper, but that reflects changing tastes, not inflation. The article gives a measured case: the U.S. index was 202.416 in January 2007 and 211.080 in January 2008, a rise of 4.28 percent. That is the inflation rate, the percentage change in the index over a year.",
+   "Is inflation bad? The article says moderate inflation has good and bad effects. On the bad side, uncertainty about future inflation can discourage saving and investment. Most economists favor a low and steady rate, not zero, and central banks are usually given the job of keeping it there, mainly by setting interest rates."
+  ],
+  "takeaway": "Inflation is a broad rise in prices that lowers what money can buy, and most economists prefer it low and steady.",
+  "source": {
+   "title": "Inflation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inflation",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390070781, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What happens to purchasing power when inflation rises?",
+    "options": [
+     "It rises too",
+     "It stays fixed",
+     "It falls",
+     "It doubles"
+    ],
+    "answer": 2,
+    "why": "Each unit of currency buys fewer goods and services."
+   },
+   {
+    "q": "Cucumbers get pricier because people want more of them. Is that inflation?",
+    "options": [
+     "No, it reflects a shift in tastes",
+     "Yes, any price rise is inflation",
+     "Yes, if it lasts a week",
+     "No, vegetables are excluded"
+    ],
+    "answer": 0,
+    "why": "Inflation concerns the general price trend, not a change in one good's price."
+   },
+   {
+    "q": "What do most economists favor, according to the article?",
+    "options": [
+     "Falling prices",
+     "Rapid inflation",
+     "No change in prices ever",
+     "A low and steady rate"
+    ],
+    "answer": 3,
+    "why": "A low, steady rate is preferred to zero, negative or high inflation."
+   }
+  ],
+  "day": 7,
+  "order": 19,
+  "share": true
+ },
+ {
+  "id": "science-4",
+  "topic": "science",
+  "title": "A cell's power plant with its own DNA",
+  "body": [
+   "Mitochondria are small compartments inside the cells of most animals, plants and fungi. They use oxygen to make ATP, the molecule cells spend as energy, which is why they are nicknamed the powerhouse of the cell. They also help with signaling, cell death and the control of cell growth.",
+   "How many a cell holds depends on what it does. A mature red blood cell has none at all, while a liver cell can have more than 2000. Each mitochondrion has two membranes, and the inner one is folded into ridges called cristae. The folds add surface area, which increases how much ATP can be made.",
+   "The odd part is that mitochondria carry their own genome, and it looks like a bacterial one. That finding led to wide acceptance of the endosymbiotic theory: free-living bacteria-like ancestors permanently merged with early cells long ago, and their descendants became today's mitochondria. A piece of ancient bacteria seems to be running in nearly every complex cell you have."
+  ],
+  "takeaway": "Mitochondria make most of a cell's usable energy, and their bacteria-like DNA points to an ancient merger of two kinds of cells.",
+  "source": {
+   "title": "Mitochondrion",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mitochondrion",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1388486330, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What do mitochondria mainly produce?",
+    "options": [
+     "Chlorophyll",
+     "ATP",
+     "Sugar from sunlight",
+     "Oxygen"
+    ],
+    "answer": 1,
+    "why": "They use aerobic respiration to generate ATP, a source of chemical energy."
+   },
+   {
+    "q": "Why are the inner membrane's folds useful?",
+    "options": [
+     "They store the cell's DNA",
+     "They block bacteria",
+     "They add surface area for making ATP",
+     "They make the organelle invisible"
+    ],
+    "answer": 2,
+    "why": "The cristae expand the inner membrane's surface area, boosting ATP production."
+   },
+   {
+    "q": "What does mitochondria having their own bacteria-like genome suggest?",
+    "options": [
+     "They were once free-living organisms that merged with cells",
+     "They are viruses",
+     "They are made only in the liver",
+     "They copy the nucleus exactly"
+    ],
+    "answer": 0,
+    "why": "This supports the endosymbiotic theory."
+   }
+  ],
+  "day": 7,
+  "order": 20,
+  "share": true
+ },
+ {
+  "id": "history-4",
+  "topic": "history",
+  "title": "Gutenberg's press was a clever combination",
+  "body": [
+   "Johannes Gutenberg, a German goldsmith, built his movable-type printing press around 1440. His real skill was combining parts that already existed: the screw press, movable type, the codex book format and paper made in mills. He added his own touches, including a hand mold for casting metal type and an oil-based ink that stuck to metal.",
+   "Movable type itself was older. Bi Sheng made clay type in 11th-century China, and the oldest surviving book printed with metal type is the Korean Jikji, from 1377. Those systems stayed small, partly because Chinese uses thousands of characters, which made a full set of type costly. The Latin alphabet needs far fewer pieces.",
+   "Once the idea caught on, it spread fast. By 1500, presses in Western Europe had produced over 20 million copies, and around 270 European cities had been involved in printing. Costs fell and more books appeared in local languages instead of Latin. Historians still debate how far the press caused the Reformation. It is now treated as one cause among several."
+  ],
+  "takeaway": "Gutenberg did not invent printing from nothing; he joined existing technologies into a system that suited the Latin alphabet and spread quickly.",
+  "source": {
+   "title": "Printing press",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Printing_press",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389929880, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What best describes Gutenberg's achievement?",
+    "options": [
+     "He invented paper",
+     "He combined existing technologies into one working system",
+     "He created the first book ever printed",
+     "He invented the codex"
+    ],
+    "answer": 1,
+    "why": "He integrated the screw press, movable type, the codex and paper, then added his own innovations."
+   },
+   {
+    "q": "Why did early East Asian movable type stay limited?",
+    "options": [
+     "It could not hold ink",
+     "Printing was banned",
+     "Thousands of characters made a type set costly",
+     "No one could read it"
+    ],
+    "answer": 2,
+    "why": "Chinese script uses thousands of distinct characters, so a full set of type was expensive."
+   },
+   {
+    "q": "About how many copies had Western European presses produced by 1500?",
+    "options": [
+     "Over 20 million",
+     "About 20 thousand",
+     "Exactly one million",
+     "Over 2 billion"
+    ],
+    "answer": 0,
+    "why": "By 1500 presses had produced over 20 million copies."
+   }
+  ],
+  "day": 8,
+  "order": 21,
+  "share": true
+ },
+ {
+  "id": "health-4",
+  "topic": "health",
+  "title": "When to wash your hands, and for how long",
+  "body": [
+   "Germs are tiny microorganisms found in the air, soil and water, and also on and in your body. Many are harmless and some even help keep you healthy, but some make you sick. They spread through close contact, coughs and sneezes, and by touching surfaces that carry them and then touching your eyes, nose or mouth.",
+   "One of the main ways to protect yourself and others is to wash your hands well and often, scrubbing for at least 20 seconds. The page lists the key moments: before, during and after preparing food, before eating, after using the toilet, after blowing your nose, coughing or sneezing, after touching an animal, and after touching garbage.",
+   "Imagine you take out the trash, then start making lunch. That is two moments on the list, so wash in between. If soap and water are not available, an alcohol-based hand sanitizer with at least 60% alcohol is an option. Staying home when you are sick also helps keep germs from spreading."
+  ],
+  "takeaway": "Scrub your hands for at least 20 seconds at the key moments, like before eating and after the toilet or touching garbage.",
+  "source": {
+   "title": "Germs and Hygiene (page title: Germs | Hygiene)",
+   "publisher": "MedlinePlus, National Library of Medicine",
+   "url": "https://medlineplus.gov/germsandhygiene.html",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://medlineplus.gov/about/using/usingcontent/",
+   "note": "Summarized from the page, read 2026-12-07. General information, not medical advice. The topic has no separate handwashing page, so the hand-washing advice comes from this page."
+  },
+  "quiz": [
+   {
+    "q": "For how long should you scrub your hands?",
+    "options": [
+     "At least 5 seconds",
+     "At least 10 seconds",
+     "At least 20 seconds",
+     "At least 2 minutes"
+    ],
+    "answer": 2,
+    "why": "The page says to scrub for at least 20 seconds."
+   },
+   {
+    "q": "What alcohol level should a hand sanitizer contain?",
+    "options": [
+     "At least 20%",
+     "At least 40%",
+     "At least 90%",
+     "At least 60%"
+    ],
+    "answer": 3,
+    "why": "It should contain at least 60% alcohol, and is for when soap and water are not available."
+   },
+   {
+    "q": "Which is a moment when you should wash your hands?",
+    "options": [
+     "After touching garbage",
+     "After reading a book",
+     "After drinking water",
+     "After turning on a light"
+    ],
+    "answer": 0,
+    "why": "Touching garbage is on the list of moments when germs are likely to be picked up and spread."
+   }
+  ],
+  "day": 8,
+  "order": 22,
+  "share": true
+ },
+ {
+  "id": "think-4",
+  "topic": "think",
+  "title": "Occam's razor: a tiebreaker, not a law",
+  "body": [
+   "Occam's razor says that when two explanations fit the facts equally well, prefer the one that needs fewer assumptions. It is named for William of Ockham, a 14th-century English friar and philosopher. The article points out that he never used the famous Latin line about not multiplying entities beyond necessity.",
+   "Simplicity can pay off in practice. The article describes a review of 97 comparisons of economic forecasts, simple methods against complex ones. None of the papers found that added complexity improved accuracy, and in the 25 with quantitative comparisons, complexity raised forecast errors by about 27 percent on average.",
+   "Still, it is a rule of thumb, not a proof. It only helps when the explanations predict the same things, and in science the simplest explanation can be ruled out when new data arrive. Francis Crick warned that it can be \"very dangerous\" in biology, because living systems come from natural selection and need not be tidy."
+  ],
+  "takeaway": "Use the simpler explanation as a starting bet when the evidence ties, and drop it as soon as new evidence demands more.",
+  "source": {
+   "title": "Occam's razor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390112227, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "When does Occam's razor apply?",
+    "options": [
+     "When one explanation is clearly better supported",
+     "When two explanations account for the facts equally well",
+     "Whenever a problem seems hard",
+     "Only in physics"
+    ],
+    "answer": 1,
+    "why": "It advises choosing the one with fewer assumptions when explanatory power is equal."
+   },
+   {
+    "q": "What did the review of economic forecasts find about complex methods?",
+    "options": [
+     "They were far more accurate",
+     "They matched simple methods exactly",
+     "They cut errors by a quarter",
+     "None of the papers showed they improved accuracy"
+    ],
+    "answer": 3,
+    "why": "Across the papers reviewed, added complexity did not improve forecasts, and it raised errors in the quantitative comparisons."
+   },
+   {
+    "q": "Why is the razor not a proof that the simple answer is right?",
+    "options": [
+     "Ockham rejected it",
+     "The simplest explanation can be ruled out when new data arrive",
+     "It only works on old data",
+     "Simple explanations are always wrong"
+    ],
+    "answer": 1,
+    "why": "Science keeps the simplest explanation consistent with current data and stays open to more complex ones."
+   }
+  ],
+  "day": 8,
+  "order": 23,
+  "share": true
+ },
+ {
+  "id": "mind-5",
+  "topic": "mind",
+  "title": "Low skill, high self-ratings, and a fair warning",
+  "body": [
+   "The Dunning-Kruger effect is the tendency of people with low skill in a specific area to rate their ability too highly. David Dunning and Justin Kruger studied it in 1999. In their first studies, students in the bottom quarter on logic, grammar and humor tests scored around the 12th percentile but ranked themselves around the 62nd.",
+   "People often misquote it as 'unintelligent people are overconfident.' It is about particular skills, and low performers still rate themselves below high performers. Dunning and Kruger proposed that a lack of skill also blocks the ability to spot your own mistakes. The article says that explanation is not universally accepted.",
+   "The biggest criticism is statistical. When two measures, such as actual and self-rated performance, are not perfectly linked, people picked for a very low score will tend to rate higher on the other measure. Add the common habit of rating ourselves above average and you get a similar pattern. Most researchers agree this regression to the mean must be accounted for. Dunning replied that self-misjudgments are real whatever the cause."
+  ],
+  "takeaway": "Overestimating a weak skill is real, but how much of the famous pattern is a statistical artifact is still argued.",
+  "source": {
+   "title": "Dunning-Kruger effect",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1386022984, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In the first studies, where did bottom-quartile performers rank themselves?",
+    "options": [
+     "Around the 12th percentile",
+     "Around the 62nd percentile",
+     "Around the 50th percentile",
+     "Around the 99th percentile"
+    ],
+    "answer": 1,
+    "why": "They scored around the 12th percentile but ranked themselves around the 62nd."
+   },
+   {
+    "q": "What is the main statistical criticism of the effect?",
+    "options": [
+     "Regression toward the mean can produce a similar pattern",
+     "The samples were too old",
+     "Nobody overestimates their skills",
+     "The tests were too easy"
+    ],
+    "answer": 0,
+    "why": "Regression to the mean plus the better-than-average effect could explain much of the pattern."
+   },
+   {
+    "q": "Does the effect claim low performers are as confident as high performers?",
+    "options": [
+     "Yes, always",
+     "Only in logic tests",
+     "Only in groups",
+     "No, they still rate themselves lower than high performers"
+    ],
+    "answer": 3,
+    "why": "Low performers overestimate, but their confidence stays below that of high performers."
+   }
+  ],
+  "day": 9,
+  "order": 24,
+  "share": true
+ },
+ {
+  "id": "money-5",
+  "topic": "money",
+  "title": "The price of the road not taken",
+  "body": [
+   "The opportunity cost of a choice is the value of the best alternative you give up. It shows up whenever resources are limited and you must pick between options that exclude each other. It is not only about money. Lost time, pleasure or any other benefit you pass up counts too.",
+   "The article separates two kinds. Explicit costs are direct payments, like buying supplies. Implicit costs are what your own time or resources could have earned elsewhere. Its example: someone leaves work for an hour and spends $200 on office supplies. The explicit cost is the $200. If that person earns $25 an hour, the implicit cost is the $25 they could have earned instead.",
+   "Some things are left out. Sunk costs, money already spent and not recoverable, should not steer present decisions. Businesses use the idea to compare economic profit with accounting profit. In the article's simplified case, starting a business shows $10,000 in accounting profit but negative $30,000 in economic profit once the best alternative is counted, which suggests it may not be the wise choice."
+  ],
+  "takeaway": "Every choice costs the best option you did not take, including your time, not just the money you spend.",
+  "source": {
+   "title": "Opportunity cost",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Opportunity_cost",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1386354286, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What is opportunity cost?",
+    "options": [
+     "The price on the tag",
+     "The value of the best alternative given up",
+     "Total money spent last year",
+     "A fee for borrowing"
+    ],
+    "answer": 1,
+    "why": "It is the value of the best option you pass up when you choose."
+   },
+   {
+    "q": "Someone could have earned $25 in the hour spent shopping. What is that $25?",
+    "options": [
+     "An explicit cost",
+     "A sunk cost",
+     "A tax",
+     "An implicit cost"
+    ],
+    "answer": 3,
+    "why": "Income you gave up by using your time elsewhere is an implicit cost."
+   },
+   {
+    "q": "How should sunk costs affect a present decision?",
+    "options": [
+     "They should not influence it",
+     "They should decide it",
+     "They double the cost",
+     "They count as profit"
+    ],
+    "answer": 0,
+    "why": "Sunk costs are already spent and cannot be recovered, so they should not drive choices."
+   }
+  ],
+  "day": 9,
+  "order": 25,
+  "share": true
+ },
+ {
+  "id": "science-5",
+  "topic": "science",
+  "title": "The greenhouse effect is not about glass",
+  "body": [
+   "Sunlight reaches Earth mostly as shortwave radiation, visible and near-infrared light. The atmosphere absorbs only about 23 percent of it. The warmed surface then sends energy back out as longwave radiation, and the atmosphere absorbs about 90 percent of that. A gas counts as a greenhouse gas if it absorbs longwave radiation, so heat leaves more slowly.",
+   "The name is a little misleading. A garden greenhouse holds heat mainly by blocking the movement of air. The atmosphere works differently, by slowing the escape of thermal radiation. Nitrogen and oxygen, which make up more than 99 percent of dry air, barely absorb longwave radiation at all, because their molecules are simple and symmetrical.",
+   "The effect is natural and useful. Without it, Earth's average surface temperature would be about minus 18 °C, rather than roughly 14 °C. Venus shows the other extreme: its air is about 97 percent carbon dioxide, and its surface reaches around 462 °C even though it absorbs less sunlight than Earth. On Earth, burning fossil fuels has added carbon dioxide and methane, and about 1.2 °C of warming had occurred by 2023."
+  ],
+  "takeaway": "Greenhouse gases slow the loss of heat to space, which keeps Earth habitable, and adding more of them warms the planet further.",
+  "source": {
+   "title": "Greenhouse effect",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Greenhouse_effect",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1388315324, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "How does a garden greenhouse mainly keep heat in?",
+    "options": [
+     "By absorbing longwave radiation",
+     "By reflecting sunlight",
+     "By blocking the movement of air",
+     "By creating carbon dioxide"
+    ],
+    "answer": 2,
+    "why": "Greenhouses mainly block convection, unlike the atmosphere."
+   },
+   {
+    "q": "Roughly what would Earth's average surface temperature be without the greenhouse effect?",
+    "options": [
+     "About minus 18 °C",
+     "About 14 °C",
+     "About 33 °C",
+     "About 462 °C"
+    ],
+    "answer": 0,
+    "why": "The article gives about minus 18 °C, versus roughly 14 °C with it."
+   },
+   {
+    "q": "Why do nitrogen and oxygen barely absorb longwave radiation?",
+    "options": [
+     "They are too heavy",
+     "Their symmetrical molecules are not infrared active",
+     "They only exist high in the sky",
+     "They are radioactive"
+    ],
+    "answer": 1,
+    "why": "Simple symmetrical molecules lack the property needed to absorb it."
+   }
+  ],
+  "day": 9,
+  "order": 26,
+  "share": true
+ },
+ {
+  "id": "history-5",
+  "topic": "history",
+  "title": "Spinning thread: how machines changed cotton",
+  "body": [
+   "The Industrial Revolution began in Great Britain around 1760 and spread to continental Europe and the United States by about 1840. Historians debate exactly when it started and ended, but they agree on where the change first showed up most clearly: textiles. Textiles became the leading industry for employment and value of output, with cotton at the front.",
+   "Follow the thread, literally. James Hargreaves invented the multi-spindle spinning jenny in 1764. Richard Arkwright patented the water frame in 1769 and used water power at a mill in Cromford. Samuel Crompton's spinning mule of 1779 mixed both ideas and made finer thread at lower cost. Powered cotton spinning raised output per worker by a factor of around 500.",
+   "The numbers show the shift. In 1750 Britain imported 2.5 million pounds of raw cotton, mostly spun by hand in homes. By 1800 the textile industry used 52 million pounds, and by 1850 it used 588 million. Not everyone benefited quickly, though. Some historians say living standards did not improve meaningfully until the 20th century."
+  ],
+  "takeaway": "Machines for spinning cotton, powered first by water and then steam, turned home craft into factory industry and drove the early Industrial Revolution.",
+  "source": {
+   "title": "Industrial Revolution",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389126710, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Which industry was first to use modern production methods?",
+    "options": [
+     "Banking",
+     "Shipbuilding",
+     "Coal mining",
+     "Textiles"
+    ],
+    "answer": 3,
+    "why": "Textiles were the first to use modern production methods and became the dominant industry."
+   },
+   {
+    "q": "Who patented the water frame in 1769?",
+    "options": [
+     "Richard Arkwright",
+     "James Hargreaves",
+     "Samuel Crompton",
+     "Eli Whitney"
+    ],
+    "answer": 0,
+    "why": "Arkwright patented the water frame, which used water power at Cromford."
+   },
+   {
+    "q": "About how much did powered cotton spinning raise output per worker?",
+    "options": [
+     "Twofold",
+     "Tenfold",
+     "About 500 times",
+     "A thousand times"
+    ],
+    "answer": 2,
+    "why": "Mechanised, powered cotton spinning raised output per worker by a factor of around 500."
+   }
+  ],
+  "day": 10,
+  "order": 27,
+  "share": true
+ },
+ {
+  "id": "health-5",
+  "topic": "health",
+  "title": "Stress: helpful in bursts, harmful for weeks",
+  "body": [
+   "Stress is how your brain and body respond to a challenge or demand. Your body releases hormones that make you alert and ready to act, and they can raise your blood pressure, heart rate and blood sugar. This is sometimes called the fight or flight response.",
+   "Not all stress is bad. The jolt you feel when a car pulls out in front of you helps you brake fast, and a deadline can push you to finish your work, after which the stress fades. The trouble is stress that lasts for weeks or months. Then your body acts as if it is always in danger, which can mean more illness, stomach problems, trouble sleeping and headaches, and may play a part in serious health problems.",
+   "The page suggests simple steps: regular exercise (a 30-minute daily walk is one example), relaxing activities, enough sleep, less caffeine, deciding what can wait, and asking friends or family for support. Get help if severe symptoms last 2 weeks or more."
+  ],
+  "takeaway": "A little short-term stress can help, but stress that lasts for weeks deserves attention, and help is available if it will not ease.",
+  "source": {
+   "title": "Stress",
+   "publisher": "MedlinePlus, National Library of Medicine",
+   "url": "https://medlineplus.gov/stress.html",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://medlineplus.gov/about/using/usingcontent/",
+   "note": "Summarized from the page, read 2026-12-07. General information, not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "What is the response to stress sometimes called?",
+    "options": [
+     "Rest and digest",
+     "Fight or flight",
+     "Sleep and wake",
+     "Hold and release"
+    ],
+    "answer": 1,
+    "why": "The page calls the alert, ready-to-act response fight or flight."
+   },
+   {
+    "q": "Which stress is most likely to harm health?",
+    "options": [
+     "A brief jolt while driving",
+     "A deadline that ends",
+     "Stress that lasts a long time",
+     "A moment of surprise"
+    ],
+    "answer": 2,
+    "why": "The page says stress that lasts a long time can harm your health."
+   },
+   {
+    "q": "How long should severe symptoms last before you ask a provider for help?",
+    "options": [
+     "2 weeks or more",
+     "2 days",
+     "1 hour",
+     "6 months"
+    ],
+    "answer": 0,
+    "why": "The page says to get help if severe symptoms last 2 weeks or more."
+   }
+  ],
+  "day": 10,
+  "order": 28,
+  "share": true
+ },
+ {
+  "id": "think-5",
+  "topic": "think",
+  "title": "Why a 95% accurate test can mislead",
+  "body": [
+   "The base rate fallacy happens when we focus on facts about one case and forget how common the thing is overall. That background frequency is the base rate, and ignoring it can make a good test look like a better guide than it is.",
+   "The article gives a breathalyzer example. The device never misses a drunk driver but wrongly flags 5% of sober ones. One driver in a thousand is drunk. An officer stops a driver at random, the test says drunk, and many people guess the chance is around 95%. The correct figure is about 2%. Out of 1,000 drivers, 1 drunk driver tests positive, but so do roughly 50 sober ones.",
+   "This is sometimes called the false positive paradox. When a condition is rare, even a test with a low false positive rate produces more false alarms than true hits, because the healthy group is so much bigger. The math also assumes the stop really was random. If the driver was pulled over for weaving, the numbers change."
+  ],
+  "takeaway": "When you get a positive result, ask how common the condition was to begin with before trusting the test's accuracy.",
+  "source": {
+   "title": "Base rate fallacy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389274478, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In the breathalyzer example, about how likely is a driver with a positive test to be drunk?",
+    "options": [
+     "95%",
+     "50%",
+     "About 2%",
+     "About 20%"
+    ],
+    "answer": 2,
+    "why": "Only 1 of roughly 51 positive results is a truly drunk driver."
+   },
+   {
+    "q": "Why are there so many false positives in the example?",
+    "options": [
+     "The device is broken",
+     "Sober drivers vastly outnumber drunk ones, so even 5% of them adds up",
+     "Drunk drivers hide",
+     "The officers are biased"
+    ],
+    "answer": 1,
+    "why": "A small error rate applied to a huge healthy group outweighs the few true cases."
+   },
+   {
+    "q": "What is the base rate?",
+    "options": [
+     "The test's price",
+     "How often a result is repeated",
+     "The speed of a test",
+     "How common the condition is in the overall population"
+    ],
+    "answer": 3,
+    "why": "It is the general prevalence that people tend to ignore when they focus on one case."
+   }
+  ],
+  "day": 10,
+  "order": 29,
+  "share": true
+ },
+ {
+  "id": "mind-6",
+  "topic": "mind",
+  "title": "The sweet spot between bored and overwhelmed",
+  "body": [
+   "Flow is the state of being so absorbed in an activity that time seems to change and the effort feels easy. Psychologist Mihaly Csikszentmihalyi presented the idea in his 1975 book. He began studying it after noticing artists who got so lost in their work that they ignored food, water and sleep. People he interviewed described it as being carried along by a current.",
+   "The key ingredient is balance between the challenge of a task and your skill. Too easy and you feel apathy or boredom. Too hard and you feel anxiety. The article reports Csikszentmihalyi's advice: raise the challenge if the task is too easy, or build new skills if it is too hard. A musician moving to a slightly harder piece is the same move.",
+   "The article also lists cautions. Flow is usually measured by self-report afterward, which may not capture what happened in the moment. And Csikszentmihalyi himself warned that flow-producing activities can become addictive. He said whether a particular instance of flow is good depends on wider social standards, not only on how it feels."
+  ],
+  "takeaway": "Match the difficulty to your skill, nudging it up as you improve, but remember that feeling absorbed is not automatically good.",
+  "source": {
+   "title": "Flow (psychology)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flow_(psychology)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389970357, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Which pairing most supports flow?",
+    "options": [
+     "Challenge matched to skill",
+     "Easy task, low skill",
+     "Hard task, low skill",
+     "No challenge at all"
+    ],
+    "answer": 0,
+    "why": "Flow needs a balance between challenge and skill."
+   },
+   {
+    "q": "What did Csikszentmihalyi notice in artists that led to his research?",
+    "options": [
+     "They worked only at night",
+     "They avoided feedback",
+     "They ignored food, water and sleep while absorbed",
+     "They always worked in groups"
+    ],
+    "answer": 2,
+    "why": "Artists got so immersed they disregarded basic needs."
+   },
+   {
+    "q": "Why might self-reported flow be unreliable?",
+    "options": [
+     "People never answer",
+     "It is always exaggerated",
+     "It cannot be named",
+     "It is reported after the fact"
+    ],
+    "answer": 3,
+    "why": "Reports given afterward may not capture the in-the-moment experience."
+   }
+  ],
+  "day": 11,
+  "order": 30,
+  "share": true
+ },
+ {
+  "id": "money-6",
+  "topic": "money",
+  "title": "Not all your eggs in one basket",
+  "body": [
+   "Diversification means spreading money around so that no single asset or risk can do too much damage. The old proverb about not putting all your eggs in one basket captures it. Drop one basket and you lose one egg's worth, not everything, though many baskets can add costs.",
+   "Compare holding one stock with holding twenty. The article notes it is not unusual for a single stock to fall 50% in a year. It is less common for a portfolio of 20 randomly chosen stocks to fall that far, and even less likely if they come from different industries, company sizes and asset types.",
+   "Diversification does not promise higher returns. A diversified portfolio can never beat the single best performer, but it also always beats the single worst. In other words, it narrows the range of possible outcomes. There is no magic number of holdings. The article mentions 30 as a common figure, as few as 10 if carefully chosen, and a 1985 book finding most of the benefit comes from the first 15 or 20 stocks."
+  ],
+  "takeaway": "Diversifying narrows the range of outcomes by limiting damage from any one holding, without guaranteeing better returns.",
+  "source": {
+   "title": "Diversification (finance)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diversification_(finance)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1385420052, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does diversification aim to do?",
+    "options": [
+     "Guarantee higher returns",
+     "Remove all risk",
+     "Reduce exposure to any one asset or risk",
+     "Pick the single best stock"
+    ],
+    "answer": 2,
+    "why": "It spreads capital so one asset or risk matters less."
+   },
+   {
+    "q": "Compared with the single best investment, a diversified portfolio's return is...",
+    "options": [
+     "Always lower, unless all returns are identical",
+     "Always higher",
+     "Always equal",
+     "Always negative"
+    ],
+    "answer": 0,
+    "why": "It cannot exceed the top performer, but it also avoids the worst."
+   },
+   {
+    "q": "How many holdings are needed to be diversified?",
+    "options": [
+     "Exactly 5",
+     "There is no magic number",
+     "Exactly 100",
+     "At least 1,000"
+    ],
+    "answer": 1,
+    "why": "The article says no magic number exists; 30 is often quoted and 10 can work if well chosen."
+   }
+  ],
+  "day": 11,
+  "order": 31,
+  "share": true
+ },
+ {
+  "id": "science-6",
+  "topic": "science",
+  "title": "Peppered moths and the soot",
+  "body": [
+   "Natural selection is the uneven survival and reproduction of individuals because of their traits. It needs two things: variation within a group, and traits that can be inherited. When some variants leave more offspring, those traits become more common over generations. Charles Darwin and Alfred Russel Wallace presented the idea in 1858, and Darwin's book followed in 1859.",
+   "A classic example is the peppered moth in Britain, which comes in light and dark forms. During the Industrial Revolution, soot blackened many of the trees the moths rested on. Dark moths hid better from predators, so more of them survived and had dark offspring. Within about fifty years of the first dark moth being caught, nearly all the moths in industrial Manchester were dark.",
+   "Then the story reversed. After the Clean Air Act of 1956, the dark moths became rare again. Darwin did all this reasoning before genetics existed, and later work found that the dark color traces to a transposable element inserted into the gene cortex. The article also notes a recent study finding that pale moths match lichen backgrounds more closely than dark ones."
+  ],
+  "takeaway": "Natural selection works on inherited differences between individuals, so a group changes when the environment favors some traits over others.",
+  "source": {
+   "title": "Natural selection",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Natural_selection",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1388497381, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What two things does natural selection need to work?",
+    "options": [
+     "Mutations and fossils",
+     "Predators and soot",
+     "Large populations and warm weather",
+     "Variation and heritable traits"
+    ],
+    "answer": 3,
+    "why": "Traits must differ between individuals and be passed on."
+   },
+   {
+    "q": "Why did dark peppered moths become common in industrial Manchester?",
+    "options": [
+     "Soot-darkened trees hid them better from predators",
+     "Dark moths were bigger",
+     "Light moths migrated away",
+     "Soot changed the moths' genes"
+    ],
+    "answer": 0,
+    "why": "Better camouflage meant more survival and more dark offspring."
+   },
+   {
+    "q": "What happened after the Clean Air Act of 1956?",
+    "options": [
+     "Moths stopped reproducing",
+     "Light moths disappeared",
+     "Dark moths became rare again",
+     "Nothing changed"
+    ],
+    "answer": 2,
+    "why": "The balance reversed, which shows selection responding to the environment."
+   }
+  ],
+  "day": 11,
+  "order": 32,
+  "share": true
+ },
+ {
+  "id": "history-6",
+  "topic": "history",
+  "title": "Magna Carta: a failed deal that became a symbol",
+  "body": [
+   "Magna Carta was sealed by King John of England at Runnymede on 15 June 1215. Rebel barons were angry about heavy taxes and an unpopular king, and the charter was meant to make peace. It promised protection of church rights, protection from illegal imprisonment, swift justice, and limits on feudal payments. A council of 25 barons would watch over the king.",
+   "It did not work. Neither side stood by the deal, and Pope Innocent III declared the charter void. Within about three months war broke out. After John died, his son's government reissued the charter in 1216, and later versions followed. Edward I's 1297 version is the one that went into English statute law.",
+   "Its fame grew later. In the early 17th century, lawyers such as Sir Edward Coke used it against the claims of kings. Most historians now say the 1215 charter dealt mainly with the king and his barons, not ordinary people, and that the idea of it as a universal rights charter is a later myth. Yet it remains a powerful symbol of liberty, and three of its clauses still stand in the 1297 version."
+  ],
+  "takeaway": "Magna Carta failed as a 1215 peace treaty, but later generations reinterpreted it into a lasting symbol of liberty under law.",
+  "source": {
+   "title": "Magna Carta",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magna_Carta",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389488788, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What was the original purpose of the 1215 charter?",
+    "options": [
+     "To end a war with France",
+     "To crown a new king",
+     "To make peace between King John and rebel barons",
+     "To create the first Parliament"
+    ],
+    "answer": 2,
+    "why": "It was drafted to make peace between the unpopular king and a group of rebel barons."
+   },
+   {
+    "q": "What did Pope Innocent III do?",
+    "options": [
+     "He declared the charter void",
+     "He signed it as a witness",
+     "He wrote it with the barons",
+     "He sent troops to Runnymede"
+    ],
+    "answer": 0,
+    "why": "He declared it null and void of all validity, and war followed."
+   },
+   {
+    "q": "How do most historians now view Magna Carta's 1215 meaning?",
+    "options": [
+     "As a charter for every person in England",
+     "As a French treaty",
+     "As a list of laws still fully in force",
+     "Mainly about the king and barons, with the universal rights idea a later myth"
+    ],
+    "answer": 3,
+    "why": "The majority see the universal-rights reading as a myth created centuries later."
+   }
+  ],
+  "day": 12,
+  "order": 33,
+  "share": true
+ },
+ {
+  "id": "health-6",
+  "topic": "health",
+  "title": "Sun protection in six habits",
+  "body": [
+   "Ultraviolet (UV) rays are an invisible form of radiation that can pass through your skin and damage your skin cells. A sunburn is a sign of that damage, and a suntan is not healthy either, since it appears after the sun's rays have already killed some cells and damaged others.",
+   "UV rays can harm your skin during any season or temperature, and can also cause eye problems, wrinkles, skin spots and skin cancer. The page gives a short list of ways to protect yourself: stay out of the sun when it is strongest, between 10 a.m. and 2 p.m., use sunscreen with an SPF of 15 or higher, wear protective clothing, wear wraparound sunglasses with 100% UV protection, and avoid sunlamps and tanning beds.",
+   "For example, on a cool, cloudy morning walk you would still wear sunscreen, since UV damage does not depend on the weather feeling hot. Also check your skin regularly. Changes in the size, shape, color or feel of birthmarks, moles and spots are a sign of skin cancer."
+  ],
+  "takeaway": "UV damage happens in any season, so combine shade at midday, sunscreen, clothing, sunglasses and regular skin checks.",
+  "source": {
+   "title": "Sun Exposure",
+   "publisher": "MedlinePlus, National Library of Medicine",
+   "url": "https://medlineplus.gov/sunexposure.html",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://medlineplus.gov/about/using/usingcontent/",
+   "note": "Summarized from the page, read 2026-12-07. General information, not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "When is the sun strongest, according to the page?",
+    "options": [
+     "Between 6 a.m. and 8 a.m.",
+     "Between 10 a.m. and 2 p.m.",
+     "Between 3 p.m. and 5 p.m.",
+     "Between 7 p.m. and 9 p.m."
+    ],
+    "answer": 1,
+    "why": "The page says to stay out of the sun when it is strongest, between 10 a.m. and 2 p.m."
+   },
+   {
+    "q": "What SPF does the page recommend at minimum?",
+    "options": [
+     "SPF 2",
+     "SPF 5",
+     "SPF 8",
+     "SPF 15 or higher"
+    ],
+    "answer": 3,
+    "why": "The page recommends sunscreen with an SPF of 15 or higher."
+   },
+   {
+    "q": "Can UV rays damage skin in cool weather?",
+    "options": [
+     "No, only in summer",
+     "Yes, during any season or temperature",
+     "Only on cloudy days",
+     "Only at the beach"
+    ],
+    "answer": 1,
+    "why": "UV rays can cause skin damage during any season or at any temperature."
+   }
+  ],
+  "day": 12,
+  "order": 34,
+  "share": true
+ },
+ {
+  "id": "think-6",
+  "topic": "think",
+  "title": "Marcus Aurelius on difficult people",
+  "body": [
+   "Marcus Aurelius, Roman emperor, wrote notes to himself that we now call the Meditations. Book 2 includes a morning exercise. In George Long's 1862 translation it begins: \"Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial.\"",
+   "This is not gloom. He says such people behave this way because they do not know what is good and what is bad. He sees even a wrongdoer as akin to himself, sharing the same intelligence, so he reasons that he cannot be harmed by them and cannot be angry with or hate his kinsman.",
+   "His image for this is the body. People are made for co-operation, like feet, like hands, like eyelids, like the rows of teeth, and to act against one another is contrary to nature. The practice works like a rehearsal. Picture a rude customer or a pushy coworker before the day starts, and their arrival is less of a shock and leaves less room for anger."
+  ],
+  "takeaway": "Expect difficult people before the day begins, and remember they are kin working from ignorance, so there is less to be angry about.",
+  "source": {
+   "title": "Thoughts of Marcus Aurelius Antoninus (Meditations), Book 2",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/15877",
+   "license": "Public domain",
+   "licenseUrl": "https://www.gutenberg.org/policy/permission.html",
+   "note": "Translated by George Long, 1862; the translation is in the public domain. Short quote and explanation in the app's own words (Project Gutenberg ebook 15877, read 2026-12-07)."
+  },
+  "quiz": [
+   {
+    "q": "What does Marcus tell himself to expect each morning?",
+    "options": [
+     "A calm and friendly day",
+     "Meeting busybodies, ungrateful and deceitful people",
+     "A visit from the gods",
+     "Bad weather"
+    ],
+    "answer": 1,
+    "why": "The passage lists the difficult types he will meet, so they do not catch him off guard."
+   },
+   {
+    "q": "Why does he say he cannot be truly angry with a wrongdoer?",
+    "options": [
+     "Wrongdoers are weak",
+     "Anger is against Roman law",
+     "He sees them as kin who share the same intelligence",
+     "He has no time for it"
+    ],
+    "answer": 2,
+    "why": "He calls the person his kinsman, so anger and hatred do not make sense to him."
+   },
+   {
+    "q": "Which image does he use for people working together?",
+    "options": [
+     "A river and its banks",
+     "Feet, hands, eyelids and rows of teeth",
+     "A ship and its crew",
+     "Stars in the sky"
+    ],
+    "answer": 1,
+    "why": "People are made for co-operation like parts of the body, and acting against each other is contrary to nature."
+   }
+  ],
+  "day": 12,
+  "order": 35,
+  "share": true
+ },
+ {
+  "id": "mind-7",
+  "topic": "mind",
+  "title": "Why a loss stings more than a gain pleases",
+  "body": [
+   "Loss aversion is the tendency to feel a loss more strongly than a gain of the same size. Daniel Kahneman and Amos Tversky named it in 1979 as part of prospect theory. In the article's summary, losses are often treated as if they were about twice as big as equal gains. It differs from risk aversion, which is about preferring a sure outcome over an uncertain one.",
+   "Framing shows it. A $5 discount and a $5 surcharge avoided are the same change in price, yet they can affect shoppers differently. Trial periods and rebates also lean on it: once you own something, giving it up feels like a loss, so you value it more.",
+   "The article is clear that this is debated. Some studies found no loss aversion, and one explanation is that it does not appear with small amounts of money. David Gal argued that inertia explains many findings credited to it. A 2019 study replicated loss aversion in five samples and cast doubt on those critiques. Another view, loss attention, says losses get more attention rather than more weight."
+  ],
+  "takeaway": "Losses often feel bigger than equal gains, yet how strong, how general and why remain argued among researchers.",
+  "source": {
+   "title": "Loss aversion",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loss_aversion",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1383720451, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Roughly how big do losses tend to feel compared with equal gains?",
+    "options": [
+     "Half as big",
+     "About twice as big",
+     "The same",
+     "Ten times as big"
+    ],
+    "answer": 1,
+    "why": "Empirically, losses tend to be treated as if they were about twice as large."
+   },
+   {
+    "q": "How does loss aversion differ from risk aversion?",
+    "options": [
+     "They are identical",
+     "Risk aversion only applies to gains",
+     "Loss aversion only applies to time",
+     "Loss aversion is about framing losses; risk aversion is valuing an uncertain outcome below its expected value"
+    ],
+    "answer": 3,
+    "why": "The article warns not to confuse them; risk aversion is about uncertain outcomes."
+   },
+   {
+    "q": "What does 'loss attention' propose?",
+    "options": [
+     "Losses draw more attention without extra weight",
+     "Losses carry more weight",
+     "Gains are ignored",
+     "Losses are always avoided"
+    ],
+    "answer": 0,
+    "why": "Loss attention says losses get more attention, not more subjective weight."
+   }
+  ],
+  "day": 13,
+  "order": 36,
+  "share": true
+ },
+ {
+  "id": "money-7",
+  "topic": "money",
+  "title": "How a number sums up your credit",
+  "body": [
+   "A credit score is a number built from your credit history and credit report. Lenders use it to estimate how likely you are to repay debts. The classic FICO score runs from 300 to 850, and higher means lower risk. Scores can differ a bit between the three big bureaus, Experian, Equifax and TransUnion, because their files may hold different information.",
+   "The exact formulas are secret, but FICO has shared five areas it weighs: payment history (35%), debt burden (30%), length of credit history (15%), types of credit used (10%) and recent searches for credit (10%). The article says factors like income, employment, age and assets are not part of the score.",
+   "One piece is the utilization ratio, the amount owed divided by the amount of credit available. Say one card has a $500 balance on a $1,000 limit and another has $700 on a $2,000 limit. That is $1,200 owed of $3,000, or 40 percent. Lower is generally better. Applying for credit creates a hard inquiry that can hurt, while checking your own report is a soft inquiry that does not count."
+  ],
+  "takeaway": "A credit score summarizes your borrowing history, weighing payments, debts, history length, credit types and new applications.",
+  "source": {
+   "title": "Credit score in the United States",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Credit_score_in_the_United_States",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1387300015, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does a lender use a credit score to estimate?",
+    "options": [
+     "Your yearly income",
+     "The chance you will repay debts",
+     "Your age",
+     "The value of your home"
+    ],
+    "answer": 1,
+    "why": "A credit score estimates how likely someone is to repay debts and meet obligations."
+   },
+   {
+    "q": "Which area carries the largest share in the FICO makeup the article lists?",
+    "options": [
+     "Types of credit used",
+     "Recent searches for credit",
+     "Payment history",
+     "Length of credit history"
+    ],
+    "answer": 2,
+    "why": "Payment history is listed at 35%, the largest piece."
+   },
+   {
+    "q": "A person owes $1,200 across cards with $3,000 in total limits. What is the utilization ratio?",
+    "options": [
+     "30 percent",
+     "25 percent",
+     "60 percent",
+     "40 percent"
+    ],
+    "answer": 3,
+    "why": "$1,200 divided by $3,000 is 40 percent."
+   }
+  ],
+  "day": 13,
+  "order": 37,
+  "share": true
+ },
+ {
+  "id": "science-7",
+  "topic": "science",
+  "title": "Resistance belongs to the microbe, not to you",
+  "body": [
+   "A common mix-up is thinking your body becomes resistant to antibiotics. According to the article, resistance is a property of the microbe, not of the person or animal it infects. A microbe is resistant when a drug that once treated it no longer does. Antibiotic resistance is the form that concerns bacteria.",
+   "It comes from natural selection. Random mutations sometimes help a microbe survive a drug. When the drug is used, susceptible microbes die and the resistant ones multiply. Bacteria can also swap genes, called horizontal gene transfer, so a resistance gene can spread, even from a harmless microbe to one that causes disease.",
+   "Misuse speeds the process up. US studies found that the reason for treatment, the drug chosen or the length of treatment was wrong in up to half of the cases examined, and about a third of outpatient antibiotic prescriptions in 2010 and 2011 were not necessary. The World Health Organization estimated that bacterial resistance directly caused 1.27 million deaths in 2019. The right drug, dose and duration, and good hospital hygiene, are the main defenses."
+  ],
+  "takeaway": "Bacteria become resistant, not people, and every unnecessary or badly used antibiotic gives resistant microbes a better chance to spread.",
+  "source": {
+   "title": "Antimicrobial resistance",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389045320, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "According to the article, what has the property of resistance?",
+    "options": [
+     "The patient",
+     "The drug",
+     "The hospital",
+     "The microbe"
+    ],
+    "answer": 3,
+    "why": "Resistance is a property of the microbe, not the person infected."
+   },
+   {
+    "q": "What is horizontal gene transfer?",
+    "options": [
+     "Microbes passing genes to other microbes",
+     "A drug entering the bloodstream",
+     "A mutation inside one cell only",
+     "Doctors sharing prescriptions"
+    ],
+    "answer": 0,
+    "why": "It lets a resistance gene move between microbes, even across species."
+   },
+   {
+    "q": "What does proper antibiotic use mean?",
+    "options": [
+     "Stopping after one day",
+     "Taking antibiotics for every cold",
+     "The correct drug, dose and duration",
+     "Using the strongest drug always"
+    ],
+    "answer": 2,
+    "why": "The article names the correct drug, dose and duration as essential."
+   }
+  ],
+  "day": 13,
+  "order": 38,
+  "share": true
+ },
+ {
+  "id": "history-7",
+  "topic": "history",
+  "title": "Who destroyed the Library of Alexandria?",
+  "body": [
+   "The Library of Alexandria was part of a research institution called the Mouseion. It was probably built under Ptolemy II, and the Ptolemaic kings worked to collect all knowledge. According to the writer Galen, books found on ships in port were copied, with the originals kept. No one knows how many scrolls it held. Estimates run from 40,000 to 700,000.",
+   "The popular story names one fire, but the evidence is thin. Julius Caesar's soldiers set fire to ships in 48 BC, and the blaze spread near the docks. Seneca, quoting Livy, says 40,000 scrolls were lost. Plutarch says the great library burned. Cassius Dio mentions only warehouses of books. The geographer Strabo visited the Mouseion around 20 BC, so something survived or was rebuilt.",
+   "Other blows came later: a fight for the city in the 270s that probably destroyed whatever remained, and the demolition of the daughter library at the Serapeum in 391 AD. The tale that Caliph Omar burned the books in 642 first appears centuries afterwards, and scholars doubt it. What is uncertain is exactly when, how and whether any single event ended the Library. Gradual decline seems likely."
+  ],
+  "takeaway": "The Library probably faded through neglect and several attacks rather than one fire, and the exact end remains uncertain.",
+  "source": {
+   "title": "Library of Alexandria",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1388115027, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What do we know about how many scrolls the Library held?",
+    "options": [
+     "Exactly 700,000",
+     "Exactly 40,000",
+     "About a million",
+     "It is unknown, with estimates from 40,000 to 700,000"
+    ],
+    "answer": 3,
+    "why": "The size of the collection cannot be determined with certainty."
+   },
+   {
+    "q": "What did the geographer Strabo's visit around 20 BC suggest?",
+    "options": [
+     "The Library was totally destroyed by Caesar",
+     "The Mouseion survived or was rebuilt after Caesar's fire",
+     "The Library had moved to Rome",
+     "Caliph Omar had burned it"
+    ],
+    "answer": 1,
+    "why": "His visit decades after the fire suggests the Mouseion survived or was rebuilt."
+   },
+   {
+    "q": "Why do scholars doubt the story of Caliph Omar burning the books?",
+    "options": [
+     "No Arabic source mentions it",
+     "It happened in 48 BC",
+     "It first appears centuries after 642",
+     "The Serapeum still stood"
+    ],
+    "answer": 2,
+    "why": "The story is recorded long afterwards, and the Library was likely long gone by then."
+   }
+  ],
+  "day": 14,
+  "order": 39,
+  "share": true
+ },
+ {
+  "id": "health-7",
+  "topic": "health",
+  "title": "Vitamins and minerals: mostly from food",
+  "body": [
+   "Vitamins are substances your body needs to grow and develop normally, and there are 13 of them: vitamin A, the B vitamins, vitamin C, D, E and K. You can usually get all of them from the foods you eat, and your body can make vitamins D and K itself. People on a vegetarian diet may need a vitamin B12 supplement.",
+   "Minerals are another group of nutrients. Your body uses them for jobs such as keeping your bones, muscles, heart and brain working, and for making enzymes and hormones. Macrominerals, like calcium and potassium, are needed in larger amounts, while trace minerals, like iron and zinc, are needed in small amounts.",
+   "The best way to get enough of both is a balanced diet with a variety of foods. Supplements are sometimes needed, but it is a good idea to ask your provider first, because high doses of some vitamins can cause problems. Some people need less of a mineral, for example people with chronic kidney disease, who need to limit high-potassium foods."
+  ],
+  "takeaway": "Eat a varied, balanced diet to cover vitamins and minerals, and talk with a provider before starting supplements.",
+  "source": {
+   "title": "Vitamins",
+   "publisher": "MedlinePlus, National Library of Medicine",
+   "url": "https://medlineplus.gov/vitamins.html",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://medlineplus.gov/about/using/usingcontent/",
+   "note": "Summarized from the page, read 2026-12-07. General information, not medical advice. Mineral facts come from the Minerals page, https://medlineplus.gov/minerals.html, also read 2026-12-07."
+  },
+  "quiz": [
+   {
+    "q": "How many vitamins does your body need?",
+    "options": [
+     "7",
+     "9",
+     "13",
+     "20"
+    ],
+    "answer": 2,
+    "why": "The page says there are 13 vitamins your body needs."
+   },
+   {
+    "q": "Which vitamins can your body make itself?",
+    "options": [
+     "A and C",
+     "D and K",
+     "B12 and E",
+     "C and E"
+    ],
+    "answer": 1,
+    "why": "The page says your body can also make vitamins D and K."
+   },
+   {
+    "q": "What is the best way to get enough vitamins?",
+    "options": [
+     "High-dose supplements",
+     "Skipping meals",
+     "A balanced diet with a variety of foods",
+     "Only fruit juice"
+    ],
+    "answer": 2,
+    "why": "The page says a balanced diet with a variety of foods is the best way."
+   }
+  ],
+  "day": 14,
+  "order": 40,
+  "share": true
+ },
+ {
+  "id": "think-7",
+  "topic": "think",
+  "title": "Epictetus: what is in our control",
+  "body": [
+   "The Enchiridion, or Manual, of Epictetus opens by sorting life into two piles. In George Long's translation, the first line is: \"Of things some are in our power, and others are not.\" In our power are opinion, desire, aversion, and in a word our own acts. Not in our power are \"the body, property, reputation, offices\".",
+   "Why sort them? Epictetus says that if you treat what belongs to others as your own, you will be hindered, will lament and will blame people. If you hold as yours only what is yours, no one can compel or hinder you. When something harsh shows up, he suggests telling it \"You are an appearance\" and checking which pile it belongs to.",
+   "Chapter 4 gives a plain example. Before you bathe, picture the scene: splashing, pushing, abuse, some stealing. Tell yourself you mean to bathe and also to keep your will in line with nature. Then if the bath is interrupted, you have not lost the thing you set out to protect."
+  ],
+  "takeaway": "Sort each worry into what is up to you and what is not, and put your effort only into the first.",
+  "source": {
+   "title": "A Selection from the Discourses of Epictetus with the Encheiridion",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/10661",
+   "license": "Public domain",
+   "licenseUrl": "https://www.gutenberg.org/policy/permission.html",
+   "note": "Translated by George Long (the Gutenberg text gives no year); the translation is in the public domain (ebook 10661, read 2026-12-07). Chapters 1 and 4 of the Encheiridion, explained in the app's own words."
+  },
+  "quiz": [
+   {
+    "q": "According to Epictetus, which of these is in our power?",
+    "options": [
+     "Our reputation",
+     "Our property",
+     "Our opinions and desires",
+     "Our offices"
+    ],
+    "answer": 2,
+    "why": "Opinion, desire and aversion are our own acts, while body, property, reputation and offices are not."
+   },
+   {
+    "q": "What does he say happens if you treat things belonging to others as your own?",
+    "options": [
+     "You become wealthy",
+     "You will be hindered, lament and blame others",
+     "You gain power",
+     "Nothing changes"
+    ],
+    "answer": 1,
+    "why": "He says you will be hindered, will lament, and will blame gods and men."
+   },
+   {
+    "q": "What is the point of picturing the bath scene in advance?",
+    "options": [
+     "To stay clean",
+     "To avoid public baths",
+     "To expect the usual hassles and keep your will in line with nature",
+     "To win an argument"
+    ],
+    "answer": 2,
+    "why": "Expecting the splashing and pushing means an interruption does not cost you what you set out to protect."
+   }
+  ],
+  "day": 14,
+  "order": 41,
+  "share": true
+ }
+]
