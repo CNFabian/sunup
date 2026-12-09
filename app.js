@@ -72,6 +72,9 @@ function icon(name) {
     review: "M4 4v6h6M20 20v-6h-6M20 10A8 8 0 0 0 6 6.3L4 10M4 14a8 8 0 0 0 14 3.7l2-3.7",
     library: "M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h6",
     me: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21a8 8 0 0 1 16 0",
+    listen: "M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13",
+    close: "M6 6l12 12M18 6 6 18",
+    back: "M15 5l-7 7 7 7",
   }[name];
   const s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true");
@@ -90,18 +93,19 @@ function chrome() {
 function chipFor(l) { const [name, v] = TOPICS[l.topic]; return el("span", { class: "chip", style: `--c:var(${v})` }, name); }
 function srcLine(l) {
   const s = l.source;
-  return el("div", { class: "src" }, "Source: ", s.title, " (", s.publisher, "). License: ", s.licenseUrl ? el("a", { href: s.licenseUrl, target: "_blank", rel: "noopener" }, s.license) : s.license, ". ", el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.url), s.note ? el("div", {}, s.note) : null);
+  return el("div", { class: "src" }, "Source: ", s.title, " (", s.publisher, "). License: ", s.licenseUrl ? el("a", { href: s.licenseUrl, target: "_blank", rel: "noopener" }, s.license) : s.license, ". ", el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.url), s.note ? el("div", {}, s.note) : null,
+    l.image ? el("div", {}, "Image: ", l.image.credit, ", ", l.image.licenseUrl ? el("a", { href: l.image.licenseUrl, target: "_blank", rel: "noopener" }, l.image.license) : l.image.license, ". ", el("a", { href: l.image.page, target: "_blank", rel: "noopener" }, "File page on Wikimedia Commons")) : null);
 }
 function videoLine(l) {
   const v = l.video;
   return v ? el("div", { class: "video" }, "Watch next: ", el("a", { href: v.url, target: "_blank", rel: "noopener" }, v.title), `, ${v.channel}, ${v.minutes} min. Opens YouTube.`) : null;
 }
-const mins = (l) => Math.max(1, Math.round(l.body.join(" ").split(/\s+/).length / 200));
+const mins = (l) => Math.max(1, Math.round(l.body.join(" ").split(/\s+/).length / 200 + l.quiz.length * 0.3));
 
 function lessonCard(l) {
   const d = S.done[l.id];
-  return el("button", { class: "card lesson-card", onclick: () => { ctx = { mode: "read", l }; render(); } },
-    el("div", { class: "row" }, el("div", { class: "grow" }, chipFor(l), el("h3", {}, l.title), el("div", { class: "meta" }, `${l.subject ? l.subject + ", " : ""}${mins(l)} min read, ${l.quiz.length} questions`, d ? `, last score ${d.right}/${d.total}` : "")),
+  return el("button", { class: "card lesson-card", onclick: () => openLesson(l) },
+    el("div", { class: "row" }, l.image ? el("img", { class: "thumb", src: l.image.file, alt: "", loading: "lazy" }) : null, el("div", { class: "grow" }, chipFor(l), el("h3", {}, l.title), el("div", { class: "meta" }, `${l.subject ? l.subject + ", " : ""}${l.cards.length} cards, ${l.quiz.length} questions, about ${mins(l)} min`, d ? `, last score ${d.right}/${d.total}` : "")),
       el("div", { class: "done-mark" + (d && d.date === ymd() ? " on" : "") }, "✓")));
 }
 
@@ -110,42 +114,95 @@ function viewToday() {
   const h = new Date().getHours();
   const v = [el("h1", {}, h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening"),
     el("div", { class: "card row" }, el("div", { class: "ring", style: `--p:${Math.min(100, (n / goal) * 100)}` }, el("i", {}, `${Math.min(n, goal)}/${goal}`)),
-      el("div", { class: "grow" }, el("b", {}, S.met[ymd()] ? "Goal met for today" : "Today's goal"), el("div", { class: "sub" }, S.met[ymd()] ? "Your streak is safe. Read more any time in the Library." : `Finish ${goal - n} more ${goal - n === 1 ? "lesson" : "lessons"} to keep your streak.`)))];
+      el("div", { class: "grow" }, el("b", {}, S.met[ymd()] ? "Goal met for today" : "Today's goal"), el("div", { class: "sub" }, S.met[ymd()] ? "Your streak is safe. Learn more any time in the Library." : `${goal} lessons, about ${Math.round((goal * 5) / 3)} minutes. ${goal - n} to go to keep your streak.`)))];
+  const next = set.find((x) => !(S.done[x.id] && S.done[x.id].date === ymd()));
+  if (next) v.push(el("button", { class: "btn", onclick: () => openLesson(next) }, n ? "Continue: next lesson" : "Start today's first lesson"));
   if (due) v.push(el("button", { class: "btn ghost", onclick: () => { tab = "review"; render(); } }, `${due} ${due === 1 ? "question" : "questions"} due for review`));
   v.push(...set.map(lessonCard));
   return v;
 }
 
-function viewReader() {
-  const l = ctx.l;
-  return el("div", { class: "reader" }, el("button", { class: "back", onclick: () => { ctx = null; render(); } }, "‹ Back"), chipFor(l), el("h1", {}, l.title),
-    ...l.body.map((p) => el("p", {}, p)), el("div", { class: "takeaway" }, l.takeaway), videoLine(l), srcLine(l),
-    el("button", { class: "btn", onclick: () => { ctx = { mode: "quiz", l, qs: l.quiz.map((q, i) => ({ q, key: `${l.id}#${i}` })), i: 0, right: 0, picked: null }; render(); } }, "Quick check"));
+const stepsFor = (l) => {
+  const f = l.inflow, st = [{ t: "hook" }];
+  l.cards.forEach((text, n) => { st.push({ t: "idea", text, n }); if (n === f.after) st.push({ t: "q", qi: f.q }); });
+  st.push({ t: "take" });
+  l.quiz.forEach((_, qi) => { if (qi !== f.q) st.push({ t: "q", qi }); });
+  return st;
+};
+function openLesson(l) { listenOn = false; ctx = { mode: "cards", l, steps: stepsFor(l), i: 0, right: 0, picked: null, picks: {}, dir: 1 }; render(); }
+const leave = () => { ctx = null; tab = "today"; render(); };
+
+function go(d) {
+  const { steps, l } = ctx;
+  if (d > 0 && steps[ctx.i].t === "q" && ctx.picks[ctx.i] == null) return;
+  const n = ctx.i + d;
+  if (n < 0) return;
+  if (n >= steps.length) { finishLesson(l, ctx.right); ctx = { mode: "result", l, right: ctx.right, total: l.quiz.length }; render(); return; }
+  ctx.i = n; ctx.dir = d; ctx.picked = ctx.picks[n] ?? null; render();
 }
+
+const TTS = "speechSynthesis" in window;
+let listenOn = false, speakTok = 0, tx = 0, ty = 0;
+function stepText() {
+  const { l, steps, i } = ctx, s = steps[i];
+  if (s.t === "hook") return l.title + ".";
+  if (s.t === "idea") return s.text;
+  if (s.t === "take") return "Remember this. " + l.takeaway;
+  const q = l.quiz[s.qi];
+  if (ctx.picked != null) return (ctx.picked === q.answer ? "Correct. " : "Not quite. ") + q.why;
+  return q.q + " " + q.options.map((o, k) => "ABCD"[k] + ". " + o).join(" ");
+}
+function speak() {
+  const tok = ++speakTok, i = ctx.i, u = new SpeechSynthesisUtterance(stepText());
+  u.lang = "en-US";
+  u.onend = () => { if (tok === speakTok && ctx && ctx.mode === "cards" && listenOn && ctx.i === i && ctx.steps[i].t !== "q") go(1); };
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+const toggleListen = () => { listenOn = !listenOn; render(); };
 
 function quizBody(cur, onNext, lastLabel) {
   const { q, key } = cur;
   const fb = ctx.picked != null;
   return [el("h2", {}, q.q), ...q.options.map((o, i) => el("button", { class: "opt" + (fb ? (i === q.answer ? " right" : i === ctx.picked ? " wrong" : "") : ""), disabled: fb,
-    onclick: () => { ctx.picked = i; const ok = i === q.answer; if (ok) ctx.right++; grade(key, ok); render(); } }, o)),
-    fb ? el("div", {}, el("p", { class: "why" }, (ctx.picked === q.answer ? "Correct. " : "Not quite. ") + q.why), el("button", { class: "btn", onclick: onNext }, lastLabel)) : null];
+    onclick: () => { ctx.picked = i; if (ctx.picks) ctx.picks[ctx.i] = i; const ok = i === q.answer; if (ok) ctx.right++; grade(key, ok); render(); } }, o)),
+    fb ? el("div", {}, el("p", { class: "why" }, (ctx.picked === q.answer ? "Correct. " : "Not quite. ") + q.why), onNext ? el("button", { class: "btn", onclick: onNext }, lastLabel) : null) : null];
 }
 
-function viewQuiz() {
-  const { l, qs, i } = ctx, last = i === qs.length - 1;
-  return el("div", {}, el("div", { class: "sub" }, `${l.title}, question ${i + 1} of ${qs.length}`), el("div", { class: "progress" }, el("i", { style: `width:${(i / qs.length) * 100}%` })),
-    ...quizBody(qs[i], () => {
-      if (!last) { ctx.i++; ctx.picked = null; render(); return; }
-      finishLesson(l, ctx.right); ctx = { mode: "result", l, right: ctx.right, total: qs.length }; render();
-    }, last ? "Finish" : "Next"));
+function goalRing() {
+  const n = S.count[ymd()] || 0;
+  return el("div", { class: "ring", style: `--p:${Math.min(100, (n / S.perDay) * 100)}` }, el("i", {}, `${Math.min(n, S.perDay)}/${S.perDay}`));
+}
+
+function viewCards() {
+  const { l, steps, i } = ctx, s = steps[i], last = i === steps.length - 1, [name, cv] = TOPICS[l.topic];
+  const nq = steps.filter((x) => x.t === "q").length, n = S.count[ymd()] || 0, st = streak();
+  const pic = (big) => l.image ? el("div", { class: "pic" + (big ? " big" : "") + (l.image.fit === "contain" ? " contain" : "") }, el("img", { src: l.image.file, alt: l.image.alt, style: `object-position:50% ${[35, 60, 20][i % 3]}%` })) : el("div", { class: "pic none" + (big ? " big" : "") });
+  let body;
+  if (s.t === "hook") body = [pic(true), chipFor(l), el("h1", {}, l.title), el("p", { class: "sub" }, `${l.cards.length} ideas, ${nq} questions, about ${mins(l)} min`)];
+  else if (s.t === "idea") body = [pic(false), el("div", { class: "lab" }, `Idea ${s.n + 1} of ${l.cards.length}`), el("p", { class: "idea" }, s.text)];
+  else if (s.t === "q") body = [el("div", { class: "lab" }, `Question ${steps.slice(0, i + 1).filter((x) => x.t === "q").length} of ${nq}`), ...quizBody({ q: l.quiz[s.qi], key: `${l.id}#${s.qi}` })];
+  else body = [pic(false), el("div", { class: "lab" }, "Remember this"), el("div", { class: "takeaway take" }, l.takeaway), videoLine(l), srcLine(l)];
+  const answered = s.t !== "q" || ctx.picks[i] != null;
+  return el("div", { class: "cv", style: `--c:var(${cv})` },
+    el("div", { class: "cv-top" },
+      el("button", { class: "ico", "aria-label": "Close lesson", onclick: leave }, icon("close")),
+      el("div", { class: "segs", role: "progressbar", "aria-label": "Lesson progress", "aria-valuemin": "1", "aria-valuemax": String(steps.length), "aria-valuenow": String(i + 1) }, ...steps.map((_, k) => el("i", { class: k < i ? "done" : k === i ? "cur" : "" }))),
+      TTS ? el("button", { class: "ico listen" + (listenOn ? " on" : ""), "aria-pressed": String(listenOn), "aria-label": listenOn ? "Stop listening" : "Listen to this lesson", onclick: toggleListen }, icon("listen"), listenOn ? "Stop" : "Listen") : null),
+    el("div", { class: "cv-goal" }, `Daily goal ${Math.min(n, S.perDay)} of ${S.perDay} lessons`, st ? `, ${st} day streak` : ""),
+    el("div", { class: "cv-body " + (ctx.dir > 0 ? "fwd" : "bwd"), "data-i": String(i), ontouchstart: (e) => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; },
+      ontouchend: (e) => { const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) go(dx < 0 ? 1 : -1); } }, ...body),
+    el("div", { class: "cv-foot" }, i ? el("button", { class: "ico", "aria-label": "Previous card", onclick: () => go(-1) }, icon("back")) : null,
+      el("button", { class: "btn", disabled: !answered, onclick: () => go(1) }, s.t === "hook" ? "Start" : !answered ? "Choose an answer" : last ? "Finish" : "Continue")));
 }
 
 function viewResult() {
-  const { l, right, total } = ctx, next = todaySet().find((x) => !(S.done[x.id] && S.done[x.id].date === ymd()));
+  const { l, right, total } = ctx, next = todaySet().find((x) => !(S.done[x.id] && S.done[x.id].date === ymd())), met = S.met[ymd()], n = S.count[ymd()] || 0, st = streak();
   return el("div", { class: "center" }, el("div", { class: "card" }, el("div", { class: "sub" }, l.title), el("div", { class: "big" }, `${right}/${total}`),
     el("p", { class: "sub" }, right === total ? "All correct." : "Missed ones come back in Review tomorrow.")),
-    next ? el("button", { class: "btn", onclick: () => { ctx = { mode: "read", l: next }; render(); } }, "Next lesson: " + next.title) : el("p", { class: "sub" }, S.met[ymd()] ? "That's today's set. See you tomorrow." : ""),
-    el("button", { class: "btn ghost", onclick: () => { ctx = null; tab = "today"; render(); } }, "Back to Today"));
+    el("div", { class: "card row left" }, goalRing(), el("div", { class: "grow" }, el("b", {}, met ? "Daily goal met" : `${S.perDay - n} more to reach today's goal`), el("div", { class: "sub" }, `${st} day streak`))),
+    next ? el("button", { class: "btn", onclick: () => openLesson(next) }, "Next lesson: " + next.title) : el("p", { class: "sub" }, met ? "That's today's set. See you tomorrow." : ""),
+    el("button", { class: "btn ghost", onclick: leave }, "Back to Today"));
 }
 
 function viewReview() {
@@ -193,16 +250,25 @@ function exportLog() {
 function render() {
   chrome();
   let v;
-  if (ctx && ctx.mode === "read") v = viewReader();
-  else if (ctx && ctx.mode === "quiz") v = viewQuiz();
+  document.body.classList.toggle("focus", !!ctx && ctx.mode === "cards");
+  if (ctx && ctx.mode === "cards") v = viewCards();
   else if (ctx && ctx.mode === "result") v = viewResult();
   else if (tab === "review") v = viewReview();
   else v = { today: viewToday, library: viewLibrary, me: viewMe }[tab]();
+  const prev = document.querySelector(".cv-body"), keep = prev ? [prev.dataset.i, prev.scrollTop] : null;
   $("#view").replaceChildren(...[v].flat());
   window.scrollTo(0, 0);
+  const cur = document.querySelector(".cv-body");
+  if (cur && keep && keep[0] === cur.dataset.i) cur.scrollTop = keep[1];
+  const why = document.querySelector(".cv .why");
+  if (why) why.scrollIntoView({ block: "nearest" });
+  if (TTS) { if (ctx && ctx.mode === "cards" && listenOn) speak(); else speechSynthesis.cancel(); }
   const on = document.querySelector(".f.on");
   if (on) on.parentElement.scrollLeft = Math.max(0, on.offsetLeft - 20);
 }
+
+document.addEventListener("keydown", (e) => { if (ctx && ctx.mode === "cards") { if (e.key === "ArrowRight") go(1); else if (e.key === "ArrowLeft") go(-1); } });
+addEventListener("pagehide", () => { if (TTS) speechSynthesis.cancel(); });
 
 (async () => {
   S = load();
