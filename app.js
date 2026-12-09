@@ -200,6 +200,8 @@ function render() {
   else v = { today: viewToday, library: viewLibrary, me: viewMe }[tab]();
   $("#view").replaceChildren(...[v].flat());
   window.scrollTo(0, 0);
+  const on = document.querySelector(".f.on");
+  if (on) on.parentElement.scrollLeft = Math.max(0, on.offsetLeft - 20);
 }
 
 (async () => {
