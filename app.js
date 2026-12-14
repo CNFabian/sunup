@@ -3,6 +3,7 @@ const TOPICS = {
   mind: ["Mind and behavior", "--t-mind"], money: ["Money", "--t-money"], science: ["Science", "--t-science"],
   history: ["History", "--t-history"], health: ["Health and food", "--t-health"], think: ["Thinking well", "--t-think"],
   tech: ["Technology and AI", "--t-tech"], work: ["Work and productivity", "--t-work"], culture: ["Arts and letters", "--t-culture"],
+  food: ["Food and drink", "--t-food"], play: ["Games and sport", "--t-play"], pop: ["Pop culture", "--t-pop"], world: ["World and politics", "--t-world"],
 };
 const KEY = "sunup.v1";
 const BOX_DAYS = [1, 3, 7, 14, 30];

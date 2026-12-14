@@ -224,6 +224,2964 @@
   }
  },
  {
+  "id": "coffee-1",
+  "topic": "food",
+  "subject": "Coffee",
+  "title": "From coffee cherry to green bean",
+  "body": [
+   "Coffee beans are not really beans. They are the seeds inside the fruit of the coffee plant, called coffee cherries. Before anything gets roasted, those seeds have to be freed from the fruit and dried, and the way that is done shapes the flavor.",
+   "Picking comes first. The careful way is by hand, taking only berries at peak ripeness, but that is a lot of labor. More often every berry is stripped off at once, by a person or a machine, ripe or not. After that there are two main routes. The dry process is simpler and needs less labor. The wet process uses much more water and includes a batch fermentation, and it often gives a milder coffee.",
+   "In the wet route, berries are sorted by ripeness and color, the flesh is usually removed by machine, and the seeds ferment to break down a slimy layer called mucilage. They are washed with lots of fresh water, which leaves a large amount of wastewater, then dried. Drying on raised tables gives the most even result, and most African coffee is dried this way. Once sorted, the dried seeds are called green coffee. Roasting starts only when the inside of a bean reaches about 200 degrees Celsius."
+  ],
+  "takeaway": "A coffee bean is a seed, and picking, processing and drying it before roasting already shapes how the cup will taste.",
+  "source": {
+   "title": "Coffee",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coffee",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390042361, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What is a coffee bean, botanically?",
+    "options": [
+     "A seed from inside the coffee cherry",
+     "The root of the coffee plant",
+     "A dried leaf",
+     "The flower of the plant"
+    ],
+    "answer": 0,
+    "why": "The lesson says beans are the seeds inside the fruit of the coffee plant."
+   },
+   {
+    "q": "Which processing route uses more water and often gives a milder coffee?",
+    "options": [
+     "Dry process",
+     "Wet process",
+     "Strip picking",
+     "Roasting"
+    ],
+    "answer": 1,
+    "why": "The wet process uses larger amounts of water, includes batch fermentation, and often yields a milder coffee."
+   },
+   {
+    "q": "What is unroasted coffee called once it is dried and sorted?",
+    "options": [
+     "Crema",
+     "Mucilage",
+     "Chaff",
+     "Green coffee"
+    ],
+    "answer": 3,
+    "why": "After drying and sorting, the seeds are labeled green coffee."
+   }
+  ],
+  "order": 3,
+  "day": 2,
+  "share": true,
+  "cards": [
+   "Coffee beans are not really beans. They are the seeds inside the fruit of the coffee plant, called coffee cherries. Before anything gets roasted, those seeds have to be freed from the fruit and dried, and the way that is done shapes the flavor.",
+   "Picking comes first. The careful way is by hand, taking only berries at peak ripeness, but that is a lot of labor. More often every berry is stripped off at once, by a person or a machine, ripe or not.",
+   "After that there are two main routes. The dry process is simpler and needs less labor. The wet process uses much more water and includes a batch fermentation, and it often gives a milder coffee.",
+   "In the wet route, berries are sorted by ripeness and color, the flesh is usually removed by machine, and the seeds ferment to break down a slimy layer called mucilage. They are washed with lots of fresh water, which leaves a large amount of wastewater, then dried.",
+   "Drying on raised tables gives the most even result, and most African coffee is dried this way. Once sorted, the dried seeds are called green coffee. Roasting starts only when the inside of a bean reaches about 200 degrees Celsius."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 2
+  },
+  "image": {
+   "file": "img/coffee-1.jpg",
+   "alt": "Espresso latte and dark filtered coffee at Wood St Coffee, Walthamstow.",
+   "credit": "Bex Walton",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "pickleball-1",
+  "topic": "play",
+  "subject": "Pickleball",
+  "title": "A bored afternoon that made a sport",
+  "body": [
+   "Pickleball began in 1965 on Bainbridge Island, in Washington state. According to the article, Joel Pritchard and Bill Bell came back from golf one Saturday and found their families bored. The families had tried to set up badminton, but nobody could find the shuttlecock.",
+   "So the two men challenged their kids to invent a game. Everyone ended up on the badminton court trying different balls and rackets, including table tennis paddles. The 5-foot badminton net was lowered to hip level so the ball could be driven. A Wiffle ball came first, then a sturdier ball that played better. Plywood paddles cut in a shed soon replaced the table tennis ones, and over that summer Pritchard, Bell and Barney McCallum refined and wrote down the rules.",
+   "The name is still a bit of a puzzle. Pritchard's wife, Joan, said it reminded her of the pickle boat in rowing, where the crew is picked from leftover oarsmen. The game was also made of leftovers. Other accounts say it came from the family dog, Pickles, though the family said the dog was named after the game."
+  ],
+  "takeaway": "Pickleball started as leftover gear on a badminton court, and even its inventors' families told different stories about the name.",
+  "source": {
+   "title": "Pickleball",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pickleball",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1391258673, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Why did the families on Bainbridge Island start inventing a game in 1965?",
+    "options": [
+     "The tennis court was closed",
+     "They could not find a badminton shuttlecock",
+     "The kids wanted to copy golf",
+     "A tournament was cancelled"
+    ],
+    "answer": 1,
+    "why": "They had set up badminton, but nobody could find the shuttlecock."
+   },
+   {
+    "q": "What was done to the badminton net for the new game?",
+    "options": [
+     "It was raised higher",
+     "It was removed",
+     "It was lowered to hip level",
+     "It was doubled in width"
+    ],
+    "answer": 2,
+    "why": "The 5-foot net was lowered to hip level so the ball could be driven."
+   },
+   {
+    "q": "According to Joan Pritchard, what did the name remind her of?",
+    "options": [
+     "A pickle boat in rowing",
+     "A jar in the kitchen",
+     "A family dog",
+     "A golf hole"
+    ],
+    "answer": 0,
+    "why": "She compared it to a rowing crew picked from leftover oarsmen."
+   }
+  ],
+  "order": 4,
+  "day": 2,
+  "share": true,
+  "cards": [
+   "Pickleball began in 1965 on Bainbridge Island, in Washington state. According to the article, Joel Pritchard and Bill Bell came back from golf one Saturday and found their families bored.",
+   "The families had tried to set up badminton, but nobody could find the shuttlecock. So the two men challenged their kids to invent a game. Everyone ended up on the badminton court trying different balls and rackets, including table tennis paddles.",
+   "The 5-foot badminton net was lowered to hip level so the ball could be driven. A Wiffle ball came first, then a sturdier ball that played better.",
+   "Plywood paddles cut in a shed soon replaced the table tennis ones, and over that summer Pritchard, Bell and Barney McCallum refined and wrote down the rules. The name is still a bit of a puzzle.",
+   "Pritchard's wife, Joan, said it reminded her of the pickle boat in rowing, where the crew is picked from leftover oarsmen. The game was also made of leftovers. Other accounts say it came from the family dog, Pickles, though the family said the dog was named after the game."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 4
+  },
+  "image": {
+   "file": "img/pickleball-1.jpg",
+   "alt": "Partido femenino de dobles en PPT 2025",
+   "credit": "CarVeFe",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Pickle_Pro_Tour_2025_2.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "anime-1",
+  "topic": "pop",
+  "subject": "Anime",
+  "title": "What counts as anime, and what it isn't",
+  "body": [
+   "In English, \"anime\" means animation made in Japan. In Japan itself the word is wider: it covers every animated work, whatever its style or where it came from. The article also points out that anime is a medium, not a genre. A comedy, a sports story and a space drama can all be anime, the same way each can be a live-action film.",
+   "What sets it apart from Western animation? According to the article, anime production generally puts less weight on movement and more on the detail of settings and on camera effects such as panning, zooming and angle shots. Art styles vary a lot, and character proportions can differ widely, but one common feature is large, expressive eyes.",
+   "It is also a big industry. The article counts more than 430 production companies, including Studio Ghibli, Sunrise, Madhouse and Toei Animation. Many shows are adapted from manga (Japanese comics), light novels or video games, and the article says Japanese animation made up 60% of the world's animated television shows as of 2016. Figures like that change over time, so treat them as a snapshot."
+  ],
+  "takeaway": "Anime is a medium, not a genre: in English it means animation from Japan, and it usually leans on detailed backgrounds and camera moves.",
+  "source": {
+   "title": "Anime",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anime",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1391270589, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In English, what does \"anime\" usually refer to?",
+    "options": [
+     "Animation made in Japan",
+     "Any hand-drawn animation",
+     "Animation for children only",
+     "Animation based on video games"
+    ],
+    "answer": 0,
+    "why": "Outside Japan the word refers specifically to animation produced in Japan."
+   },
+   {
+    "q": "According to the lesson, what do anime productions generally focus on more than movement?",
+    "options": [
+     "Orchestral music",
+     "Detailed settings and camera effects",
+     "Long spoken scenes",
+     "Bright colors only"
+    ],
+    "answer": 1,
+    "why": "The article says they lean on settings and effects such as panning, zooming and angle shots."
+   },
+   {
+    "q": "Why is anime described as a medium rather than a genre?",
+    "options": [
+     "It is always one story type",
+     "It is only shown in theaters",
+     "It holds many genres, like comedy or sports",
+     "It has no set art style"
+    ],
+    "answer": 2,
+    "why": "A medium can carry many genres, as film does."
+   }
+  ],
+  "order": 5,
+  "day": 2,
+  "share": true,
+  "cards": [
+   "In English, \"anime\" means animation made in Japan. In Japan itself the word is wider: it covers every animated work, whatever its style or where it came from.",
+   "The article also points out that anime is a medium, not a genre. A comedy, a sports story and a space drama can all be anime, the same way each can be a live-action film.",
+   "What sets it apart from Western animation? According to the article, anime production generally puts less weight on movement and more on the detail of settings and on camera effects such as panning, zooming and angle shots.",
+   "Art styles vary a lot, and character proportions can differ widely, but one common feature is large, expressive eyes. It is also a big industry. The article counts more than 430 production companies, including Studio Ghibli, Sunrise, Madhouse and Toei Animation.",
+   "Many shows are adapted from manga (Japanese comics), light novels or video games, and the article says Japanese animation made up 60% of the world's animated television shows as of 2016. Figures like that change over time, so treat them as a snapshot."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 2
+  },
+  "image": {
+   "file": "img/anime-1.jpg",
+   "alt": "Main road of Akihabara in Tokyo, Japan",
+   "credit": "ElHeineken",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "politics-1",
+  "topic": "world",
+  "subject": "World politics",
+  "title": "How the UN Security Council veto works",
+  "body": [
+   "The UN Security Council has 15 members. Five are permanent: Russia, China, the United States, the United Kingdom and France. The other ten are elected by the General Assembly for two-year terms. The five permanent members were the great powers among the Allies of World War II, or their recognized successor states.",
+   "Important decisions need at least nine yes votes. But a no vote from any one permanent member, called a veto, stops a proposal even if every other member supports it. An abstention is not generally counted as a veto. Procedural matters cannot be vetoed, and a veto cannot stop a topic from being discussed.",
+   "The veto was part of the deal from the start. According to the article, the five sponsoring powers made clear in 1945 that there would be no Charter without it. In April 2022 the General Assembly adopted a resolution requiring a debate within ten working days after any veto, so the vetoing member can explain itself. Reform proposals differ between groups of countries, and the article notes that each permanent member also holds a veto over Charter changes."
+  ],
+  "takeaway": "Nine votes pass a major Security Council decision, but one no vote from any of five permanent members blocks it.",
+  "source": {
+   "title": "United Nations Security Council",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_Nations_Security_Council",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390681474, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "How many yes votes does a substantive Security Council decision need?",
+    "options": [
+     "Seven",
+     "Nine",
+     "Eleven",
+     "All fifteen"
+    ],
+    "answer": 1,
+    "why": "The lesson says important decisions need at least nine yes votes."
+   },
+   {
+    "q": "Which of these can a veto NOT do?",
+    "options": [
+     "Block a proposal that most members support",
+     "Stop a topic from being discussed",
+     "Be cast by the United Kingdom",
+     "Block a decision backed by nine members"
+    ],
+    "answer": 1,
+    "why": "A veto cannot stop a topic from being discussed."
+   },
+   {
+    "q": "What did the April 2022 General Assembly resolution require after a veto?",
+    "options": [
+     "A new Security Council vote",
+     "The vetoing member to leave the council",
+     "A debate within ten working days",
+     "A change to the Charter"
+    ],
+    "answer": 2,
+    "why": "It requires a General Assembly debate within ten working days of any veto."
+   }
+  ],
+  "order": 6,
+  "day": 3,
+  "share": true,
+  "cards": [
+   "The UN Security Council has 15 members. Five are permanent: Russia, China, the United States, the United Kingdom and France. The other ten are elected by the General Assembly for two-year terms. The five permanent members were the great powers among the Allies of World War II, or their recognized successor states.",
+   "Important decisions need at least nine yes votes. But a no vote from any one permanent member, called a veto, stops a proposal even if every other member supports it.",
+   "An abstention is not generally counted as a veto. Procedural matters cannot be vetoed, and a veto cannot stop a topic from being discussed.",
+   "The veto was part of the deal from the start. According to the article, the five sponsoring powers made clear in 1945 that there would be no Charter without it.",
+   "In April 2022 the General Assembly adopted a resolution requiring a debate within ten working days after any veto, so the vetoing member can explain itself. Reform proposals differ between groups of countries, and the article notes that each permanent member also holds a veto over Charter changes."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 4
+  },
+  "image": {
+   "file": "img/politics-1.jpg",
+   "alt": "The emblem of the United Nations",
+   "credit": "Joowwww",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Nations.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "iphone-1",
+  "topic": "tech",
+  "subject": "iPhone and phones",
+  "title": "The first iPhone, and what it left out",
+  "body": [
+   "Apple announced the first iPhone on January 9, 2007, and it went on sale in the United States on June 29, 2007. Work on it began in 2005 under the code name Project Purple 2 and stayed secret until the announcement. According to the article, it broke with other phones of the time by dropping most physical buttons and relying on a touchscreen that a finger could use without a stylus.",
+   "The screen measured about 3.5 inches and handled multi-touch. The phone had just four buttons and one switch, and the home button sent you back to the main screen. The back camera was 2 megapixels. Six weeks before release, the plastic screen was swapped for glass, after a set of keys scratched a prototype in a pocket.",
+   "One thing it lacked was apps from outside developers. Apple released a developer kit on March 6, 2008, and the App Store arrived with iPhone OS 2 on July 11, 2008. For that reason, the article reports, some publications said the original phone was not really a smartphone."
+  ],
+  "takeaway": "The first iPhone swapped most buttons for a finger-driven touchscreen, but apps from outside developers only came a year later.",
+  "source": {
+   "title": "IPhone (1st generation)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389728284, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In which year did work on the first iPhone begin?",
+    "options": [
+     "2000",
+     "2003",
+     "2005",
+     "2007"
+    ],
+    "answer": 2,
+    "why": "The article says development began in 2005 as Project Purple 2."
+   },
+   {
+    "q": "What did the first iPhone lack when it launched?",
+    "options": [
+     "A touchscreen",
+     "Apps from outside developers",
+     "A camera",
+     "A home button"
+    ],
+    "answer": 1,
+    "why": "The App Store came with iPhone OS 2 in July 2008."
+   },
+   {
+    "q": "What replaced the plastic screen six weeks before release?",
+    "options": [
+     "Aluminum",
+     "Steel",
+     "Ceramic",
+     "Glass"
+    ],
+    "answer": 3,
+    "why": "A prototype was scratched by keys, so the screen became glass."
+   }
+  ],
+  "order": 7,
+  "day": 3,
+  "share": true,
+  "cards": [
+   "Apple announced the first iPhone on January 9, 2007, and it went on sale in the United States on June 29, 2007. Work on it began in 2005 under the code name Project Purple 2 and stayed secret until the announcement.",
+   "According to the article, it broke with other phones of the time by dropping most physical buttons and relying on a touchscreen that a finger could use without a stylus. The screen measured about 3.5 inches and handled multi-touch.",
+   "The phone had just four buttons and one switch, and the home button sent you back to the main screen. The back camera was 2 megapixels. Six weeks before release, the plastic screen was swapped for glass, after a set of keys scratched a prototype in a pocket.",
+   "One thing it lacked was apps from outside developers. Apple released a developer kit on March 6, 2008, and the App Store arrived with iPhone OS 2 on July 11, 2008. For that reason, the article reports, some publications said the original phone was not really a smartphone."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 2
+  },
+  "image": {
+   "file": "img/iphone-1.jpg",
+   "alt": "A vector render of the 1st generation iPhone.",
+   "credit": "Rafael Fernandez",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_1st_Gen.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "cannabis-1",
+  "topic": "world",
+  "subject": "Cannabis",
+  "title": "The cannabis plant, THC and CBD",
+  "body": [
+   "Cannabis is a genus of flowering plants that is widely accepted to come from Asia. Botanists disagree about how many species it holds. Some count as many as three (Cannabis sativa, C. indica and C. ruderalis), while others treat it as one species with subspecies. The plant is also called hemp, though that word usually points to varieties grown for fibre, seeds and oils rather than as a drug.",
+   "The plant makes a family of chemicals called cannabinoids, and at least 85 of them have been isolated. The two it usually makes in the greatest amount are THC and CBD. Of those two, only THC is psychoactive, which means it is the one behind the \"high\" people describe.",
+   "Plants are sorted by the ratio of THC to CBD, and that ratio is set by genetics and stays fixed for the life of the plant. Fibre types make little THC and plenty of CBD. Drug types are the reverse: lots of THC, little CBD. When a plant of one type pollinates a plant of the other, the offspring land in between."
+  ],
+  "takeaway": "Cannabis is one plant that makes many chemicals; THC is the psychoactive one, CBD is not, and the balance between them is genetic.",
+  "source": {
+   "title": "Cannabis",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cannabis",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390513040, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0. Not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "Which of the two main cannabinoids, THC and CBD, is psychoactive?",
+    "options": [
+     "Both equally",
+     "Only CBD",
+     "Only THC",
+     "Neither"
+    ],
+    "answer": 2,
+    "why": "The lesson says only THC is psychoactive."
+   },
+   {
+    "q": "What do fibre-type (non-drug) cannabis plants usually make?",
+    "options": [
+     "Little THC and plenty of CBD",
+     "Plenty of THC and little CBD",
+     "No cannabinoids at all",
+     "Equal amounts that change each season"
+    ],
+    "answer": 0,
+    "why": "Non-drug plants make low THC and high CBD."
+   },
+   {
+    "q": "What happens to a plant's THC to CBD ratio during its life?",
+    "options": [
+     "It swings with the weather",
+     "It flips when the plant flowers",
+     "It reverses each year",
+     "It stays fixed, set by genetics"
+    ],
+    "answer": 3,
+    "why": "The ratio is genetically determined and fixed for the plant's life."
+   }
+  ],
+  "order": 8,
+  "day": 3,
+  "share": true,
+  "cards": [
+   "Cannabis is a genus of flowering plants that is widely accepted to come from Asia. Botanists disagree about how many species it holds. Some count as many as three (Cannabis sativa, C. indica and C. ruderalis), while others treat it as one species with subspecies.",
+   "The plant is also called hemp, though that word usually points to varieties grown for fibre, seeds and oils rather than as a drug. The plant makes a family of chemicals called cannabinoids, and at least 85 of them have been isolated. The two it usually makes in the greatest amount are THC and CBD.",
+   "Of those two, only THC is psychoactive, which means it is the one behind the \"high\" people describe. Plants are sorted by the ratio of THC to CBD, and that ratio is set by genetics and stays fixed for the life of the plant.",
+   "Fibre types make little THC and plenty of CBD. Drug types are the reverse: lots of THC, little CBD. When a plant of one type pollinates a plant of the other, the offspring land in between."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 2
+  },
+  "image": {
+   "file": "img/cannabis-1.jpg",
+   "alt": "Hemp plant. A flowering male and B seed-bearing female plant, actual size; 1 male flower, enlarged detail; 2 and 3 pollen sac of same from v",
+   "credit": "Walther Otto Müller",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "videogames-1",
+  "topic": "play",
+  "subject": "Video games",
+  "title": "PlayStation began as a Nintendo breakup",
+  "body": [
+   "Until 1991, Sony had little direct part in video games. It supplied the sound chip for Nintendo's Super Famicom and had worked with Nintendo, from as early as 1988, on a CD-ROM version of that console. In June 1991 Sony showed off a Super Famicom with a built-in CD drive, called \"Play Station\".",
+   "A day later, Nintendo announced it was ending the partnership and going with Philips instead. The article says they could not agree on how to split the revenue. Sony's president, Norio Ohga, was angry, and he handed engineer Ken Kutaragi the job of building a rival machine. Many people inside Sony opposed the idea, so Kutaragi's team was moved to Sony Music to keep the project alive.",
+   "The finished console reached Japanese stores in December 1994. It used CDs, which were cheaper and easier to make than the cartridges in Nintendo's rival console, and that helped win over game makers such as Electronic Arts and Namco. Its price was also lower than the Sega Saturn's. The first PlayStation later became the first console to ship over 100 million units."
+  ],
+  "takeaway": "A broken deal with Nintendo pushed Sony into making its own console, and cheap, easy-to-make CDs helped it win over developers.",
+  "source": {
+   "title": "PlayStation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PlayStation",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1391265614, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What did Nintendo do the day after Sony showed its \"Play Station\" in 1991?",
+    "options": [
+     "Bought Sony's chip division",
+     "Ended the partnership and chose Philips",
+     "Launched its own CD console",
+     "Asked Sony to design the logo"
+    ],
+    "answer": 1,
+    "why": "The article says Nintendo broke the partnership and went with Philips."
+   },
+   {
+    "q": "Why did the new console appeal to game developers?",
+    "options": [
+     "It used CDs, cheaper and easier to make than cartridges",
+     "It was free to program",
+     "It came with a built-in screen",
+     "It had no rival in Japan"
+    ],
+    "answer": 0,
+    "why": "The CD-based design cost less and was easier to produce than cartridges."
+   },
+   {
+    "q": "Where was Kutaragi's team moved to keep the project alive?",
+    "options": [
+     "Nintendo",
+     "Philips",
+     "Sony Music",
+     "Sega"
+    ],
+    "answer": 2,
+    "why": "Because of opposition inside Sony, the team moved to Sony Music."
+   }
+  ],
+  "order": 9,
+  "day": 4,
+  "share": true,
+  "cards": [
+   "Until 1991, Sony had little direct part in video games. It supplied the sound chip for Nintendo's Super Famicom and had worked with Nintendo, from as early as 1988, on a CD-ROM version of that console.",
+   "In June 1991 Sony showed off a Super Famicom with a built-in CD drive, called \"Play Station\".",
+   "A day later, Nintendo announced it was ending the partnership and going with Philips instead. The article says they could not agree on how to split the revenue.",
+   "Sony's president, Norio Ohga, was angry, and he handed engineer Ken Kutaragi the job of building a rival machine. Many people inside Sony opposed the idea, so Kutaragi's team was moved to Sony Music to keep the project alive.",
+   "The finished console reached Japanese stores in December 1994. It used CDs, which were cheaper and easier to make than the cartridges in Nintendo's rival console, and that helped win over game makers such as Electronic Arts and Namco.",
+   "Its price was also lower than the Sega Saturn's. The first PlayStation later became the first console to ship over 100 million units."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  },
+  "image": {
+   "file": "img/videogames-1.jpg",
+   "alt": "A picture of the black and white ps5 on a stand with a controller resting by its side. Thanks to Lemonix for artistic direction.",
+   "credit": "Howardcorn33",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "beer-1",
+  "topic": "food",
+  "subject": "Beer",
+  "title": "Grain, water, hops and yeast: how beer is made",
+  "body": [
+   "Beer starts with grain, most often malted barley. Malting means soaking the grain so it begins to sprout, then drying it in a kiln. That step creates enzymes, and the enzymes are what later turn the grain's starch into sugar. Roast the malt longer or hotter and you get a darker malt, which gives a darker beer.",
+   "Brewing itself has a clear order. The malt is mixed with hot water in a mash tun, and the starch turns to sugar. The sweet liquid that drains off is called wort. It goes into a kettle and is boiled with hops, the flowers of the hop vine. Boil them longer and you get more bitterness but less hop aroma. Then the wort is cooled and yeast is added.",
+   "Yeast does the last job. It eats the sugars and produces alcohol and carbon dioxide, and it shapes the flavor too. Fermentation often takes a week or longer. Hops pull double duty: their bitterness balances the malt's sweetness, and they help keep unwanted microbes in check. Water is the biggest ingredient, about 93% of beer's weight."
+  ],
+  "takeaway": "Beer is grain turned to sugar, boiled with hops, then fermented by yeast into alcohol and bubbles.",
+  "source": {
+   "title": "Beer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Beer",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390401216, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does malting do to the grain?",
+    "options": [
+     "It creates enzymes that later turn starch into sugar",
+     "It adds the carbon dioxide",
+     "It removes the water",
+     "It makes the beer bitter"
+    ],
+    "answer": 0,
+    "why": "Soaking and drying the sprouted grain produces enzymes that convert starch to sugar."
+   },
+   {
+    "q": "What is the sweet liquid drained off after mashing called?",
+    "options": [
+     "Malt",
+     "Wort",
+     "Lager",
+     "Mash tun"
+    ],
+    "answer": 1,
+    "why": "The lesson calls the sugary liquid from the mash wort."
+   },
+   {
+    "q": "What does yeast produce from the sugars?",
+    "options": [
+     "Hops and malt",
+     "Water and starch",
+     "Alcohol and carbon dioxide",
+     "Enzymes and bitterness"
+    ],
+    "answer": 2,
+    "why": "Yeast turns sugar into alcohol and carbon dioxide."
+   }
+  ],
+  "order": 10,
+  "day": 4,
+  "share": true,
+  "cards": [
+   "Beer starts with grain, most often malted barley. Malting means soaking the grain so it begins to sprout, then drying it in a kiln. That step creates enzymes, and the enzymes are what later turn the grain's starch into sugar.",
+   "Roast the malt longer or hotter and you get a darker malt, which gives a darker beer. Brewing itself has a clear order. The malt is mixed with hot water in a mash tun, and the starch turns to sugar.",
+   "The sweet liquid that drains off is called wort. It goes into a kettle and is boiled with hops, the flowers of the hop vine. Boil them longer and you get more bitterness but less hop aroma. Then the wort is cooled and yeast is added.",
+   "Yeast does the last job. It eats the sugars and produces alcohol and carbon dioxide, and it shapes the flavor too. Fermentation often takes a week or longer.",
+   "Hops pull double duty: their bitterness balances the malt's sweetness, and they help keep unwanted microbes in check. Water is the biggest ingredient, about 93% of beer's weight."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 0
+  },
+  "image": {
+   "file": "img/beer-1.jpg",
+   "alt": "Hidden charms of Korea – Sool  \nJeju Beer  \nMarch 30, 2022\nJeju-do Island\nKOCIS(Korean Culture and Informatioon Service)\nOfficial Photograph",
+   "credit": "KOREA.NET - Official page of the Republic of Korea",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeju_beer_09_(cropped).jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "marvel-1",
+  "topic": "pop",
+  "subject": "Marvel comics",
+  "title": "From Timely to the Fantastic Four",
+  "body": [
+   "Marvel Comics did not start under that name. Pulp-magazine publisher Martin Goodman launched it in 1939 as Timely Publications. Its first comic, Marvel Comics #1, introduced the Human Torch and Namor the Sub-Mariner, and the issue and its second printing sold nearly 900,000 copies together. Captain America, created by Joe Simon and Jack Kirby, followed in 1941.",
+   "After the war, superheroes fell out of fashion. By 1951 the company was known as Atlas Comics, after the globe logo of Goodman's newsstand distributor. Atlas mostly followed trends, publishing Westerns, war stories, monsters, humor and romance. A distribution change in 1957 hurt it badly. Stan Lee recalled in 1988 that the company had been turning out 40, 50 or 60 books a month and was suddenly allowed only eight or twelve.",
+   "The turn came in 1961, once rival DC had revived superheroes. The Fantastic Four #1, by Lee and Kirby, starred a team that squabbled, held grudges and had no secret identities. The article says Lee aimed these heroes at older readers than comics usually had, and Marvel later called this the Marvel Age of Comics."
+  ],
+  "takeaway": "Marvel began as Timely in 1939, spent the 1950s as Atlas, and found its modern identity in 1961 with flawed, bickering heroes.",
+  "source": {
+   "title": "Marvel Comics",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Comics",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389528794, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What was the company's original name when Martin Goodman started it in 1939?",
+    "options": [
+     "Atlas Comics",
+     "Timely Publications",
+     "Goodman Comics",
+     "Marvel Age Press"
+    ],
+    "answer": 1,
+    "why": "The lesson says it launched in 1939 as Timely Publications."
+   },
+   {
+    "q": "What did Atlas Comics mostly do in the 1950s?",
+    "options": [
+     "Followed popular trends in other media and comics",
+     "Published only superheroes",
+     "Stopped printing comics",
+     "Printed only humor books"
+    ],
+    "answer": 0,
+    "why": "Atlas took a proven route of following trends such as Westerns, war stories and monsters."
+   },
+   {
+    "q": "What set the Fantastic Four apart in 1961?",
+    "options": [
+     "They hid behind secret identities",
+     "They worked alone",
+     "They squabbled and had no secret identities",
+     "They were drawn only for young children"
+    ],
+    "answer": 2,
+    "why": "The team bickered, held grudges and skipped secret identities."
+   }
+  ],
+  "order": 11,
+  "day": 4,
+  "share": true,
+  "cards": [
+   "Marvel Comics did not start under that name. Pulp-magazine publisher Martin Goodman launched it in 1939 as Timely Publications. Its first comic, Marvel Comics #1, introduced the Human Torch and Namor the Sub-Mariner, and the issue and its second printing sold nearly 900,000 copies together.",
+   "Captain America, created by Joe Simon and Jack Kirby, followed in 1941. After the war, superheroes fell out of fashion. By 1951 the company was known as Atlas Comics, after the globe logo of Goodman's newsstand distributor.",
+   "Atlas mostly followed trends, publishing Westerns, war stories, monsters, humor and romance. A distribution change in 1957 hurt it badly. Stan Lee recalled in 1988 that the company had been turning out 40, 50 or 60 books a month and was suddenly allowed only eight or twelve.",
+   "The turn came in 1961, once rival DC had revived superheroes. The Fantastic Four #1, by Lee and Kirby, starred a team that squabbled, held grudges and had no secret identities.",
+   "The article says Lee aimed these heroes at older readers than comics usually had, and Marvel later called this the Marvel Age of Comics."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  },
+  "image": {
+   "file": "img/marvel-1.jpg",
+   "alt": "From the left to right: Writers  Ed Brubaker ,  Christos Gage , Matt Fraction  and Brian  Michael Bendis at a book signing at Midtown Comics",
+   "credit": "Luigi Novi",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:6.21.10BrubakerGageFractionBendisByLuigiNovi1.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "football-1",
+  "topic": "play",
+  "subject": "Football (NFL)",
+  "title": "Four downs, ten yards: how football works",
+  "body": [
+   "The team with the ball, the offense, gets four plays, called downs, to move forward at least 10 yards. If it gains the 10, it earns a first down and the count of downs resets to four. If it falls short, the other team takes over the ball. That small loop drives the whole game.",
+   "The goal is the end zone. Advancing the ball into it is a touchdown, worth six points. Kicking the ball through the goalposts is a field goal, worth three. After a touchdown, the offense gets one bonus try: in the NFL it can kick from the 15-yard line for one point, or try to advance the ball from the 2-yard line for two. The defense can score as well. Tackling the ball carrier in his own end zone is a safety, worth two points.",
+   "A professional game is four 15-minute quarters, so one hour on paper. But the clock stops after an incomplete pass, a play that ends out of bounds, or a change of possession, so a typical college or pro game runs past three hours. Each team may have at most 11 players on the field at a time, and the coaches swap players between plays to match the situation."
+  ],
+  "takeaway": "Football is a loop of four tries to gain ten yards, with touchdowns worth six, field goals three and safeties two.",
+  "source": {
+   "title": "American football rules",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/American_football_rules",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390428938, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "How many yards must the offense gain within its four downs to earn a first down?",
+    "options": [
+     "5",
+     "10",
+     "15",
+     "20"
+    ],
+    "answer": 1,
+    "why": "The offense has four downs to advance at least 10 yards."
+   },
+   {
+    "q": "What is a field goal worth?",
+    "options": [
+     "Two points",
+     "Six points",
+     "Three points",
+     "One point"
+    ],
+    "answer": 2,
+    "why": "A kick through the goalposts scores three points, while a touchdown scores six."
+   },
+   {
+    "q": "Why does a game with one hour of playing time last more than three hours?",
+    "options": [
+     "Teams rest for a full quarter between plays",
+     "The clock stops after things like incomplete passes and out-of-bounds plays",
+     "Each quarter is 30 minutes long",
+     "Touchdowns pause the game for 20 minutes"
+    ],
+    "answer": 1,
+    "why": "The clock stops often, for example after incomplete passes, out-of-bounds plays and changes of possession."
+   }
+  ],
+  "order": 12,
+  "day": 5,
+  "share": true,
+  "cards": [
+   "The team with the ball, the offense, gets four plays, called downs, to move forward at least 10 yards. If it gains the 10, it earns a first down and the count of downs resets to four.",
+   "If it falls short, the other team takes over the ball. That small loop drives the whole game. The goal is the end zone. Advancing the ball into it is a touchdown, worth six points. Kicking the ball through the goalposts is a field goal, worth three.",
+   "After a touchdown, the offense gets one bonus try: in the NFL it can kick from the 15-yard line for one point, or try to advance the ball from the 2-yard line for two. The defense can score as well. Tackling the ball carrier in his own end zone is a safety, worth two points.",
+   "A professional game is four 15-minute quarters, so one hour on paper. But the clock stops after an incomplete pass, a play that ends out of bounds, or a change of possession, so a typical college or pro game runs past three hours.",
+   "Each team may have at most 11 players on the field at a time, and the coaches swap players between plays to match the situation."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  },
+  "image": {
+   "file": "img/football-1.jpg",
+   "alt": "From an American football game between the Tennessee Titans (in navy blue) and the Houston Texans (in white)",
+   "credit": "Uploaded on flickr.sunfish’s\n\ncom by user \"krisandapril\"",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Titans_Texans.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "ai-everyday-1",
+  "topic": "tech",
+  "subject": "AI in everyday life",
+  "title": "How a language model picks its next word",
+  "body": [
+   "A large language model is a program trained on a huge pile of text so it can work with language: writing, summarizing, translating. Computers handle numbers, not words, so the text is first cut into small pieces called tokens, and each token is turned into a number the model can work with.",
+   "The core training game is simple. Show the model the start of a sequence and ask it to guess what comes next. Given \"I like to eat\", is the next word more likely to be \"bread\" or \"rocks\"? The model's guesses come from patterns in the text it learned from. A part called attention helps it weigh which earlier tokens matter most for each guess.",
+   "That first stage gives you a next-word predictor. A second stage, fine-tuning, shapes it into an assistant that follows instructions. One method trains a separate scoring model to predict which answers people prefer, then nudges the main model toward them. Because everything starts from its training text, biased or inaccurate text can make its output less reliable."
+  ],
+  "takeaway": "A language model is trained to guess the next piece of text from patterns it has seen, then tuned to act like a helpful assistant.",
+  "source": {
+   "title": "Large language model",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Large_language_model",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1391295006, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Before a language model can use text, what happens to it first?",
+    "options": [
+     "It is translated into French",
+     "It is cut into tokens and turned into numbers",
+     "It is deleted after one reading",
+     "It is sorted alphabetically"
+    ],
+    "answer": 1,
+    "why": "Computers work with numbers, so text is split into tokens that become numbers."
+   },
+   {
+    "q": "What is the basic training game described in the lesson?",
+    "options": [
+     "Matching photos to captions",
+     "Sorting emails into folders",
+     "Guessing what comes next in a sequence of text",
+     "Counting how many times each word appears"
+    ],
+    "answer": 2,
+    "why": "The model sees the start of a sequence and guesses what follows."
+   },
+   {
+    "q": "Why can biased or inaccurate training text matter?",
+    "options": [
+     "It makes the model run faster",
+     "It can make the model's output less reliable",
+     "It deletes the tokens",
+     "It has no effect after fine-tuning starts"
+    ],
+    "answer": 1,
+    "why": "The model learns patterns from its training text, so flaws there can carry into its answers."
+   }
+  ],
+  "order": 13,
+  "day": 5,
+  "share": true,
+  "cards": [
+   "A large language model is a program trained on a huge pile of text so it can work with language: writing, summarizing, translating. Computers handle numbers, not words, so the text is first cut into small pieces called tokens, and each token is turned into a number the model can work with.",
+   "The core training game is simple. Show the model the start of a sequence and ask it to guess what comes next. Given \"I like to eat\", is the next word more likely to be \"bread\" or \"rocks\"?",
+   "The model's guesses come from patterns in the text it learned from. A part called attention helps it weigh which earlier tokens matter most for each guess. That first stage gives you a next-word predictor. A second stage, fine-tuning, shapes it into an assistant that follows instructions.",
+   "One method trains a separate scoring model to predict which answers people prefer, then nudges the main model toward them. Because everything starts from its training text, biased or inaccurate text can make its output less reliable."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 0
+  }
+ },
+ {
+  "id": "musicpop-1",
+  "topic": "pop",
+  "subject": "Pop culture and music",
+  "title": "Oliver Tree: a genre-defying musician",
+  "body": [
+   "Oliver Tree Nickell was born on June 29, 1993, in Santa Cruz, California. According to the Wikipedia article, his parents worked as traveling circus performers, and he spent much of his childhood living in a motor home lined with instruments. He began piano lessons at age three. The article describes him as an American singer-songwriter, rapper and musician, and classifies him as a \"genre-defying musician.\"",
+   "The article traces his career from self-released music under the name Tree in 2010 to a deal with Atlantic Records after \"When I'm Down\" went viral. His debut album, Ugly Is Beautiful, came out in July 2020. A deluxe edition in 2021 helped \"Life Goes On\" gain popularity. His next albums were Cowboy Tears (2022) and Alone in a Crowd (2023). His fourth, Love You Madly Hate You Badly, was released on April 24, 2026, independently on his own label, Alien Boy Records.",
+   "The article also describes his videos. For the double music video \"All That x Alien Boy\" in 2018, it says he wrote and directed it, spent five months practicing freestyle monster truck jumping, and did all his own stunts. The article states that he died on June 14, 2026, in a helicopter crash in Rio de Janeiro during his first world tour. As of the article's text read on 2026-12-13, the cause is still under investigation, and that status can change."
+  ],
+  "takeaway": "The article describes a musician who mixed genres, ran his own videos and stunts, and released his latest album on his own label in 2026.",
+  "source": {
+   "title": "Oliver Tree",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oliver_Tree",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1387480068, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "According to the article, where was Oliver Tree born?",
+    "options": [
+     "Santa Cruz, California",
+     "Rio de Janeiro, Brazil",
+     "Los Angeles, California",
+     "London, England"
+    ],
+    "answer": 0,
+    "why": "The article says he was born in Santa Cruz, California, on June 29, 1993."
+   },
+   {
+    "q": "Which album did the article say was released independently on his own label, Alien Boy Records?",
+    "options": [
+     "Ugly Is Beautiful",
+     "Cowboy Tears",
+     "Alone in a Crowd",
+     "Love You Madly Hate You Badly"
+    ],
+    "answer": 3,
+    "why": "His fourth album came out on April 24, 2026, after he left Atlantic Records."
+   },
+   {
+    "q": "What did the article say about the cause of the 2026 helicopter crash?",
+    "options": [
+     "It was caused by weather",
+     "It is under investigation",
+     "It was a mechanical failure",
+     "It was a pilot error"
+    ],
+    "answer": 1,
+    "why": "The article says the cause of the collision is currently under investigation."
+   }
+  ],
+  "order": 14,
+  "day": 5,
+  "share": true,
+  "cards": [
+   "Oliver Tree Nickell was born on June 29, 1993, in Santa Cruz, California. According to the Wikipedia article, his parents worked as traveling circus performers, and he spent much of his childhood living in a motor home lined with instruments. He began piano lessons at age three.",
+   "The article describes him as an American singer-songwriter, rapper and musician, and classifies him as a \"genre-defying musician.\"",
+   "The article traces his career from self-released music under the name Tree in 2010 to a deal with Atlantic Records after \"When I'm Down\" went viral. His debut album, Ugly Is Beautiful, came out in July 2020.",
+   "A deluxe edition in 2021 helped \"Life Goes On\" gain popularity. His next albums were Cowboy Tears (2022) and Alone in a Crowd (2023). His fourth, Love You Madly Hate You Badly, was released on April 24, 2026, independently on his own label, Alien Boy Records.",
+   "The article also describes his videos. For the double music video \"All That x Alien Boy\" in 2018, it says he wrote and directed it, spent five months practicing freestyle monster truck jumping, and did all his own stunts.",
+   "The article states that he died on June 14, 2026, in a helicopter crash in Rio de Janeiro during his first world tour. As of the article's text read on 2026-12-13, the cause is still under investigation, and that status can change."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 3
+  }
+ },
+ {
+  "id": "foodnutrition-1",
+  "topic": "food",
+  "subject": "Food and nutrition",
+  "title": "Protein, carbs and fat: the big three",
+  "body": [
+   "Nutrients come in two size classes. Macronutrients are the ones you eat in relatively large amounts, counted in grams or ounces, and they are used mostly to make energy or to build and repair the body. Micronutrients, such as vitamins and minerals, are needed in far smaller amounts. The compounds that supply bulk energy are carbohydrates, proteins and fats. Water is also eaten in large amounts, but it gives no calories.",
+   "Each of the three is built from different parts. Carbohydrates are made of sugar units, from single sugars like glucose and fructose to long chains like starch. Proteins are chains of amino acids. Your body cannot make some of those amino acids, so food has to supply them, and digestion breaks the protein you eat back into free amino acids. Fats are a glycerin molecule with three fatty acids attached.",
+   "Fat does more than store energy. The article says it is needed to build and maintain cell membranes, to keep body temperature steady, and to keep skin and hair healthy. It also says the body cannot make two fatty acids, so those must come from food too. Nine amino acids and two fatty acids count as essential for humans."
+  ],
+  "takeaway": "Carbohydrates, proteins and fats are the three macronutrients that supply bulk energy, and each is built from different parts.",
+  "source": {
+   "title": "Nutrient",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nutrient",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1386277627, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0. Not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "Which three compounds are the macronutrients that supply bulk energy?",
+    "options": [
+     "Vitamins, minerals and water",
+     "Sugars, salts and vitamins",
+     "Carbohydrates, proteins and fats",
+     "Fiber, iron and fat"
+    ],
+    "answer": 2,
+    "why": "The lesson names carbohydrates, proteins and fats as the three that provide bulk energy."
+   },
+   {
+    "q": "What is a protein made of?",
+    "options": [
+     "A glycerin molecule and three sugars",
+     "A chain of amino acids",
+     "Long strings of starch",
+     "Two fatty acids"
+    ],
+    "answer": 1,
+    "why": "Proteins are chains of amino acids."
+   },
+   {
+    "q": "What is a fat molecule built from?",
+    "options": [
+     "A chain of amino acids",
+     "Many sugar units",
+     "Two fatty acids and a starch",
+     "A glycerin molecule with three fatty acids attached"
+    ],
+    "answer": 3,
+    "why": "Fats are a glycerin molecule with three fatty acids attached."
+   }
+  ],
+  "order": 15,
+  "day": 6,
+  "share": true,
+  "cards": [
+   "Nutrients come in two size classes. Macronutrients are the ones you eat in relatively large amounts, counted in grams or ounces, and they are used mostly to make energy or to build and repair the body.",
+   "Micronutrients, such as vitamins and minerals, are needed in far smaller amounts. The compounds that supply bulk energy are carbohydrates, proteins and fats. Water is also eaten in large amounts, but it gives no calories.",
+   "Each of the three is built from different parts. Carbohydrates are made of sugar units, from single sugars like glucose and fructose to long chains like starch. Proteins are chains of amino acids.",
+   "Your body cannot make some of those amino acids, so food has to supply them, and digestion breaks the protein you eat back into free amino acids. Fats are a glycerin molecule with three fatty acids attached. Fat does more than store energy.",
+   "The article says it is needed to build and maintain cell membranes, to keep body temperature steady, and to keep skin and hair healthy. It also says the body cannot make two fatty acids, so those must come from food too. Nine amino acids and two fatty acids count as essential for humans."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  }
+ },
+ {
+  "id": "coffee-2",
+  "topic": "food",
+  "subject": "Coffee",
+  "title": "How much caffeine is too much?",
+  "body": [
+   "As of December 2026, the FDA page on caffeine was last marked current on 28 August 2024, so it is over two years old and guidance can change. It says caffeine can be part of a healthy diet for most people. For most adults it cites 400 milligrams a day, about two to three 12-ounce cups of coffee, as an amount not generally linked with negative effects.",
+   "That number is a rough guide, not a rule. People vary a lot in how sensitive they are and how fast the body clears caffeine. Medications, some medical conditions, pregnancy and breastfeeding can all matter, so the FDA suggests talking with a health care provider. Drinks vary too. A 12-ounce regular brewed coffee typically holds 113 to 247 milligrams, black tea about 71, and green tea about 37. Decaf is not caffeine-free: roughly 2 to 15 milligrams in an 8-ounce cup.",
+   "The FDA lists signs of too much caffeine: a faster heartbeat, palpitations, high blood pressure, trouble sleeping, anxiety, jitters, an upset stomach, nausea and headache. If you want to cut back, it suggests doing it gradually, since withdrawal is not considered dangerous but can be unpleasant."
+  ],
+  "takeaway": "The FDA cites 400 milligrams a day for most adults, but sensitivity varies, so watch your own signs and check with a provider if unsure.",
+  "source": {
+   "title": "Spilling the Beans: How Much Caffeine is Too Much?",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://www.usa.gov/government-copyright",
+   "note": "Summarized from the page, read 2026-12-13. Not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "What daily amount does the FDA cite for most adults as not generally linked with negative effects?",
+    "options": [
+     "100 milligrams",
+     "200 milligrams",
+     "400 milligrams",
+     "1,200 milligrams"
+    ],
+    "answer": 2,
+    "why": "The page cites 400 milligrams a day, about two to three 12-ounce cups of coffee."
+   },
+   {
+    "q": "According to the lesson, which statement about decaf coffee is true?",
+    "options": [
+     "It has no caffeine at all",
+     "It still has some caffeine",
+     "It has more than regular coffee",
+     "It has the same amount as tea"
+    ],
+    "answer": 1,
+    "why": "Decaf typically has 2 to 15 milligrams in an 8-ounce cup."
+   },
+   {
+    "q": "How does the FDA suggest cutting back on caffeine?",
+    "options": [
+     "Gradually",
+     "All at once",
+     "Switching to energy drinks",
+     "Only drinking it at night"
+    ],
+    "answer": 0,
+    "why": "Cutting back gradually avoids unpleasant withdrawal, which is not considered dangerous."
+   }
+  ],
+  "order": 16,
+  "day": 6,
+  "share": true,
+  "cards": [
+   "As of December 2026, the FDA page on caffeine was last marked current on 28 August 2024, so it is over two years old and guidance can change. It says caffeine can be part of a healthy diet for most people.",
+   "For most adults it cites 400 milligrams a day, about two to three 12-ounce cups of coffee, as an amount not generally linked with negative effects. That number is a rough guide, not a rule.",
+   "People vary a lot in how sensitive they are and how fast the body clears caffeine. Medications, some medical conditions, pregnancy and breastfeeding can all matter, so the FDA suggests talking with a health care provider.",
+   "Drinks vary too. A 12-ounce regular brewed coffee typically holds 113 to 247 milligrams, black tea about 71, and green tea about 37. Decaf is not caffeine-free: roughly 2 to 15 milligrams in an 8-ounce cup.",
+   "The FDA lists signs of too much caffeine: a faster heartbeat, palpitations, high blood pressure, trouble sleeping, anxiety, jitters, an upset stomach, nausea and headache. If you want to cut back, it suggests doing it gradually, since withdrawal is not considered dangerous but can be unpleasant."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 1
+  },
+  "image": {
+   "file": "img/coffee-2.jpg",
+   "alt": "Skeletal formula of caffeine. Created with ChemDoodle and Adobe Illustrator CC 2017.",
+   "credit": "Vaccinationist",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Caffeine_structure.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "pickleball-2",
+  "topic": "play",
+  "subject": "Pickleball",
+  "title": "The court, the kitchen and two bounces",
+  "body": [
+   "A pickleball court is small: 20 feet wide and 44 feet long. A net splits it in half. On each side of the net is a strip 7 feet deep called the non-volley zone, which players call the kitchen. Inside it you cannot hit the ball out of the air (a volley). You may step in to hit a ball that has bounced, but both feet must be back outside the zone before you volley.",
+   "A second rule keeps rallies from ending too fast. At the start of every rally, each side must let the ball bounce once before volleying. That means the serve bounces on the receiver's side, and the return bounces on the server's side. Only then can anyone hit the ball in the air.",
+   "Games are played to 11 points, and you must win by two. The official rules use side-out scoring, so only the serving side can earn a point. Imagine you win a rally while your opponents are serving: you get the serve, but no point yet. Rules and scoring formats can change, so check the current rulebook."
+  ],
+  "takeaway": "The 7-foot kitchen and the two-bounce rule slow the game down, and a game goes to 11, win by two.",
+  "source": {
+   "title": "Glossary of pickleball",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Glossary_of_pickleball",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1366670095, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What are the court's dimensions in this lesson?",
+    "options": [
+     "20 by 44 feet",
+     "30 by 60 feet",
+     "10 by 22 feet",
+     "44 by 44 feet"
+    ],
+    "answer": 0,
+    "why": "The lesson gives a court 20 feet wide and 44 feet long."
+   },
+   {
+    "q": "What may you NOT do inside the kitchen?",
+    "options": [
+     "Stand there ever",
+     "Step in after a bounce",
+     "Volley the ball out of the air",
+     "Serve"
+    ],
+    "answer": 2,
+    "why": "The non-volley zone bans volleys while you stand in it."
+   },
+   {
+    "q": "Under side-out scoring, who can earn a point?",
+    "options": [
+     "Either side",
+     "Only the receiving side",
+     "Only the serving side",
+     "Whoever hit the last shot"
+    ],
+    "answer": 2,
+    "why": "Official rules use side-out scoring, where only the serving side can score."
+   }
+  ],
+  "order": 17,
+  "day": 6,
+  "share": true,
+  "cards": [
+   "A pickleball court is small: 20 feet wide and 44 feet long. A net splits it in half. On each side of the net is a strip 7 feet deep called the non-volley zone, which players call the kitchen.",
+   "Inside it you cannot hit the ball out of the air (a volley). You may step in to hit a ball that has bounced, but both feet must be back outside the zone before you volley.",
+   "A second rule keeps rallies from ending too fast. At the start of every rally, each side must let the ball bounce once before volleying. That means the serve bounces on the receiver's side, and the return bounces on the server's side.",
+   "Only then can anyone hit the ball in the air. Games are played to 11 points, and you must win by two. The official rules use side-out scoring, so only the serving side can earn a point.",
+   "Imagine you win a rally while your opponents are serving: you get the serve, but no point yet. Rules and scoring formats can change, so check the current rulebook."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  },
+  "image": {
+   "file": "img/pickleball-2.jpg",
+   "alt": "A Pursuit MX 6.0 pickleball paddle by Engage with one blue indoor pickleball and one yellow outdoor pickleball. The blue ball has 26 round h",
+   "credit": "OvertAnalyzer",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_pickleball_paddle_with_two_pickleballs.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "anime-2",
+  "topic": "pop",
+  "subject": "Anime",
+  "title": "Astro Boy and the start of anime on TV",
+  "body": [
+   "Japan's earliest verifiable animated film dates from 1917, but anime as people know it took shape in the 1960s, driven by the cartoonist Osamu Tezuka. Toei Animation had made the first color anime feature in 1958. Tezuka set up his own studio, Mushi Production, in 1961 after his contract with Toei ended, and the studio pioneered television animation in Japan.",
+   "Its landmark show was Astro Boy, which premiered on Fuji TV on January 1, 1963. According to the article, it became the first anime series shown widely to Western audiences, especially in the United States, and it was followed by many shows about robots and space. Tezuka complained about the restrictions on American television and the changes needed to air it there.",
+   "Mushi Production later went bankrupt in the 1970s, though it was revived four years afterward. Former staff founded new studios, including Madhouse and Sunrise. By the 1980s and 1990s, works such as Akira, Dragon Ball Z and Sailor Moon were reaching audiences around the world."
+  ],
+  "takeaway": "Anime became a TV business in the 1960s through Tezuka's Mushi Production and Astro Boy, which reached American viewers in 1963.",
+  "source": {
+   "title": "History of anime",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_anime",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389243279, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "When did Astro Boy premiere on Fuji TV?",
+    "options": [
+     "January 1, 1963",
+     "December 25, 1959",
+     "April 1, 1917",
+     "June 22, 1961"
+    ],
+    "answer": 0,
+    "why": "The article gives its premiere as January 1, 1963."
+   },
+   {
+    "q": "Which studio did Osamu Tezuka found in 1961?",
+    "options": [
+     "Toei Animation",
+     "Mushi Production",
+     "Sunrise",
+     "Madhouse"
+    ],
+    "answer": 1,
+    "why": "Tezuka founded Mushi Production after his Toei contract expired."
+   },
+   {
+    "q": "After Mushi Production went bankrupt, what did some former staff do?",
+    "options": [
+     "Moved to American networks",
+     "Gave up animation",
+     "Founded studios such as Madhouse and Sunrise",
+     "Merged back into Toei"
+    ],
+    "answer": 2,
+    "why": "Former employees founded Madhouse and Sunrise."
+   }
+  ],
+  "order": 18,
+  "day": 7,
+  "share": true,
+  "cards": [
+   "Japan's earliest verifiable animated film dates from 1917, but anime as people know it took shape in the 1960s, driven by the cartoonist Osamu Tezuka. Toei Animation had made the first color anime feature in 1958.",
+   "Tezuka set up his own studio, Mushi Production, in 1961 after his contract with Toei ended, and the studio pioneered television animation in Japan. Its landmark show was Astro Boy, which premiered on Fuji TV on January 1, 1963.",
+   "According to the article, it became the first anime series shown widely to Western audiences, especially in the United States, and it was followed by many shows about robots and space. Tezuka complained about the restrictions on American television and the changes needed to air it there.",
+   "Mushi Production later went bankrupt in the 1970s, though it was revived four years afterward. Former staff founded new studios, including Madhouse and Sunrise. By the 1980s and 1990s, works such as Akira, Dragon Ball Z and Sailor Moon were reaching audiences around the world."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  },
+  "image": {
+   "file": "img/anime-2.jpg",
+   "alt": "To replace en:Image:Animation_disc.png",
+   "credit": "Richtom80 at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Animation_disc.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "politics-2",
+  "topic": "world",
+  "subject": "World politics",
+  "title": "Four kinds of political system, and the 2025 split",
+  "body": [
+   "Our World in Data sorts countries into four types, using the Regimes of the World data from the Varieties of Democracy project. In a closed autocracy, citizens cannot choose the chief executive or the legislature through multi-party elections. An electoral autocracy holds such elections, but lacks freedoms, such as association and expression, that make them free and fair.",
+   "An electoral democracy has meaningful, free and fair multi-party elections. A liberal democracy adds individual and minority rights, equality before the law, and an executive held in check by the legislature and the courts.",
+   "As of December 2026, the newest figures on the page run through 2025, so this picture can change. By that data the world is about evenly split between autocracies and democracies, most non-democracies are electoral autocracies, and about a third of democracies are liberal democracies. In 2025 roughly 1.6 billion people lived in electoral democracies, in countries such as Brazil, Malaysia and South Africa, and another 600 million in liberal democracies such as Chile, Germany and Japan. The page adds that other measures sometimes classify countries differently."
+  ],
+  "takeaway": "By one widely used dataset, about half of countries were democracies in 2025, and other datasets can classify countries differently.",
+  "source": {
+   "title": "Democracy",
+   "publisher": "Our World in Data",
+   "url": "https://ourworldindata.org/democracy",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Rewritten in the app's own words from the page, read 2026-12-13. Data credit: Regimes of the World data by Anna Lührmann, Marcus Tannenberg and Staffan Lindberg, published by the Varieties of Democracy project."
+  },
+  "quiz": [
+   {
+    "q": "What extra feature does a liberal democracy have beyond an electoral democracy?",
+    "options": [
+     "More political parties",
+     "Individual and minority rights and a constrained executive",
+     "A larger population",
+     "Two rounds of voting"
+    ],
+    "answer": 1,
+    "why": "Liberal democracy adds individual and minority rights and limits on the executive."
+   },
+   {
+    "q": "What separates an electoral autocracy from a closed autocracy?",
+    "options": [
+     "It holds multi-party elections, though lacking freedoms that make them free and fair",
+     "It has no chief executive",
+     "It protects minority rights",
+     "It has no legislature"
+    ],
+    "answer": 0,
+    "why": "Electoral autocracies hold multi-party elections but lack key freedoms."
+   },
+   {
+    "q": "According to the page, how is the world split between democracies and autocracies?",
+    "options": [
+     "Almost all democracies",
+     "About evenly",
+     "Mostly closed autocracies",
+     "Two thirds democracies"
+    ],
+    "answer": 1,
+    "why": "The page says the world is about evenly split."
+   }
+  ],
+  "order": 19,
+  "day": 7,
+  "share": true,
+  "cards": [
+   "Our World in Data sorts countries into four types, using the Regimes of the World data from the Varieties of Democracy project. In a closed autocracy, citizens cannot choose the chief executive or the legislature through multi-party elections.",
+   "An electoral autocracy holds such elections, but lacks freedoms, such as association and expression, that make them free and fair. An electoral democracy has meaningful, free and fair multi-party elections. A liberal democracy adds individual and minority rights, equality before the law, and an executive held in check by the legislature and the courts.",
+   "As of December 2026, the newest figures on the page run through 2025, so this picture can change. By that data the world is about evenly split between autocracies and democracies, most non-democracies are electoral autocracies, and about a third of democracies are liberal democracies.",
+   "In 2025 roughly 1.6 billion people lived in electoral democracies, in countries such as Brazil, Malaysia and South Africa, and another 600 million in liberal democracies such as Chile, Germany and Japan. The page adds that other measures sometimes classify countries differently."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 1
+  },
+  "image": {
+   "file": "img/politics-2.jpg",
+   "alt": "V-Dem Electoral and Liberal Democracy Indices for the world, 1790–\nData source for Version 1 (data through 2025): Country Graph. V-Dem Insti",
+   "credit": "RCraig09",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:1790-_Electoral_and_liberal_democracy_indices_-_world.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "iphone-2",
+  "topic": "tech",
+  "subject": "iPhone and phones",
+  "title": "How a touchscreen feels your finger",
+  "body": [
+   "Most phone screens sense touch with electricity, not pressure. A capacitive screen is glass, which is an insulator, coated with a clear conductor such as indium tin oxide. Your body also conducts electricity, so a finger on the glass disturbs the screen's electric field. That disturbance can be measured as a change in capacitance.",
+   "To find where you touched, many screens use mutual capacitance. Thin conductors cross each other without touching, and each crossing forms a tiny capacitor. The controller sends brief voltage pulses along them one at a time. A finger near a crossing changes the local field and lowers the capacitance there, so a dip in the signal marks the spot.",
+   "Because the change is measured at every crossing, several fingers can be tracked at once. A 16 by 14 grid, for example, has 224 crossings. One weakness is that some capacitive screens cannot sense a finger through insulating material such as gloves. A resistive screen, which works by pressing two layers together, does not have that problem."
+  ],
+  "takeaway": "A capacitive touchscreen finds your finger by measuring small drops in electrical signal where thin conductors cross.",
+  "source": {
+   "title": "Touchscreen",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Touchscreen",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1387415632, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does a finger change on a capacitive screen?",
+    "options": [
+     "The screen's color",
+     "The local electric field and capacitance",
+     "The temperature of the glass",
+     "The battery voltage"
+    ],
+    "answer": 1,
+    "why": "The disturbance to the field shows up as a capacitance change."
+   },
+   {
+    "q": "In mutual capacitance, what forms a tiny capacitor?",
+    "options": [
+     "Each pixel of the display",
+     "The edge of the glass",
+     "Each crossing of two conductors",
+     "The controller chip"
+    ],
+    "answer": 2,
+    "why": "Each crossing of two isolated conductors acts as a capacitor."
+   },
+   {
+    "q": "Which screen type does not have the glove problem?",
+    "options": [
+     "A resistive screen",
+     "A capacitive screen",
+     "A glass-only screen",
+     "An OLED screen"
+    ],
+    "answer": 0,
+    "why": "A resistive screen only needs pressure, so gloves work."
+   }
+  ],
+  "order": 20,
+  "day": 7,
+  "share": true,
+  "cards": [
+   "Most phone screens sense touch with electricity, not pressure. A capacitive screen is glass, which is an insulator, coated with a clear conductor such as indium tin oxide. Your body also conducts electricity, so a finger on the glass disturbs the screen's electric field. That disturbance can be measured as a change in capacitance.",
+   "To find where you touched, many screens use mutual capacitance. Thin conductors cross each other without touching, and each crossing forms a tiny capacitor. The controller sends brief voltage pulses along them one at a time.",
+   "A finger near a crossing changes the local field and lowers the capacitance there, so a dip in the signal marks the spot. Because the change is measured at every crossing, several fingers can be tracked at once.",
+   "A 16 by 14 grid, for example, has 224 crossings. One weakness is that some capacitive screens cannot sense a finger through insulating material such as gloves. A resistive screen, which works by pressing two layers together, does not have that problem."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 0
+  },
+  "image": {
+   "file": "img/iphone-2.jpg",
+   "alt": "There are 35 of these LCD touchscreens around the store.  They're what let you access the 1 million+ songs that you can mix and burn.  Each ",
+   "credit": "Thomas Duesing from Austin, TX, USA (tfduesing)",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hear_Music_touchscreen.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "cannabis-2",
+  "topic": "world",
+  "subject": "Cannabis",
+  "title": "What research says about effects and risks",
+  "body": [
+   "The National Institute on Drug Abuse (NIDA) says cannabis affects people differently depending on the amount, the THC strength, how it is taken, other drugs, medical conditions, age, sex, genes and past experience. Short-term effects can include feeling happy or relaxed, a changed sense of time, and weaker thinking, memory and movement. Anxiety, panic or hallucinations are more common with large amounts, strong products or little experience.",
+   "For the long term, NIDA notes that cannabis smoke carries many of the same toxins and irritants as tobacco smoke, and long-term smoking is linked to problems like chronic bronchitis. It also flags a caveat: many people who use cannabis also use tobacco, so the effects of cannabis alone are hard to separate. Frequent or heavy use is linked to problems with learning, memory and attention. Studies estimate that 22% to 30% of people who use cannabis have cannabis use disorder.",
+   "On mental health, the page says people with mental health conditions are more likely to use cannabis, and genes, trauma and stress also shape that risk. So NIDA says more long-term studies are needed to learn whether, how much and for whom cannabis contributes to poor mental health."
+  ],
+  "takeaway": "NIDA links cannabis to short-term and long-term risks, and says some of the evidence is still uncertain because other factors are mixed in.",
+  "source": {
+   "title": "Cannabis (Marijuana)",
+   "publisher": "NIDA",
+   "url": "https://nida.nih.gov/research-topics/cannabis-marijuana",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://www.usa.gov/government-copyright",
+   "note": "Summarized from the page (page metadata dated 2026-03-06), read 2026-12-13. Not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "Why does NIDA say the lung effects of cannabis alone are hard to pin down?",
+    "options": [
+     "Cannabis smoke has no toxins",
+     "Many cannabis users also use tobacco",
+     "Lungs recover within a week",
+     "Few people smoke cannabis"
+    ],
+    "answer": 1,
+    "why": "High rates of tobacco use among people who use cannabis make it hard to separate the effects."
+   },
+   {
+    "q": "What range do studies estimate for people who use cannabis and have cannabis use disorder?",
+    "options": [
+     "1% to 3%",
+     "5% to 8%",
+     "22% to 30%",
+     "60% to 75%"
+    ],
+    "answer": 2,
+    "why": "The page cites estimates of 22% to 30%."
+   },
+   {
+    "q": "Why does NIDA call for more long-term studies on mental health?",
+    "options": [
+     "To know whether, how much and for whom cannabis contributes to poor outcomes",
+     "Because earlier studies found no link at all",
+     "Because cannabis is no longer used",
+     "Because only teenagers were studied"
+    ],
+    "answer": 0,
+    "why": "Genes, trauma and stress also play a part, so cause is not settled."
+   }
+  ],
+  "order": 21,
+  "day": 8,
+  "share": true,
+  "cards": [
+   "The National Institute on Drug Abuse (NIDA) says cannabis affects people differently depending on the amount, the THC strength, how it is taken, other drugs, medical conditions, age, sex, genes and past experience.",
+   "Short-term effects can include feeling happy or relaxed, a changed sense of time, and weaker thinking, memory and movement. Anxiety, panic or hallucinations are more common with large amounts, strong products or little experience.",
+   "For the long term, NIDA notes that cannabis smoke carries many of the same toxins and irritants as tobacco smoke, and long-term smoking is linked to problems like chronic bronchitis. It also flags a caveat: many people who use cannabis also use tobacco, so the effects of cannabis alone are hard to separate.",
+   "Frequent or heavy use is linked to problems with learning, memory and attention. Studies estimate that 22% to 30% of people who use cannabis have cannabis use disorder.",
+   "On mental health, the page says people with mental health conditions are more likely to use cannabis, and genes, trauma and stress also shape that risk. So NIDA says more long-term studies are needed to learn whether, how much and for whom cannabis contributes to poor mental health."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 4
+  }
+ },
+ {
+  "id": "videogames-2",
+  "topic": "play",
+  "subject": "Video games",
+  "title": "Grand Theft Auto in three eras",
+  "body": [
+   "The Grand Theft Auto series began in 1997 at DMA Design in Dundee, Scotland, now known as Rockstar North. The name is a US term for stealing a car. The original game's map held three cities that would come back again and again: Liberty City (based on New York), San Andreas (based on San Francisco) and Vice City (based on Miami).",
+   "The article sorts the series into three separate universes named after their graphics. The first two games are the \"2D universe\". Grand Theft Auto III in 2001 moved to 3D and started the \"3D universe\". Vice City followed in 2002 with the series' first speaking hero, voiced by Ray Liotta, and San Andreas in 2004 added character customisation and a big map of three cities plus countryside. Those three PlayStation 2 games were timed exclusives, under a deal between Take-Two and Sony.",
+   "Grand Theft Auto IV in 2008 began the \"HD universe\", aiming for realism and adding online multiplayer. Grand Theft Auto V in 2013 gave players three main characters and was later re-released for the PlayStation 4 and again in 2022 for the PlayStation 5. Each universe shares brand names and places, but not stories."
+  ],
+  "takeaway": "Grand Theft Auto grew from a top-down 1997 game into three separate eras, 2D, 3D and HD, with PlayStation tied to much of it.",
+  "source": {
+   "title": "Grand Theft Auto",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1391213843, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Which game moved the series from 2D to 3D graphics?",
+    "options": [
+     "Grand Theft Auto 2",
+     "Grand Theft Auto III",
+     "Grand Theft Auto IV",
+     "San Andreas"
+    ],
+    "answer": 1,
+    "why": "Grand Theft Auto III, released in 2001, introduced 3D."
+   },
+   {
+    "q": "What was new about Vice City in 2002?",
+    "options": [
+     "Online multiplayer",
+     "Three playable heroes",
+     "A speaking protagonist voiced by Ray Liotta",
+     "A PC-only release"
+    ],
+    "answer": 2,
+    "why": "Vice City was the first in the series with a speaking protagonist."
+   },
+   {
+    "q": "Which game started the \"HD universe\"?",
+    "options": [
+     "Grand Theft Auto IV",
+     "Grand Theft Auto V",
+     "San Andreas",
+     "Grand Theft Auto"
+    ],
+    "answer": 0,
+    "why": "The article places Grand Theft Auto IV and what follows in the HD universe."
+   }
+  ],
+  "order": 22,
+  "day": 8,
+  "share": true,
+  "cards": [
+   "The Grand Theft Auto series began in 1997 at DMA Design in Dundee, Scotland, now known as Rockstar North. The name is a US term for stealing a car.",
+   "The original game's map held three cities that would come back again and again: Liberty City (based on New York), San Andreas (based on San Francisco) and Vice City (based on Miami).",
+   "The article sorts the series into three separate universes named after their graphics. The first two games are the \"2D universe\". Grand Theft Auto III in 2001 moved to 3D and started the \"3D universe\".",
+   "Vice City followed in 2002 with the series' first speaking hero, voiced by Ray Liotta, and San Andreas in 2004 added character customisation and a big map of three cities plus countryside. Those three PlayStation 2 games were timed exclusives, under a deal between Take-Two and Sony.",
+   "Grand Theft Auto IV in 2008 began the \"HD universe\", aiming for realism and adding online multiplayer. Grand Theft Auto V in 2013 gave players three main characters and was later re-released for the PlayStation 4 and again in 2022 for the PlayStation 5. Each universe shares brand names and places, but not stories."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 3
+  }
+ },
+ {
+  "id": "beer-2",
+  "topic": "food",
+  "subject": "Beer",
+  "title": "Ale or lager? It comes down to yeast and cold",
+  "body": [
+   "The two big families of beer, ales and lagers, differ mainly in the yeast and the temperature. Ales use Saccharomyces cerevisiae, a yeast that works warm, around 18 to 24 degrees Celsius, and tends to rise to the top. Lagers use a close relative, Saccharomyces pastorianus, which works at colder temperatures and sinks to the bottom.",
+   "The word lager is German for storage. Brewers stored the beer in cool caves for a long time before drinking it, and that cold maturing is part of what makes a lager. Before refrigeration, German brewers dug cellars and packed them with ice from lakes and rivers. They even planted chestnut trees over the cellars to keep the summer heat out. Serving beer at those sites grew into the modern beer garden.",
+   "Refrigeration changed lager for good. In 1870 the first large refrigerated lagering tanks were built for a Munich brewery, and lager could be brewed year-round and in more places. The categories still overlap, though. German Altbier and Kölsch are made with ale yeast but matured cold like a lager, and the source calls them top-fermented lager beer."
+  ],
+  "takeaway": "Ales ferment warm with top-working yeast, lagers ferment and mature cold with a different yeast, and some beers mix the two.",
+  "source": {
+   "title": "Lager",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lager",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1374387676, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does the German word lager mean?",
+    "options": [
+     "Cold",
+     "Yeast",
+     "Bitter",
+     "Storage"
+    ],
+    "answer": 3,
+    "why": "The word lager comes from the German word for storage."
+   },
+   {
+    "q": "Which yeast do ales generally use?",
+    "options": [
+     "Saccharomyces cerevisiae",
+     "Saccharomyces pastorianus",
+     "Wild airborne yeast only",
+     "No yeast at all"
+    ],
+    "answer": 0,
+    "why": "Ales use S. cerevisiae, while lagers use S. pastorianus."
+   },
+   {
+    "q": "What made it possible to brew lager year-round and in more places?",
+    "options": [
+     "Chestnut trees",
+     "Hops",
+     "Refrigeration",
+     "Roasted malt"
+    ],
+    "answer": 2,
+    "why": "The rise of lager was tied to the development of refrigeration."
+   }
+  ],
+  "order": 23,
+  "day": 8,
+  "share": true,
+  "cards": [
+   "The two big families of beer, ales and lagers, differ mainly in the yeast and the temperature. Ales use Saccharomyces cerevisiae, a yeast that works warm, around 18 to 24 degrees Celsius, and tends to rise to the top.",
+   "Lagers use a close relative, Saccharomyces pastorianus, which works at colder temperatures and sinks to the bottom. The word lager is German for storage. Brewers stored the beer in cool caves for a long time before drinking it, and that cold maturing is part of what makes a lager.",
+   "Before refrigeration, German brewers dug cellars and packed them with ice from lakes and rivers. They even planted chestnut trees over the cellars to keep the summer heat out. Serving beer at those sites grew into the modern beer garden.",
+   "Refrigeration changed lager for good. In 1870 the first large refrigerated lagering tanks were built for a Munich brewery, and lager could be brewed year-round and in more places.",
+   "The categories still overlap, though. German Altbier and Kölsch are made with ale yeast but matured cold like a lager, and the source calls them top-fermented lager beer."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 0
+  },
+  "image": {
+   "file": "img/beer-2.jpg",
+   "alt": "Bitburger Glass in Berlin, Germany.",
+   "credit": "Lars Curfs (Grashoofd)",
+   "license": "CC BY-SA 3.0 nl",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Bitburger_Glass.JPG",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "marvel-2",
+  "topic": "pop",
+  "subject": "Marvel comics",
+  "title": "The Marvel method: art first, words last",
+  "body": [
+   "There are two common ways to script a comic. In a full script, often called DC style, the writer spells out everything up front. In a plot script, the writer gives the artist only a story summary. The artist then decides how the story breaks into panels across each page, and the pages go back to the writer, who adds the dialogue.",
+   "Because Marvel used the plot script widely from the 1960s, under Stan Lee and artists Jack Kirby and Steve Ditko, it became known as the Marvel method. Historian Mark Evanier, quoted in the article, says it was born of necessity: Lee was overloaded with work, and the method put Kirby's skill with storylines to use. In the mid-sixties a plot was often just one typed page. Lee, speaking in 2009, described giving Ditko a one-line plot and watching him run with it.",
+   "The article lists trade-offs. Artists may be better placed to plan panels, they get more freedom, and the writer carries less of the load. On the other side, not every artist enjoys plotting, and artists were typically paid for art alone even though they were close to co-writers."
+  ],
+  "takeaway": "The Marvel method lets the artist build the story from a short plot, with the writer adding dialogue after the pictures exist.",
+  "source": {
+   "title": "Script (comics)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Script_(comics)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1376318092, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In the Marvel method, when does the writer add dialogue?",
+    "options": [
+     "Before the artist starts",
+     "Only after the comic is printed",
+     "Never; artists write it all",
+     "After the artist has drawn the pages"
+    ],
+    "answer": 3,
+    "why": "The artist works from a plot summary and the pages return to the writer for dialogue."
+   },
+   {
+    "q": "What reason does the article give for how the method began?",
+    "options": [
+     "A rule from the printer",
+     "Lee was overburdened and Kirby was strong at storylines",
+     "Readers asked for fewer words",
+     "DC Comics required it"
+    ],
+    "answer": 1,
+    "why": "Evanier calls it born of necessity, since Lee had too much work and Kirby handled story well."
+   },
+   {
+    "q": "Which cited downside is mentioned?",
+    "options": [
+     "Artists were typically paid for art alone",
+     "Writers earned too much",
+     "Comics became too long",
+     "It needed full scripts"
+    ],
+    "answer": 0,
+    "why": "Artists often did co-writing work but were paid only for art."
+   }
+  ],
+  "order": 24,
+  "day": 9,
+  "share": true,
+  "cards": [
+   "There are two common ways to script a comic. In a full script, often called DC style, the writer spells out everything up front. In a plot script, the writer gives the artist only a story summary.",
+   "The artist then decides how the story breaks into panels across each page, and the pages go back to the writer, who adds the dialogue. Because Marvel used the plot script widely from the 1960s, under Stan Lee and artists Jack Kirby and Steve Ditko, it became known as the Marvel method.",
+   "Historian Mark Evanier, quoted in the article, says it was born of necessity: Lee was overloaded with work, and the method put Kirby's skill with storylines to use.",
+   "In the mid-sixties a plot was often just one typed page. Lee, speaking in 2009, described giving Ditko a one-line plot and watching him run with it.",
+   "The article lists trade-offs. Artists may be better placed to plan panels, they get more freedom, and the writer carries less of the load. On the other side, not every artist enjoys plotting, and artists were typically paid for art alone even though they were close to co-writers."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 2
+  },
+  "image": {
+   "file": "img/marvel-2.jpg",
+   "alt": "A simple speech balloon",
+   "credit": "Marian Sigler {bla}",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Speech_balloon.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "football-2",
+  "topic": "play",
+  "subject": "Football (NFL)",
+  "title": "From a car showroom to the Super Bowl",
+  "body": [
+   "The NFL began in an auto showroom. On August 20, 1920, representatives of four Ohio teams met in Canton. They wanted to raise the standard of pro football and stop teams from bidding against each other for players. A second meeting that September, with teams from four states, created the American Professional Football Association. Jim Thorpe was elected its first president, and it had 14 teams in its first season. The name National Football League came in 1922.",
+   "In 1960 a rival, the fourth American Football League, began play. It won big television contracts and fought the NFL over free agents and draft picks. In June 1966 the two leagues announced a merger that would take full effect in 1970. Until then they would share a draft and play a championship game, which became the Super Bowl.",
+   "The Super Bowl was held four times before the merger was complete. The NFL won the first two, and the AFL won the next two. After the merger, the league was reorganized into two conferences, the NFC and the AFC. The AFC got all the AFL teams plus three of the older NFL teams. As of December 2026, the article lists 32 teams, split evenly between the two conferences, though details like this can change."
+  ],
+  "takeaway": "Today's NFL grew from a 1920 meeting in Ohio, and the Super Bowl began as the title game of a deal between two rival leagues.",
+  "source": {
+   "title": "National Football League",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/National_Football_League",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390515440, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In what city did the 1920 meeting that led to the league take place?",
+    "options": [
+     "Chicago",
+     "Green Bay",
+     "New York",
+     "Canton, Ohio"
+    ],
+    "answer": 3,
+    "why": "Representatives of four Ohio teams met in an auto showroom in Canton."
+   },
+   {
+    "q": "Which rival league began play in 1960 and later agreed to merge with the NFL?",
+    "options": [
+     "The American Football League",
+     "The Canadian Football League",
+     "The Southern League",
+     "The Pro Bowl Association"
+    ],
+    "answer": 0,
+    "why": "The fourth American Football League started in 1960 and the merger was announced in 1966."
+   },
+   {
+    "q": "How did the first four Super Bowls turn out?",
+    "options": [
+     "The AFL won all four",
+     "The NFL won the first two and the AFL won the next two",
+     "The NFL won all four",
+     "They were tied"
+    ],
+    "answer": 1,
+    "why": "The NFL won the first two Super Bowls and the AFL won the next two."
+   }
+  ],
+  "order": 25,
+  "day": 9,
+  "share": true,
+  "cards": [
+   "The NFL began in an auto showroom. On August 20, 1920, representatives of four Ohio teams met in Canton. They wanted to raise the standard of pro football and stop teams from bidding against each other for players.",
+   "A second meeting that September, with teams from four states, created the American Professional Football Association. Jim Thorpe was elected its first president, and it had 14 teams in its first season. The name National Football League came in 1922.",
+   "In 1960 a rival, the fourth American Football League, began play. It won big television contracts and fought the NFL over free agents and draft picks. In June 1966 the two leagues announced a merger that would take full effect in 1970.",
+   "Until then they would share a draft and play a championship game, which became the Super Bowl. The Super Bowl was held four times before the merger was complete. The NFL won the first two, and the AFL won the next two.",
+   "After the merger, the league was reorganized into two conferences, the NFC and the AFC. The AFC got all the AFL teams plus three of the older NFL teams. As of December 2026, the article lists 32 teams, split evenly between the two conferences, though details like this can change."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 2
+  },
+  "image": {
+   "file": "img/football-2.jpg",
+   "alt": "The Akron Pros football team posing after a game.",
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1920_akron_pros_posing.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "ai-everyday-2",
+  "topic": "tech",
+  "subject": "AI in everyday life",
+  "title": "Why AI bias is more than bad data",
+  "body": [
+   "AI systems can help decide things that matter to people, such as whether someone is admitted to a school, approved for a bank loan or accepted as a rental applicant. When those systems are unfair to some groups, the cause is often assumed to be technical, a flaw in the code or the data.",
+   "A NIST report says that picture is too narrow. One source is computational: software trained on data that underrepresents a particular gender or ethnic group. Another is systemic, meaning institutions that operate in ways that disadvantage certain social groups. A third is human: for example, how people fill in missing information, such as a person's neighborhood affecting how likely authorities are to see them as a suspect.",
+   "The report says these can combine, and that purely technical fixes will come up short. It urges a socio-technical approach, which treats an AI system as part of a larger social setting and brings in experts beyond engineering. This page dates from March 2022 (updated February 2025), so newer guidance may exist."
+  ],
+  "takeaway": "According to NIST, AI bias comes from data, institutions and human habits together, so fixing it takes more than better code.",
+  "source": {
+   "title": "There's More to AI Bias Than Biased Data, NIST Report Highlights",
+   "publisher": "NIST",
+   "url": "https://www.nist.gov/news-events/news/2022/03/theres-more-ai-bias-biased-data-nist-report-highlights",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://www.usa.gov/government-copyright",
+   "note": "Summarized from the page, read 2026-12-13. The page is dated March 16, 2022 (updated February 3, 2025), so newer guidance may exist."
+  },
+  "quiz": [
+   {
+    "q": "According to the NIST report, where can AI bias come from?",
+    "options": [
+     "Only from the training data",
+     "Only from the computer hardware",
+     "Data, institutions and human habits combined",
+     "Only from the users' typing speed"
+    ],
+    "answer": 2,
+    "why": "The report names computational, systemic and human sources that can combine."
+   },
+   {
+    "q": "What is an example of a computational source of bias in the lesson?",
+    "options": [
+     "Training data that underrepresents a gender or ethnic group",
+     "A slow internet connection",
+     "A user closing the app",
+     "A screen that is too small"
+    ],
+    "answer": 0,
+    "why": "Software trained on data that underrepresents a group is the lesson's example."
+   },
+   {
+    "q": "What does a socio-technical approach do?",
+    "options": [
+     "Replaces AI with paper forms",
+     "Treats the AI system as part of a larger social setting",
+     "Only adds more training data",
+     "Hides the system's decisions"
+    ],
+    "answer": 1,
+    "why": "It recognizes that AI operates in a social context and brings in experts beyond engineering."
+   }
+  ],
+  "order": 26,
+  "day": 9,
+  "share": true,
+  "cards": [
+   "AI systems can help decide things that matter to people, such as whether someone is admitted to a school, approved for a bank loan or accepted as a rental applicant. When those systems are unfair to some groups, the cause is often assumed to be technical, a flaw in the code or the data.",
+   "A NIST report says that picture is too narrow. One source is computational: software trained on data that underrepresents a particular gender or ethnic group. Another is systemic, meaning institutions that operate in ways that disadvantage certain social groups.",
+   "A third is human: for example, how people fill in missing information, such as a person's neighborhood affecting how likely authorities are to see them as a suspect.",
+   "The report says these can combine, and that purely technical fixes will come up short. It urges a socio-technical approach, which treats an AI system as part of a larger social setting and brings in experts beyond engineering. This page dates from March 2022 (updated February 2025), so newer guidance may exist."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  }
+ },
+ {
+  "id": "musicpop-2",
+  "topic": "pop",
+  "subject": "Pop culture and music",
+  "title": "How streaming changed what counts as a hit",
+  "body": [
+   "A music streaming service lets you play songs on demand from a large online library, usually for a subscription, sometimes with a free tier that carries ads. According to the Wikipedia article, streaming grew quickly in the 2010s. It overtook online music stores as the biggest source of revenue for the United States music industry in 2015, and it has brought in the majority since 2016.",
+   "That shift forced the record charts to change what they counted. The article says Billboard launched an On-Demand Songs chart in March 2012 and added it to its Hot 100 formula. In February 2013 it also began counting YouTube views of music content in the United States. The song \"Harlem Shake\" then rose to number one on the Hot 100 in February 2013. The UK singles chart added streaming to its method in 2014.",
+   "Albums needed a new yardstick too. The article says charts adopted the \"album-equivalent unit,\" which counts both album purchases and the plays or purchases of the album's individual songs. It also notes criticism that performers can earn very little per stream, as low as one-tenth of a cent. On December 16, 2025, Billboard announced that from 2026 it would weigh subscription streams about two and a half times as heavily as free ones. Chart rules like this can change."
+  ],
+  "takeaway": "Streaming became the main way music earns money, so charts began counting streams and views, not just sales and radio plays.",
+  "source": {
+   "title": "Music streaming service",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Music_streaming_service",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1388539177, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In which year did streaming overtake online music stores as the largest source of US music industry revenue?",
+    "options": [
+     "2008",
+     "2012",
+     "2013",
+     "2015"
+    ],
+    "answer": 3,
+    "why": "The article says streaming passed online music stores in 2015."
+   },
+   {
+    "q": "What does an album-equivalent unit count?",
+    "options": [
+     "Only album sales",
+     "Album purchases plus purchases or streams of its songs",
+     "Only radio plays",
+     "Only concert tickets"
+    ],
+    "answer": 1,
+    "why": "It combines album purchases with how often individual songs were bought or streamed."
+   },
+   {
+    "q": "According to the article, what did Billboard announce on December 16, 2025?",
+    "options": [
+     "It would stop using streams",
+     "Free streams would count more than paid ones",
+     "Subscription streams would be weighted more heavily from 2026",
+     "It would drop the Hot 100"
+    ],
+    "answer": 2,
+    "why": "Streams from subscription users were to be weighted about two and a half to one over ad-supported streams."
+   }
+  ],
+  "order": 27,
+  "day": 10,
+  "share": true,
+  "cards": [
+   "A music streaming service lets you play songs on demand from a large online library, usually for a subscription, sometimes with a free tier that carries ads.",
+   "According to the Wikipedia article, streaming grew quickly in the 2010s. It overtook online music stores as the biggest source of revenue for the United States music industry in 2015, and it has brought in the majority since 2016. That shift forced the record charts to change what they counted.",
+   "The article says Billboard launched an On-Demand Songs chart in March 2012 and added it to its Hot 100 formula. In February 2013 it also began counting YouTube views of music content in the United States. The song \"Harlem Shake\" then rose to number one on the Hot 100 in February 2013.",
+   "The UK singles chart added streaming to its method in 2014. Albums needed a new yardstick too. The article says charts adopted the \"album-equivalent unit,\" which counts both album purchases and the plays or purchases of the album's individual songs. It also notes criticism that performers can earn very little per stream, as low as one-tenth of a cent.",
+   "On December 16, 2025, Billboard announced that from 2026 it would weigh subscription streams about two and a half times as heavily as free ones. Chart rules like this can change."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 1
+  },
+  "image": {
+   "file": "img/musicpop-2.jpg",
+   "alt": "Here is an Inkscape drawing of a vintage 45 record",
+   "credit": "laurianne",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:45_record.png",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "foodnutrition-2",
+  "topic": "food",
+  "subject": "Food and nutrition",
+  "title": "How to read a Nutrition Facts label",
+  "body": [
+   "Start at the top of the label, with the servings. The FDA says to check how many servings are in the package and how big one serving is. Serving sizes are standardized so you can compare similar foods, and they reflect what people typically eat or drink. They are not a recommendation for how much you should eat. Every amount on the label, calories included, is for one serving.",
+   "The FDA's sample label is a lasagna. One serving is 1 cup and has 280 calories. The package holds 4 servings, so eating the whole thing means 1,120 calories. Eat two cups and you double every number on the label, including the percentages. The page also notes that 2,000 calories a day is a general guide, and your own needs may be higher or lower.",
+   "The %DV column puts nutrients on a scale for the whole day. As a rough guide, 5% DV or less of a nutrient in a serving is low, and 20% DV or more is high. In the sample, sodium is 37% DV, which counts as high, and two servings would bring it to 74%. The page was last marked current in March 2024, and label rules can change."
+  ],
+  "takeaway": "Check the serving size first, because every number on the label, including %DV, is for one serving, and 5% is low while 20% is high.",
+  "source": {
+   "title": "How to Understand and Use the Nutrition Facts Label",
+   "publisher": "FDA",
+   "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://www.usa.gov/government-copyright",
+   "note": "Summarized from the page, read 2026-12-13. The page says its content was current as of 03/05/2024, so it is about two and a half years old and can change. Not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "In the FDA's sample, one serving has 280 calories and the package holds 4 servings. How many calories are in the whole package?",
+    "options": [
+     "560",
+     "840",
+     "2,000",
+     "1,120"
+    ],
+    "answer": 3,
+    "why": "280 calories times 4 servings is 1,120 calories."
+   },
+   {
+    "q": "A nutrient at 20% DV or more per serving counts as what?",
+    "options": [
+     "High",
+     "Low",
+     "Exactly right",
+     "Unsafe"
+    ],
+    "answer": 0,
+    "why": "The guide treats 20% DV or more as high and 5% or less as low."
+   },
+   {
+    "q": "What does the serving size on a label tell you?",
+    "options": [
+     "How much you should eat",
+     "What people typically eat or drink, as a standard for comparing foods",
+     "How much is in the whole package",
+     "Your daily limit"
+    ],
+    "answer": 1,
+    "why": "It reflects typical amounts and is not a recommendation."
+   }
+  ],
+  "order": 28,
+  "day": 10,
+  "share": true,
+  "cards": [
+   "Start at the top of the label, with the servings. The FDA says to check how many servings are in the package and how big one serving is.",
+   "Serving sizes are standardized so you can compare similar foods, and they reflect what people typically eat or drink. They are not a recommendation for how much you should eat. Every amount on the label, calories included, is for one serving.",
+   "The FDA's sample label is a lasagna. One serving is 1 cup and has 280 calories. The package holds 4 servings, so eating the whole thing means 1,120 calories. Eat two cups and you double every number on the label, including the percentages.",
+   "The page also notes that 2,000 calories a day is a general guide, and your own needs may be higher or lower. The %DV column puts nutrients on a scale for the whole day.",
+   "As a rough guide, 5% DV or less of a nutrient in a serving is low, and 20% DV or more is high. In the sample, sodium is 37% DV, which counts as high, and two servings would bring it to 74%. The page was last marked current in March 2024, and label rules can change."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 1
+  },
+  "image": {
+   "file": "img/foodnutrition-2.jpg",
+   "alt": "How to understand\nand use the US Nutritional Fact Label",
+   "credit": "Trounce",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Nutritional_Fact_Label_2.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "coffee-3",
+  "topic": "food",
+  "subject": "Coffee",
+  "title": "What makes espresso different",
+  "body": [
+   "Espresso is coffee made by forcing hot water under high pressure through finely ground beans. A shot is small, usually 25 to 30 milliliters, and takes about 25 to 30 seconds. It comes out thicker than drip coffee because it holds more dissolved and suspended material, and it carries a layer of foam called crema.",
+   "Crema forms when water under very high pressure dissolves more of the carbon dioxide gas that builds up inside the beans during roasting. Early machines from the 1900s pushed with steam at about 1.5 bar, too little for crema, and the drinks tasted burnt. Gaggia's lever machines, first sold in 1948, pushed water to around 12 atmospheres and made crema. The Faema E61 in 1961 used an electric pump at 9 bar.",
+   "Many people assume espresso has more caffeine, and by volume it does. But a typical 30 milliliter shot has about 65 milligrams, while a typical 240 milliliter cup of drip coffee has about 95. And espresso does not require a dark roast. Any bean or roast level can make a real one, though southern Italy tends to prefer darker roasts."
+  ],
+  "takeaway": "Espresso is strong by volume, but a small shot usually holds less caffeine than a full cup of drip coffee.",
+  "source": {
+   "title": "Espresso",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Espresso",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390213756, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What is crema?",
+    "options": [
+     "A milk topping added by the barista",
+     "A foam layer on top of espresso",
+     "A type of coffee bean",
+     "A cleaning step for the machine"
+    ],
+    "answer": 1,
+    "why": "Crema is a dense foam made from emulsified oils, formed under high pressure."
+   },
+   {
+    "q": "Which has more caffeine in a typical serving, according to the lesson?",
+    "options": [
+     "A 30 ml espresso shot",
+     "A 240 ml cup of drip coffee",
+     "They are exactly equal",
+     "Neither contains any"
+    ],
+    "answer": 1,
+    "why": "A shot has about 65 milligrams, while a cup of drip coffee has about 95."
+   },
+   {
+    "q": "What roast does espresso require?",
+    "options": [
+     "Only light roast",
+     "Only medium roast",
+     "Only dark roast",
+     "Any roast level"
+    ],
+    "answer": 3,
+    "why": "Any bean or roasting level can be used to make authentic espresso."
+   }
+  ],
+  "order": 29,
+  "day": 10,
+  "share": true,
+  "cards": [
+   "Espresso is coffee made by forcing hot water under high pressure through finely ground beans. A shot is small, usually 25 to 30 milliliters, and takes about 25 to 30 seconds. It comes out thicker than drip coffee because it holds more dissolved and suspended material, and it carries a layer of foam called crema.",
+   "Crema forms when water under very high pressure dissolves more of the carbon dioxide gas that builds up inside the beans during roasting. Early machines from the 1900s pushed with steam at about 1.5 bar, too little for crema, and the drinks tasted burnt.",
+   "Gaggia's lever machines, first sold in 1948, pushed water to around 12 atmospheres and made crema. The Faema E61 in 1961 used an electric pump at 9 bar.",
+   "Many people assume espresso has more caffeine, and by volume it does. But a typical 30 milliliter shot has about 65 milligrams, while a typical 240 milliliter cup of drip coffee has about 95. And espresso does not require a dark roast.",
+   "Any bean or roast level can make a real one, though southern Italy tends to prefer darker roasts."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 3
+  },
+  "image": {
+   "file": "img/coffee-3.jpg",
+   "alt": "Una tazzina di caffè a Ventimiglia, Italia.",
+   "credit": "Lemone",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "pickleball-3",
+  "topic": "play",
+  "subject": "Pickleball",
+  "title": "How a backyard game went nationwide",
+  "body": [
+   "Pickleball did not stay a Washington backyard game. According to the article, by 1968 it was popular with the inventors' friends and neighbors, and a company called Pickle Ball, Inc. formed to promote the sport and sell equipment. Winter visitors from the Pacific Northwest, called snowbirds, carried it south to California, Arizona, Florida and Hawaii. By 1990 it was being played in all 50 states.",
+   "Later growth is easier to count. The article says the Sports and Fitness Industry Association named it the fastest-growing sport in the United States four years in a row, from 2021 through 2024. That 2024 report counted 19.8 million players, up 311 percent since 2021.",
+   "The sport also reached schools and pros. As of March 2025, USA Pickleball listed 166 colleges with active clubs, and two professional tours started in 2019. These numbers come from a 2024 and 2025 snapshot and will keep changing as new reports come out."
+  ],
+  "takeaway": "Snowbirds carried pickleball across the country, and by 2024 one survey counted 19.8 million players in the United States.",
+  "source": {
+   "title": "Pickleball in the United States",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pickleball_in_the_United_States",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1386852332, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Who carried pickleball south from the Pacific Northwest?",
+    "options": [
+     "College teams",
+     "Snowbirds",
+     "Golf pros",
+     "Television crews"
+    ],
+    "answer": 1,
+    "why": "Snowbirds brought the game to California, Arizona, Florida and Hawaii."
+   },
+   {
+    "q": "By 1990, where was pickleball being played?",
+    "options": [
+     "Only Washington",
+     "The West Coast only",
+     "All 50 states",
+     "Only warm states"
+    ],
+    "answer": 2,
+    "why": "The article says it was played in all 50 states by 1990."
+   },
+   {
+    "q": "How many players did the 2024 report count?",
+    "options": [
+     "1.98 million",
+     "19.8 million",
+     "198 million",
+     "3.11 million"
+    ],
+    "answer": 1,
+    "why": "The 2024 report found 19.8 million participants."
+   }
+  ],
+  "order": 30,
+  "day": 11,
+  "share": true,
+  "cards": [
+   "Pickleball did not stay a Washington backyard game. According to the article, by 1968 it was popular with the inventors' friends and neighbors, and a company called Pickle Ball, Inc. formed to promote the sport and sell equipment.",
+   "Winter visitors from the Pacific Northwest, called snowbirds, carried it south to California, Arizona, Florida and Hawaii. By 1990 it was being played in all 50 states.",
+   "Later growth is easier to count. The article says the Sports and Fitness Industry Association named it the fastest-growing sport in the United States four years in a row, from 2021 through 2024. That 2024 report counted 19.8 million players, up 311 percent since 2021.",
+   "The sport also reached schools and pros. As of March 2025, USA Pickleball listed 166 colleges with active clubs, and two professional tours started in 2019. These numbers come from a 2024 and 2025 snapshot and will keep changing as new reports come out."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 1
+  },
+  "image": {
+   "file": "img/pickleball-3.jpg",
+   "alt": "Pickleball court in La Crosse, Wisconsin",
+   "credit": "Wikideas1",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Pickleball_court_in_La_Crosse,_Wisconsin_02.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "anime-3",
+  "topic": "pop",
+  "subject": "Anime",
+  "title": "Shonen: the manga type behind many anime",
+  "body": [
+   "Many anime start as manga, and the manga world sorts its work by audience. Shonen is one of four main categories, alongside shojo, seinen and josei. It is aimed mainly at adolescent boys, and the article says this labeling carries over to works adapted from manga, such as anime. Readers go well beyond the target group, though. A 2006 survey of female manga readers found Weekly Shonen Jump was the most popular magazine among them.",
+   "That magazine began in 1968 and is the best-selling manga magazine across all categories, according to the article. Dragon Ball, Naruto, Bleach, One Piece and Slam Dunk all started in its pages. Its stated values are friendship, perseverance and victory.",
+   "Those values show up in the stories. A shonen hero is often an outsider or at a disadvantage, and wins through training, perseverance and willpower. In a long series the pattern repeats: each new story arc brings a stronger enemy and a bigger danger. Action and adventure dominate, though the category also includes comedy, romance, sports and more."
+  ],
+  "takeaway": "Shonen is a manga category aimed at adolescent boys, and its effort-and-friendship stories supply many well-known anime.",
+  "source": {
+   "title": "Shōnen manga",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dnen_manga",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390556255, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Which magazine, first published in 1968, is the best-selling manga magazine?",
+    "options": [
+     "Shonen Sunday",
+     "Weekly Shonen Magazine",
+     "Shonen Club",
+     "Weekly Shonen Jump"
+    ],
+    "answer": 3,
+    "why": "The article says Weekly Shonen Jump began in 1968 and holds that position."
+   },
+   {
+    "q": "How does a typical shonen hero succeed?",
+    "options": [
+     "Through training, perseverance and willpower",
+     "By birthright",
+     "By avoiding all conflict",
+     "By luck alone"
+    ],
+    "answer": 0,
+    "why": "Heroes earn their status through effort and tenacity."
+   },
+   {
+    "q": "What happens as a long shonen series starts a new story arc?",
+    "options": [
+     "The story ends",
+     "The hero becomes weaker",
+     "The enemy grows more powerful",
+     "The magazine changes"
+    ],
+    "answer": 2,
+    "why": "The hero's journey repeats with a stronger enemy and greater danger."
+   }
+  ],
+  "order": 31,
+  "day": 11,
+  "share": true,
+  "cards": [
+   "Many anime start as manga, and the manga world sorts its work by audience. Shonen is one of four main categories, alongside shojo, seinen and josei. It is aimed mainly at adolescent boys, and the article says this labeling carries over to works adapted from manga, such as anime.",
+   "Readers go well beyond the target group, though. A 2006 survey of female manga readers found Weekly Shonen Jump was the most popular magazine among them. That magazine began in 1968 and is the best-selling manga magazine across all categories, according to the article.",
+   "Dragon Ball, Naruto, Bleach, One Piece and Slam Dunk all started in its pages. Its stated values are friendship, perseverance and victory. Those values show up in the stories. A shonen hero is often an outsider or at a disadvantage, and wins through training, perseverance and willpower.",
+   "In a long series the pattern repeats: each new story arc brings a stronger enemy and a bigger danger. Action and adventure dominate, though the category also includes comedy, romance, sports and more."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 1
+  },
+  "image": {
+   "file": "img/anime-3.jpg",
+   "alt": "An anime stylized eye.",
+   "credit": "Oni Lukos",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Anime_eye.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "politics-3",
+  "topic": "world",
+  "subject": "World politics",
+  "title": "How votes turn into seats",
+  "body": [
+   "An electoral system is the set of rules that turns votes into results. Two big families are plurality systems and proportional ones. In first-past-the-post, the candidate with the most votes wins, with no need for a majority. The article says at least 58 countries use it with single-member districts for all or some of a national legislative chamber.",
+   "Proportional systems share seats among parties by vote share. The article calls party-list proportional representation the single most common electoral system, used by 80 countries. In Israel and the Netherlands, votes are tallied nationally before seats go to parties. Most other countries use several multi-member districts, which can make seat totals differ from national vote totals.",
+   "Mixed systems combine the two. New Zealand and Scotland use mixed-member proportional voting, where extra levelling seats go to parties whose seat share falls short of their vote share. The article notes that winner-take-all district contests can produce results that do not match how votes were cast, while levelling seats are meant to balance that. Each design handles the trade-off differently."
+  ],
+  "takeaway": "Rules for counting votes shape who wins seats, and countries choose between plurality, proportional and mixed designs.",
+  "source": {
+   "title": "Electoral system",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electoral_system",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1388899871, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In first-past-the-post, who wins?",
+    "options": [
+     "The candidate with a majority only",
+     "The candidate chosen by the party",
+     "The candidate with the most votes",
+     "The candidate with the most second choices"
+    ],
+    "answer": 2,
+    "why": "The candidate with the largest number of votes wins, with no majority required."
+   },
+   {
+    "q": "What does the article call the single most common electoral system?",
+    "options": [
+     "Party-list proportional representation",
+     "Approval voting",
+     "Instant-runoff voting",
+     "Block voting"
+    ],
+    "answer": 0,
+    "why": "It is used by 80 countries according to the article."
+   },
+   {
+    "q": "What are levelling seats for in mixed-member proportional systems?",
+    "options": [
+     "Giving the largest party a bonus",
+     "Electing the president",
+     "Replacing district contests",
+     "Balancing parties whose seat share falls short of their vote share"
+    ],
+    "answer": 3,
+    "why": "They go to parties whose seat proportion is lower than their vote proportion."
+   }
+  ],
+  "order": 32,
+  "day": 11,
+  "share": true,
+  "cards": [
+   "An electoral system is the set of rules that turns votes into results. Two big families are plurality systems and proportional ones. In first-past-the-post, the candidate with the most votes wins, with no need for a majority.",
+   "The article says at least 58 countries use it with single-member districts for all or some of a national legislative chamber. Proportional systems share seats among parties by vote share. The article calls party-list proportional representation the single most common electoral system, used by 80 countries.",
+   "In Israel and the Netherlands, votes are tallied nationally before seats go to parties. Most other countries use several multi-member districts, which can make seat totals differ from national vote totals. Mixed systems combine the two.",
+   "New Zealand and Scotland use mixed-member proportional voting, where extra levelling seats go to parties whose seat share falls short of their vote share. The article notes that winner-take-all district contests can produce results that do not match how votes were cast, while levelling seats are meant to balance that. Each design handles the trade-off differently."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  },
+  "image": {
+   "file": "img/politics-3.jpg",
+   "alt": "A yellow coloured voting box.",
+   "credit": "Resizia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_coloured_voting_box.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "iphone-3",
+  "topic": "tech",
+  "subject": "iPhone and phones",
+  "title": "How a phone battery moves lithium ions",
+  "body": [
+   "A lithium-ion battery stores energy by moving lithium ions between two electrodes. In most handheld electronics the negative electrode is graphite and the positive one is lithium cobalt oxide. An electrolyte between them lets the ions travel, and a separator sits in the gap.",
+   "When the phone is running, lithium ions travel through the electrolyte from the negative electrode to the positive one, while electrons take the outside route through the phone's circuits, where the energy gets used. Charging reverses the trip: the charger pushes electrons back, and the ions move to the negative electrode and tuck into the graphite. Because the ions rock back and forth, these are sometimes called rocking-chair batteries.",
+   "Heat matters. The article says charging should happen between 5 and 45 degrees Celsius, and that long exposure to heat shortens battery life. Even an unused cell slowly loses charge, typically 1.5 to 2 percent a month according to manufacturers. Li-ion cells were first sold in 1991."
+  ],
+  "takeaway": "A lithium-ion battery powers a device as lithium ions shuttle between graphite and an oxide electrode, and charging sends them back.",
+  "source": {
+   "title": "Lithium-ion battery",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1391201807, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In most handheld electronics, what is the negative electrode usually made of?",
+    "options": [
+     "Lithium cobalt oxide",
+     "Graphite",
+     "Aluminum",
+     "Glass"
+    ],
+    "answer": 1,
+    "why": "Handheld cells pair a graphite anode with a lithium cobalt oxide cathode."
+   },
+   {
+    "q": "What happens to the lithium ions during charging?",
+    "options": [
+     "They leave the battery",
+     "They stay at the positive electrode",
+     "They turn into electrons",
+     "They move to the negative electrode"
+    ],
+    "answer": 3,
+    "why": "Charging reverses the flow, sending ions back into the graphite."
+   },
+   {
+    "q": "What charging temperature range does the article give?",
+    "options": [
+     "5 to 45 degrees Celsius",
+     "Below 0 degrees Celsius",
+     "Above 50 degrees Celsius",
+     "Any, there are no limits"
+    ],
+    "answer": 0,
+    "why": "Charging should stay within 5 to 45 degrees Celsius."
+   }
+  ],
+  "order": 33,
+  "day": 12,
+  "share": true,
+  "cards": [
+   "A lithium-ion battery stores energy by moving lithium ions between two electrodes. In most handheld electronics the negative electrode is graphite and the positive one is lithium cobalt oxide. An electrolyte between them lets the ions travel, and a separator sits in the gap.",
+   "When the phone is running, lithium ions travel through the electrolyte from the negative electrode to the positive one, while electrons take the outside route through the phone's circuits, where the energy gets used.",
+   "Charging reverses the trip: the charger pushes electrons back, and the ions move to the negative electrode and tuck into the graphite. Because the ions rock back and forth, these are sometimes called rocking-chair batteries.",
+   "Heat matters. The article says charging should happen between 5 and 45 degrees Celsius, and that long exposure to heat shortens battery life. Even an unused cell slowly loses charge, typically 1.5 to 2 percent a month according to manufacturers. Li-ion cells were first sold in 1991."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 2
+  },
+  "image": {
+   "file": "img/iphone-3.jpg",
+   "alt": "Li ion battery from a laptop computer.",
+   "credit": "Kristoferb",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li_ion_laptop_battery.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "cannabis-3",
+  "topic": "world",
+  "subject": "Cannabis",
+  "title": "Cannabis law in the US, state and federal",
+  "body": [
+   "As of December 2026, according to a Wikipedia article revised on 9 December 2026, cannabis is legal for medical use in 42 of the 50 states and for recreational use in 24 states. This is a snapshot, and laws like these can change.",
+   "Federal law is different. The article says cannabis is generally classified as a Schedule I drug under the Controlled Substances Act, but federal law is generally not enforced against possession, growing or in-state sales where state law allows them. It also says the Department of Justice began a process in April 2024 to move cannabis to the less-restrictive Schedule III, and that an executive order dated December 18, 2025 sped that process up.",
+   "Hemp is handled separately. Products from hemp with less than 0.3% delta-9 THC, including CBD, are legal and unregulated at the federal level, though state rules and enforcement vary. For a recent example of state-level votes, recreational legalization was on the 2024 ballot in Florida, North Dakota and South Dakota, and it failed in all three."
+  ],
+  "takeaway": "Cannabis is legal in many states but generally still Schedule I under federal law, and the rules differ by place and can change.",
+  "source": {
+   "title": "Legality of cannabis by U.S. jurisdiction",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Legality_of_cannabis_by_U.S._jurisdiction",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1390437293, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0. Not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "As of the article's December 2026 revision, how many states allow recreational use?",
+    "options": [
+     "8",
+     "24",
+     "42",
+     "50"
+    ],
+    "answer": 1,
+    "why": "The article gives 24 states for recreational use and 42 for medical use."
+   },
+   {
+    "q": "How does the article describe cannabis under federal law?",
+    "options": [
+     "Generally Schedule I",
+     "Fully legal everywhere",
+     "Generally Schedule V",
+     "Only legal for adults over 25"
+    ],
+    "answer": 0,
+    "why": "It says cannabis is generally classified as Schedule I under the Controlled Substances Act."
+   },
+   {
+    "q": "What THC level separates federally legal hemp products from other cannabis, per the article?",
+    "options": [
+     "More than 5%",
+     "Exactly 1%",
+     "Less than 0.3% delta-9 THC",
+     "Any amount if sold online"
+    ],
+    "answer": 2,
+    "why": "Hemp-derived products with under 0.3% delta-9 THC are federally legal and unregulated."
+   }
+  ],
+  "order": 34,
+  "day": 12,
+  "share": true,
+  "cards": [
+   "As of December 2026, according to a Wikipedia article revised on 9 December 2026, cannabis is legal for medical use in 42 of the 50 states and for recreational use in 24 states. This is a snapshot, and laws like these can change. Federal law is different.",
+   "The article says cannabis is generally classified as a Schedule I drug under the Controlled Substances Act, but federal law is generally not enforced against possession, growing or in-state sales where state law allows them.",
+   "It also says the Department of Justice began a process in April 2024 to move cannabis to the less-restrictive Schedule III, and that an executive order dated December 18, 2025 sped that process up.",
+   "Hemp is handled separately. Products from hemp with less than 0.3% delta-9 THC, including CBD, are legal and unregulated at the federal level, though state rules and enforcement vary.",
+   "For a recent example of state-level votes, recreational legalization was on the 2024 ballot in Florida, North Dakota and South Dakota, and it failed in all three."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 1
+  },
+  "image": {
+   "file": "img/cannabis-3.jpg",
+   "alt": "Map showing legal status of cannabis in the United States. See: Legality of cannabis by U.S. jurisdiction.\n  Legal for recreational use\n  Le",
+   "credit": "Lokal_Profil",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Map_of_US_state_cannabis_laws.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "videogames-3",
+  "topic": "play",
+  "subject": "Video games",
+  "title": "GTA VI: where its release stands",
+  "body": [
+   "As of December 2026, the Wikipedia article on Grand Theft Auto VI (revision 1391388575) says the game is out. Rockstar Games released it on 19 November 2026 for the PlayStation 5 and Xbox Series X/S. It is the eighth main game in the series, following Grand Theft Auto V from 2013. Release details can change, so read this as a snapshot.",
+   "The road to that date had bumps. According to the article, the first trailer in December 2023 pointed to a 2025 release window. In May 2025 the game was delayed to 26 May 2026, and in November 2025 Rockstar delayed it again to 19 November 2026 so it could be polished further.",
+   "Platforms are the part most likely to shift. The article says no Windows release was scheduled as of November 2026, and that a PC port was officially confirmed in December 2026, though it also says Rockstar had not announced a date or system requirements. Anyone planning around a platform should check an official Rockstar source for the latest."
+  ],
+  "takeaway": "As of December 2026, one article lists Grand Theft Auto VI as released on 19 November 2026 for PS5 and Xbox, and details can change.",
+  "source": {
+   "title": "Grand Theft Auto VI",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1391388575, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "According to the article, on what date was Grand Theft Auto VI released?",
+    "options": [
+     "26 May 2026",
+     "5 December 2023",
+     "27 August 2026",
+     "19 November 2026"
+    ],
+    "answer": 3,
+    "why": "The article gives 19 November 2026, after two delays."
+   },
+   {
+    "q": "Which consoles did the article list for the release?",
+    "options": [
+     "PlayStation 4 and Switch",
+     "PlayStation 5 and Xbox Series X/S",
+     "Xbox One only",
+     "PlayStation 5 only"
+    ],
+    "answer": 1,
+    "why": "It says the game came out for PlayStation 5 and Xbox Series X/S."
+   },
+   {
+    "q": "Why should this lesson be read as a snapshot?",
+    "options": [
+     "The game was never released",
+     "Rockstar owns the article",
+     "The article has no date",
+     "Release details can change"
+    ],
+    "answer": 3,
+    "why": "Dates and platforms can shift, so the lesson is dated December 2026."
+   }
+  ],
+  "order": 35,
+  "day": 12,
+  "share": true,
+  "cards": [
+   "As of December 2026, the Wikipedia article on Grand Theft Auto VI (revision 1391388575) says the game is out. Rockstar Games released it on 19 November 2026 for the PlayStation 5 and Xbox Series X/S. It is the eighth main game in the series, following Grand Theft Auto V from 2013.",
+   "Release details can change, so read this as a snapshot. The road to that date had bumps. According to the article, the first trailer in December 2023 pointed to a 2025 release window.",
+   "In May 2025 the game was delayed to 26 May 2026, and in November 2025 Rockstar delayed it again to 19 November 2026 so it could be polished further. Platforms are the part most likely to shift.",
+   "The article says no Windows release was scheduled as of November 2026, and that a PC port was officially confirmed in December 2026, though it also says Rockstar had not announced a date or system requirements. Anyone planning around a platform should check an official Rockstar source for the latest."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 0
+  },
+  "image": {
+   "file": "img/videogames-3.jpg",
+   "alt": "Advertisement for the upcoming release of Grand Theft Auto 6 at Bloor-Yonge Station in Toronto",
+   "credit": "Dillan Payne",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:GTA_6_Advertisements_at_Bloor-Yonge_Station,_November_13_2026_(03).jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "beer-3",
+  "topic": "food",
+  "subject": "Beer",
+  "title": "What counts as one standard drink",
+  "body": [
+   "A bigger glass does not always mean more alcohol, because drinks differ in strength. In the United States, one standard drink holds about 14 grams of pure alcohol, which is about 0.6 fluid ounces. The size of the drink alone does not tell you how much alcohol is in it.",
+   "Here is what one standard drink looks like. It is 12 ounces of regular beer at about 5% alcohol by volume, or 5 ounces of table wine, or a 1.5-ounce shot of distilled spirits such as vodka or whiskey. Those three pours look nothing alike, yet they hold the same amount of alcohol.",
+   "Beer strength varies a lot. The page notes that some light beers have about 85% as much alcohol as regular beer, and some craft beers reach 10%. So a 12-ounce bottle at 10% alcohol by volume counts as two standard drinks. As the page points out, standard drink amounts help with following health guidelines, but they may not match the pours people actually get. Guidelines can change, so check the current page."
+  ],
+  "takeaway": "One U.S. standard drink is about 14 grams of pure alcohol, so a stronger beer in the same bottle can count as two.",
+  "source": {
+   "title": "What Is A Standard Drink?",
+   "publisher": "NIAAA",
+   "url": "https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://www.usa.gov/government-copyright",
+   "note": "Summarized from the page (updated December 2025), read 2026-12-13. United States figures. Not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "About how much pure alcohol is in one U.S. standard drink?",
+    "options": [
+     "5 grams",
+     "14 grams",
+     "28 grams",
+     "40 grams"
+    ],
+    "answer": 1,
+    "why": "One U.S. standard drink contains about 14 grams, or 0.6 fluid ounces, of pure alcohol."
+   },
+   {
+    "q": "How many standard drinks are in a 12-ounce bottle of beer at 10% alcohol by volume?",
+    "options": [
+     "One",
+     "Half",
+     "Three",
+     "Two"
+    ],
+    "answer": 3,
+    "why": "At 10% it holds twice the alcohol of a 5% bottle of the same size."
+   },
+   {
+    "q": "Which of these is one standard drink?",
+    "options": [
+     "A 5-ounce glass of table wine",
+     "A 12-ounce can of 10% beer",
+     "A 3-ounce shot of spirits",
+     "A 16-ounce glass of wine"
+    ],
+    "answer": 0,
+    "why": "Five ounces of table wine is listed as one standard drink."
+   }
+  ],
+  "order": 36,
+  "day": 13,
+  "share": true,
+  "cards": [
+   "A bigger glass does not always mean more alcohol, because drinks differ in strength. In the United States, one standard drink holds about 14 grams of pure alcohol, which is about 0.6 fluid ounces.",
+   "The size of the drink alone does not tell you how much alcohol is in it. Here is what one standard drink looks like.",
+   "It is 12 ounces of regular beer at about 5% alcohol by volume, or 5 ounces of table wine, or a 1.5-ounce shot of distilled spirits such as vodka or whiskey. Those three pours look nothing alike, yet they hold the same amount of alcohol.",
+   "Beer strength varies a lot. The page notes that some light beers have about 85% as much alcohol as regular beer, and some craft beers reach 10%. So a 12-ounce bottle at 10% alcohol by volume counts as two standard drinks.",
+   "As the page points out, standard drink amounts help with following health guidelines, but they may not match the pours people actually get. Guidelines can change, so check the current page."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 0
+  },
+  "image": {
+   "file": "img/beer-3.jpg",
+   "alt": "Graphic showing the size of United States standard drinks of different alcoholic beverages, each containing 14 grams or 18 ml of alcohol.",
+   "credit": "National Institutes of Health",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:NIH_standard_drink_comparison.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "marvel-3",
+  "topic": "pop",
+  "subject": "Marvel comics",
+  "title": "The Comics Code and a Spider-Man story",
+  "body": [
+   "In 1954, amid public worry about violence and horror in comics, publishers formed a trade group that created the Comics Code Authority. Its code was voluntary, but most distributors refused comics that lacked the seal. Among other rules, it said good must triumph over evil and banned the words \"horror\" and \"terror\" from titles.",
+   "The code was tested in 1971. A US government health agency asked Stan Lee for a story about drug abuse, and he wrote a three-part Spider-Man tale that showed drug use as dangerous and unglamorous. The code authority withheld its seal because the story showed narcotics. With his publisher's approval, Lee ran issues #96 to #98 without the seal. The story was well received, and the code was then revised to allow drug stories that treat addiction as a vicious habit.",
+   "The seal faded over time. According to the article, Marvel stopped submitting comics after the authority asked for changes to an X-Force issue in 2001, and set up its own rating system. By 2011 the trade group behind the code was described as defunct."
+  ],
+  "takeaway": "A voluntary 1954 code shaped American comics for decades, until a Spider-Man story in 1971 pushed it to change.",
+  "source": {
+   "title": "Comics Code Authority",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Comics_Code_Authority",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1388245056, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "Why did most publishers follow the Comics Code even though it was voluntary?",
+    "options": [
+     "The law required it",
+     "Readers demanded it",
+     "Most distributors would not carry comics without the seal",
+     "It paid publishers a fee"
+    ],
+    "answer": 2,
+    "why": "Distributors refused unsealed comics, which made the code a de facto rule."
+   },
+   {
+    "q": "What did Marvel do with the 1971 Spider-Man drug story?",
+    "options": [
+     "Ran it without the code seal",
+     "Cancelled it",
+     "Rewrote it as a Western",
+     "Sent it to DC"
+    ],
+    "answer": 0,
+    "why": "Lee ran issues #96 to #98 without the seal, with his publisher's approval."
+   },
+   {
+    "q": "What did Marvel do after the 2001 X-Force dispute?",
+    "options": [
+     "Joined the code board",
+     "Stopped publishing X-Men",
+     "Moved to a new distributor",
+     "Set up its own rating system"
+    ],
+    "answer": 3,
+    "why": "Marvel stopped submitting comics and set up its own rating system."
+   }
+  ],
+  "order": 37,
+  "day": 13,
+  "share": true,
+  "cards": [
+   "In 1954, amid public worry about violence and horror in comics, publishers formed a trade group that created the Comics Code Authority. Its code was voluntary, but most distributors refused comics that lacked the seal. Among other rules, it said good must triumph over evil and banned the words \"horror\" and \"terror\" from titles.",
+   "The code was tested in 1971. A US government health agency asked Stan Lee for a story about drug abuse, and he wrote a three-part Spider-Man tale that showed drug use as dangerous and unglamorous.",
+   "The code authority withheld its seal because the story showed narcotics. With his publisher's approval, Lee ran issues #96 to #98 without the seal. The story was well received, and the code was then revised to allow drug stories that treat addiction as a vicious habit.",
+   "The seal faded over time. According to the article, Marvel stopped submitting comics after the authority asked for changes to an X-Force issue in 2001, and set up its own rating system. By 2011 the trade group behind the code was described as defunct."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  },
+  "image": {
+   "file": "img/marvel-3.jpg",
+   "alt": "Comics Code Authority logo",
+   "credit": "Comics Code Authority",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Approved_by_the_Comics_Code_Authority.svg",
+   "fit": "contain"
+  }
+ },
+ {
+  "id": "football-3",
+  "topic": "play",
+  "subject": "Football (NFL)",
+  "title": "The forward pass was once against the rules",
+  "body": [
+   "Passing is central to football now, but for years it was illegal. People tried it anyway. According to one account of an 1876 Yale and Princeton game, Yale threw forward to a teammate. The referee reportedly tossed a coin over Princeton's protest and let the touchdown stand.",
+   "The push to change the rules followed the 1905 season, when the Chicago Tribune reported 19 players killed and 159 seriously injured. There were calls to outlaw the game, and President Theodore Roosevelt demanded reform. A rules committee made the forward pass legal on April 6, 1906. Reformers hoped to open up the game so that speed and skill counted for more than raw weight and force.",
+   "Early reaction was mixed. After the first games of 1906, the New York Times called long passes spectacular when done well, but risky and of doubtful use. Credit for the first legal pass is still argued. The article says most sources name Saint Louis University's Bradbury Robinson, but a recent finding points to Stephen Cobb of Bates College on September 22, 1906. Under today's rules, a pass must be thrown from behind the line of scrimmage, and only once per down."
+  ],
+  "takeaway": "The forward pass became legal in 1906 as part of an effort to make football safer, and who threw the first one is still debated.",
+  "source": {
+   "title": "Forward pass",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Forward_pass",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1385531848, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "In what year did the rules committee make the forward pass legal?",
+    "options": [
+     "1876",
+     "1906",
+     "1920",
+     "1966"
+    ],
+    "answer": 1,
+    "why": "The Rules Committee made it a legal play on April 6, 1906."
+   },
+   {
+    "q": "What helped push football to change its rules?",
+    "options": [
+     "A television contract",
+     "A dispute over the Super Bowl",
+     "Reports of many deaths and serious injuries in the 1905 season",
+     "A new rule about the clock"
+    ],
+    "answer": 2,
+    "why": "The Tribune reported 19 deaths and 159 serious injuries in 1905, and Roosevelt demanded reform."
+   },
+   {
+    "q": "Where must a forward pass be thrown from?",
+    "options": [
+     "Behind the line of scrimmage",
+     "Inside the end zone",
+     "Past the 10-yard line",
+     "From the sideline"
+    ],
+    "answer": 0,
+    "why": "A legal pass is thrown from behind the line of scrimmage, once per down."
+   }
+  ],
+  "order": 38,
+  "day": 13,
+  "share": true,
+  "cards": [
+   "Passing is central to football now, but for years it was illegal. People tried it anyway. According to one account of an 1876 Yale and Princeton game, Yale threw forward to a teammate. The referee reportedly tossed a coin over Princeton's protest and let the touchdown stand.",
+   "The push to change the rules followed the 1905 season, when the Chicago Tribune reported 19 players killed and 159 seriously injured. There were calls to outlaw the game, and President Theodore Roosevelt demanded reform.",
+   "A rules committee made the forward pass legal on April 6, 1906. Reformers hoped to open up the game so that speed and skill counted for more than raw weight and force.",
+   "Early reaction was mixed. After the first games of 1906, the New York Times called long passes spectacular when done well, but risky and of doubtful use. Credit for the first legal pass is still argued.",
+   "The article says most sources name Saint Louis University's Bradbury Robinson, but a recent finding points to Stephen Cobb of Bates College on September 22, 1906. Under today's rules, a pass must be thrown from behind the line of scrimmage, and only once per down."
+  ],
+  "inflow": {
+   "q": 1,
+   "after": 1
+  },
+  "image": {
+   "file": "img/football-3.jpg",
+   "alt": "Molosses vs Spartiates, March 10th, 2013.",
+   "credit": "Pierre-Yves Beaudouin",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20130310_-_Molosses_vs_Spartiates_-_024.jpg",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "ai-everyday-3",
+  "topic": "tech",
+  "subject": "AI in everyday life",
+  "title": "How an app guesses what you will like next",
+  "body": [
+   "When a streaming service builds you a playlist or a store shows \"you might also like\", a recommender system is at work. It is a tool that sorts through a large number of options and suggests the ones most likely to suit you, which can save you from choosing on your own.",
+   "Two main methods do the guessing. Collaborative filtering looks at what you have picked or rated before and at what other people with similar tastes picked. Content-based filtering looks at tags on the items themselves and suggests things with similar traits. Two early music services show the split. Last.fm compared your listening with other listeners. Pandora used a song's own attributes to start a station, then adjusted when you liked or disliked a track.",
+   "Each has a weak spot. The first needs plenty of information about you before it works well, which is called the cold start problem. The second needs little to begin but only suggests things close to the starting point. The article says most systems now mix several methods."
+  ],
+  "takeaway": "Recommendation tools guess your taste from what you and similar people did, or from item traits, and most mix both.",
+  "source": {
+   "title": "Recommender system",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Recommender_system",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1389263785, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What does collaborative filtering rely on?",
+    "options": [
+     "Your past choices and those of people with similar tastes",
+     "Only the length of each song",
+     "A human editor picking everything",
+     "Random guessing"
+    ],
+    "answer": 0,
+    "why": "It builds a model from your past behavior and similar users' decisions."
+   },
+   {
+    "q": "How did Pandora, in the lesson's example, start a station?",
+    "options": [
+     "By copying another listener's library",
+     "By using attributes of a song or artist",
+     "By asking for your age",
+     "By playing songs at random"
+    ],
+    "answer": 1,
+    "why": "Pandora used a song's properties, which is a content-based approach."
+   },
+   {
+    "q": "What is the cold start problem?",
+    "options": [
+     "A device that is too cold to run",
+     "Not enough information about a new user to recommend well",
+     "A song that starts too quietly",
+     "A slow download"
+    ],
+    "answer": 1,
+    "why": "With little data on a new user or item, collaborative systems cannot recommend accurately."
+   }
+  ],
+  "order": 39,
+  "day": 14,
+  "share": true,
+  "cards": [
+   "When a streaming service builds you a playlist or a store shows \"you might also like\", a recommender system is at work. It is a tool that sorts through a large number of options and suggests the ones most likely to suit you, which can save you from choosing on your own.",
+   "Two main methods do the guessing. Collaborative filtering looks at what you have picked or rated before and at what other people with similar tastes picked. Content-based filtering looks at tags on the items themselves and suggests things with similar traits.",
+   "Two early music services show the split. Last.fm compared your listening with other listeners. Pandora used a song's own attributes to start a station, then adjusted when you liked or disliked a track.",
+   "Each has a weak spot. The first needs plenty of information about you before it works well, which is called the cold start problem. The second needs little to begin but only suggests things close to the starting point. The article says most systems now mix several methods."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 3
+  }
+ },
+ {
+  "id": "musicpop-3",
+  "topic": "pop",
+  "subject": "Pop culture and music",
+  "title": "The record trick behind hip-hop: the breakbeat",
+  "body": [
+   "According to the Wikipedia article, hip-hop emerged in the early 1970s in New York City, with block parties in the Bronx at its center. DJs noticed that crowds got excited during the instrumental breaks of popular records, so they found ways to make those breaks longer. The extended breaks gave dancers and rappers room to perform.",
+   "The article credits DJ Kool Herc with a method of prolonging a break by crossfading between two copies of the same record. It says he first extended breaks at a back-to-school party hosted by his sister Cindy Campbell at 1520 Sedgwick Avenue in the Bronx on August 11, 1973, a date that the article says has been heavily promoted as the \"Birth of Hip-Hop.\"",
+   "Herc's method was rough, the article says. DJs such as Grand Wizzard Theodore, Jazzy Jay and Grandmaster Flash perfected it by cueing breaks in headphones. They called it needle dropping. When the first break ended, they switched to the second turntable and spun the first record back to the start of the break, so the break could last as long as they liked. These looped sections became known as a breakbeat. The article adds that the distorted sound of a record played in reverse became popular and grew into scratching."
+  ],
+  "takeaway": "Hip-hop grew from a DJ habit of looping the best part of a record, the breakbeat, which later led to techniques like scratching.",
+  "source": {
+   "title": "Hip-hop",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hip-hop",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1391161805, read 2026-12-13). Share-alike: this lesson text is also CC BY-SA 4.0."
+  },
+  "quiz": [
+   {
+    "q": "What did early hip-hop DJs extend with two copies of the same record?",
+    "options": [
+     "The vocals",
+     "The instrumental breaks",
+     "The opening intro",
+     "The final chorus"
+    ],
+    "answer": 1,
+    "why": "They noticed crowds loved the breaks and prolonged them by crossfading between two records."
+   },
+   {
+    "q": "Where did the article say the August 11, 1973 party took place?",
+    "options": [
+     "Brooklyn",
+     "Harlem",
+     "1520 Sedgwick Avenue in the Bronx",
+     "Queens"
+    ],
+    "answer": 2,
+    "why": "The party was in the rec room of that Bronx building."
+   },
+   {
+    "q": "What did the distorted sound of a reversed record develop into?",
+    "options": [
+     "Beatboxing",
+     "Sampling",
+     "Needle dropping",
+     "Scratching"
+    ],
+    "answer": 3,
+    "why": "The article says the reversed-record effect became trendy and evolved into scratching."
+   }
+  ],
+  "order": 40,
+  "day": 14,
+  "share": true,
+  "cards": [
+   "According to the Wikipedia article, hip-hop emerged in the early 1970s in New York City, with block parties in the Bronx at its center. DJs noticed that crowds got excited during the instrumental breaks of popular records, so they found ways to make those breaks longer. The extended breaks gave dancers and rappers room to perform.",
+   "The article credits DJ Kool Herc with a method of prolonging a break by crossfading between two copies of the same record.",
+   "It says he first extended breaks at a back-to-school party hosted by his sister Cindy Campbell at 1520 Sedgwick Avenue in the Bronx on August 11, 1973, a date that the article says has been heavily promoted as the \"Birth of Hip-Hop.\"",
+   "Herc's method was rough, the article says. DJs such as Grand Wizzard Theodore, Jazzy Jay and Grandmaster Flash perfected it by cueing breaks in headphones. They called it needle dropping.",
+   "When the first break ended, they switched to the second turntable and spun the first record back to the start of the break, so the break could last as long as they liked. These looped sections became known as a breakbeat.",
+   "The article adds that the distorted sound of a record played in reverse became popular and grew into scratching."
+  ],
+  "inflow": {
+   "q": 0,
+   "after": 0
+  },
+  "image": {
+   "file": "img/musicpop-3.jpg",
+   "alt": "Photo of the front of 1520 Sedgwick Avenue in the Western Bronx.(американска панелка) Kool Herc, generally credited as the originator of hip",
+   "credit": "Bigtimepeace",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:1520_Sedwick_Ave.,_Bronx,_New_York1.JPG",
+   "fit": "cover"
+  }
+ },
+ {
+  "id": "foodnutrition-3",
+  "topic": "food",
+  "subject": "Food and nutrition",
+  "title": "Four steps to avoid food poisoning",
+  "body": [
+   "The FDA says the US federal government estimates about 48 million cases of foodborne illness a year, or 1 in 6 Americans. It also estimates about 128,000 hospitalizations and 3,000 deaths. The page's advice comes down to four steps: clean, separate, cook and chill.",
+   "Cleaning means washing hands with warm water and soap for at least 20 seconds, and washing cutting boards and utensils with hot soapy water after each food. Separating means keeping raw meat, poultry, seafood and eggs away from other foods, with one cutting board for produce and another for raw meat.",
+   "Cooking is where people guess wrong. The page says color and texture are unreliable, and a food thermometer is the only way to be sure meat, poultry, seafood and egg products are safe. Poultry needs 165 F, ground meat 160 F, and steaks, chops and roasts of beef, pork, veal or lamb 145 F with a 3 minute rest. For chilling, keep the fridge at 40 F or below and refrigerate perishables within 2 hours. Never thaw food on the counter."
+  ],
+  "takeaway": "Clean, separate, cook and chill: use a food thermometer instead of judging by color, and refrigerate perishables within 2 hours.",
+  "source": {
+   "title": "Safe Food Handling",
+   "publisher": "FDA",
+   "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+   "license": "Public domain (US government work)",
+   "licenseUrl": "https://www.usa.gov/government-copyright",
+   "note": "Summarized from the page, read 2026-12-13. The page says its content was current as of 03/05/2024, so it is about two and a half years old and guidance can change. Not medical advice."
+  },
+  "quiz": [
+   {
+    "q": "What is the safe minimum internal temperature the page gives for poultry?",
+    "options": [
+     "145 F",
+     "160 F",
+     "165 F",
+     "180 F"
+    ],
+    "answer": 2,
+    "why": "Poultry needs 165 F."
+   },
+   {
+    "q": "How soon should perishables be refrigerated after cooking or buying, in normal conditions?",
+    "options": [
+     "Within 30 minutes",
+     "Within 2 hours",
+     "Within 4 hours",
+     "By the next morning"
+    ],
+    "answer": 1,
+    "why": "The page says within 2 hours, or 1 hour if it is above 90 F outside."
+   },
+   {
+    "q": "According to the page, what is the only way to be sure meat, poultry, seafood and egg products are safe?",
+    "options": [
+     "Using a food thermometer",
+     "Checking the color",
+     "Pressing on the texture",
+     "Smelling the food"
+    ],
+    "answer": 0,
+    "why": "Color and texture are unreliable; a food thermometer is the only way to ensure safety."
+   }
+  ],
+  "order": 41,
+  "day": 14,
+  "share": true,
+  "cards": [
+   "The FDA says the US federal government estimates about 48 million cases of foodborne illness a year, or 1 in 6 Americans. It also estimates about 128,000 hospitalizations and 3,000 deaths. The page's advice comes down to four steps: clean, separate, cook and chill.",
+   "Cleaning means washing hands with warm water and soap for at least 20 seconds, and washing cutting boards and utensils with hot soapy water after each food. Separating means keeping raw meat, poultry, seafood and eggs away from other foods, with one cutting board for produce and another for raw meat.",
+   "Cooking is where people guess wrong. The page says color and texture are unreliable, and a food thermometer is the only way to be sure meat, poultry, seafood and egg products are safe.",
+   "Poultry needs 165 F, ground meat 160 F, and steaks, chops and roasts of beef, pork, veal or lamb 145 F with a 3 minute rest. For chilling, keep the fridge at 40 F or below and refrigerate perishables within 2 hours. Never thaw food on the counter."
+  ],
+  "inflow": {
+   "q": 2,
+   "after": 2
+  }
+ },
+ {
   "id": "history-1",
   "topic": "history",
   "title": "The Rosetta Stone: one decree, three scripts",
@@ -277,7 +3235,7 @@
    }
   ],
   "day": 2,
-  "order": 3,
+  "order": 42,
   "subject": "History",
   "share": true,
   "cards": [
@@ -355,7 +3313,7 @@
    }
   ],
   "day": 2,
-  "order": 4,
+  "order": 43,
   "subject": "Health and wellbeing",
   "share": true,
   "cards": [
@@ -432,7 +3390,7 @@
    }
   ],
   "day": 2,
-  "order": 5,
+  "order": 44,
   "subject": "Logic and critical thinking",
   "share": true,
   "cards": [
@@ -509,7 +3467,7 @@
    }
   ],
   "day": 3,
-  "order": 6,
+  "order": 45,
   "subject": "Psychology",
   "share": true,
   "cards": [
@@ -577,7 +3535,7 @@
    }
   ],
   "day": 3,
-  "order": 7,
+  "order": 46,
   "subject": "Personal finance",
   "share": true,
   "cards": [
@@ -647,7 +3605,7 @@
    }
   ],
   "day": 3,
-  "order": 8,
+  "order": 47,
   "subject": "Science",
   "share": true,
   "cards": [
@@ -724,7 +3682,7 @@
    }
   ],
   "day": 4,
-  "order": 9,
+  "order": 48,
   "subject": "History",
   "share": true,
   "cards": [
@@ -802,7 +3760,7 @@
    }
   ],
   "day": 4,
-  "order": 10,
+  "order": 49,
   "subject": "Health and wellbeing",
   "share": true,
   "cards": [
@@ -879,7 +3837,7 @@
    }
   ],
   "day": 4,
-  "order": 11,
+  "order": 50,
   "subject": "Logic and critical thinking",
   "share": true,
   "cards": [
@@ -956,7 +3914,7 @@
    }
   ],
   "day": 5,
-  "order": 12,
+  "order": 51,
   "subject": "Psychology",
   "share": true,
   "cards": [
@@ -1023,7 +3981,7 @@
    }
   ],
   "day": 5,
-  "order": 13,
+  "order": 52,
   "subject": "Personal finance",
   "share": true,
   "cards": [
@@ -1091,7 +4049,7 @@
    }
   ],
   "day": 5,
-  "order": 14,
+  "order": 53,
   "subject": "Science",
   "share": true,
   "cards": [
@@ -1169,7 +4127,7 @@
    }
   ],
   "day": 6,
-  "order": 15,
+  "order": 54,
   "subject": "History",
   "share": true,
   "cards": [
@@ -1246,7 +4204,7 @@
    }
   ],
   "day": 6,
-  "order": 16,
+  "order": 55,
   "subject": "Health and wellbeing",
   "share": true,
   "cards": [
@@ -1323,7 +4281,7 @@
    }
   ],
   "day": 6,
-  "order": 17,
+  "order": 56,
   "subject": "Logic and critical thinking",
   "share": true,
   "cards": [
@@ -1400,7 +4358,7 @@
    }
   ],
   "day": 7,
-  "order": 18,
+  "order": 57,
   "subject": "Psychology",
   "share": true,
   "cards": [
@@ -1477,7 +4435,7 @@
    }
   ],
   "day": 7,
-  "order": 19,
+  "order": 58,
   "subject": "Personal finance",
   "share": true,
   "cards": [
@@ -1554,7 +4512,7 @@
    }
   ],
   "day": 7,
-  "order": 20,
+  "order": 59,
   "subject": "Science",
   "share": true,
   "cards": [
@@ -1631,7 +4589,7 @@
    }
   ],
   "day": 8,
-  "order": 21,
+  "order": 60,
   "subject": "History",
   "share": true,
   "cards": [
@@ -1708,7 +4666,7 @@
    }
   ],
   "day": 8,
-  "order": 22,
+  "order": 61,
   "subject": "Health and wellbeing",
   "share": true,
   "cards": [
@@ -1785,7 +4743,7 @@
    }
   ],
   "day": 8,
-  "order": 23,
+  "order": 62,
   "subject": "Logic and critical thinking",
   "share": true,
   "cards": [
@@ -1864,7 +4822,7 @@
    }
   ],
   "day": 9,
-  "order": 24,
+  "order": 63,
   "subject": "Psychology",
   "share": true,
   "cards": [
@@ -1941,7 +4899,7 @@
    }
   ],
   "day": 9,
-  "order": 25,
+  "order": 64,
   "subject": "Personal finance",
   "share": true,
   "cards": [
@@ -2018,7 +4976,7 @@
    }
   ],
   "day": 9,
-  "order": 26,
+  "order": 65,
   "subject": "Science",
   "share": true,
   "cards": [
@@ -2096,7 +5054,7 @@
    }
   ],
   "day": 10,
-  "order": 27,
+  "order": 66,
   "subject": "History",
   "share": true,
   "cards": [
@@ -2173,7 +5131,7 @@
    }
   ],
   "day": 10,
-  "order": 28,
+  "order": 67,
   "subject": "Health and wellbeing",
   "share": true,
   "cards": [
@@ -2241,7 +5199,7 @@
    }
   ],
   "day": 10,
-  "order": 29,
+  "order": 68,
   "subject": "Logic and critical thinking",
   "share": true,
   "cards": [
@@ -2318,7 +5276,7 @@
    }
   ],
   "day": 11,
-  "order": 30,
+  "order": 69,
   "subject": "Psychology",
   "share": true,
   "cards": [
@@ -2395,7 +5353,7 @@
    }
   ],
   "day": 11,
-  "order": 31,
+  "order": 70,
   "subject": "Personal finance",
   "share": true,
   "cards": [
@@ -2463,7 +5421,7 @@
    }
   ],
   "day": 11,
-  "order": 32,
+  "order": 71,
   "subject": "Science",
   "share": true,
   "cards": [
@@ -2532,7 +5490,7 @@
    }
   ],
   "day": 12,
-  "order": 33,
+  "order": 72,
   "subject": "History",
   "share": true,
   "cards": [
@@ -2610,7 +5568,7 @@
    }
   ],
   "day": 12,
-  "order": 34,
+  "order": 73,
   "subject": "Health and wellbeing",
   "share": true,
   "cards": [
@@ -2689,7 +5647,7 @@
    }
   ],
   "day": 12,
-  "order": 35,
+  "order": 74,
   "subject": "Logic and critical thinking",
   "share": true,
   "cards": [
@@ -2768,7 +5726,7 @@
    }
   ],
   "day": 13,
-  "order": 36,
+  "order": 75,
   "subject": "Psychology",
   "share": true,
   "cards": [
@@ -2846,7 +5804,7 @@
    }
   ],
   "day": 13,
-  "order": 37,
+  "order": 76,
   "subject": "Personal finance",
   "share": true,
   "cards": [
@@ -2915,7 +5873,7 @@
    }
   ],
   "day": 13,
-  "order": 38,
+  "order": 77,
   "subject": "Science",
   "share": true,
   "cards": [
@@ -2992,7 +5950,7 @@
    }
   ],
   "day": 14,
-  "order": 39,
+  "order": 78,
   "subject": "History",
   "share": true,
   "cards": [
@@ -3070,7 +6028,7 @@
    }
   ],
   "day": 14,
-  "order": 40,
+  "order": 79,
   "subject": "Health and wellbeing",
   "share": true,
   "cards": [
@@ -3147,7 +6105,7 @@
    }
   ],
   "day": 14,
-  "order": 41,
+  "order": 80,
   "subject": "Logic and critical thinking",
   "share": true,
   "cards": [
@@ -3231,7 +6189,7 @@
     "why": "The smell was paired with an upset stomach, so it now works as a conditioned cue."
    }
   ],
-  "order": 42,
+  "order": 81,
   "day": 15,
   "share": true,
   "cards": [
@@ -3309,7 +6267,7 @@
     "why": "Because technology gives great power to those who control it, he says the choice should not be left to technologists alone."
    }
   ],
-  "order": 43,
+  "order": 82,
   "day": 15,
   "share": true,
   "cards": [
@@ -3386,7 +6344,7 @@
     "why": "Its long life in scribal training suggests to some that it was a scholarly text."
    }
   ],
-  "order": 44,
+  "order": 83,
   "day": 15,
   "share": true,
   "cards": [
@@ -3464,7 +6422,7 @@
     "why": "It is an outside factor that could cause trouble for the business."
    }
   ],
-  "order": 45,
+  "order": 84,
   "day": 16,
   "share": true,
   "cards": [
@@ -3542,7 +6500,7 @@
     "why": "Lowering the volume, stepping away from the source or wearing earplugs prevents this kind of hearing loss."
    }
   ],
-  "order": 46,
+  "order": 85,
   "day": 16,
   "share": true,
   "cards": [
@@ -3620,7 +6578,7 @@
     "why": "Plaster dries in ten to twelve hours, leaving roughly seven to nine hours of good working time."
    }
   ],
-  "order": 47,
+  "order": 86,
   "day": 16,
   "share": true,
   "cards": [
@@ -3705,7 +6663,7 @@
     "why": "He says the power of learning is already there and needs to be turned the right way."
    }
   ],
-  "order": 48,
+  "order": 87,
   "day": 17,
   "share": true,
   "cards": [
@@ -3790,7 +6748,7 @@
     "why": "Only the income above $48,475, the top of the 12 percent bracket, falls in the 22 percent layer."
    }
   ],
-  "order": 49,
+  "order": 88,
   "day": 17,
   "share": true,
   "cards": [
@@ -3875,7 +6833,7 @@
     "why": "Held-back data stands in for the new cases the model will face."
    }
   ],
-  "order": 50,
+  "order": 89,
   "day": 17,
   "share": true,
   "cards": [
@@ -3953,7 +6911,7 @@
     "why": "Radar measures a car's speed from the shift in reflected waves."
    }
   ],
-  "order": 51,
+  "order": 90,
   "day": 18,
   "share": true,
   "cards": [
@@ -4031,7 +6989,7 @@
     "why": "Most people think they listen actively more than they really do."
    }
   ],
-  "order": 52,
+  "order": 91,
   "day": 18,
   "share": true,
   "cards": [
@@ -4107,7 +7065,7 @@
     "why": "Each writer gives their own view, so no all-knowing narrator is needed."
    }
   ],
-  "order": 53,
+  "order": 92,
   "day": 18,
   "share": true,
   "cards": [
@@ -4184,7 +7142,7 @@
     "why": "He says his scheme of Order gave him the most trouble."
    }
   ],
-  "order": 54,
+  "order": 93,
   "day": 19,
   "share": true,
   "cards": [
@@ -4263,7 +7221,7 @@
     "why": "More items than containers means at least one container must double up."
    }
   ],
-  "order": 55,
+  "order": 94,
   "day": 19,
   "share": true,
   "cards": [
@@ -4349,7 +7307,7 @@
     "why": "NCCIH suggests checking an instructor's training and not replacing medical care."
    }
   ],
-  "order": 56,
+  "order": 95,
   "day": 19,
   "share": true,
   "cards": [
@@ -4426,7 +7384,7 @@
     "why": "Bentley found most wrong answers came from errors in the exit conditions."
    }
   ],
-  "order": 57,
+  "order": 96,
   "day": 20,
   "share": true,
   "cards": [
@@ -4505,7 +7463,7 @@
     "why": "Naming a specific person took away the group-size delay."
    }
   ],
-  "order": 58,
+  "order": 97,
   "day": 20,
   "share": true,
   "cards": [
@@ -4582,7 +7540,7 @@
     "why": "Davies developed the idea independently in 1965 and gave it its name."
    }
   ],
-  "order": 59,
+  "order": 98,
   "day": 20,
   "share": true,
   "cards": [
@@ -4660,7 +7618,7 @@
     "why": "The historian Alfred W. Crosby named it in his 1972 book."
    }
   ],
-  "order": 60,
+  "order": 99,
   "day": 21,
   "share": true,
   "cards": [
@@ -4738,7 +7696,7 @@
     "why": "Most managers overestimate their BATNA and spend too little time researching real options."
    }
   ],
-  "order": 61,
+  "order": 100,
   "day": 21,
   "share": true,
   "cards": [
@@ -4807,7 +7765,7 @@
     "why": "Decay-causing bacteria turn sugars and starches into acid."
    }
   ],
-  "order": 62,
+  "order": 101,
   "day": 21,
   "share": true,
   "cards": [
@@ -4885,7 +7843,7 @@
     "why": "The double meaning of tondo turns praise of the circle into a jab at a slow person."
    }
   ],
-  "order": 63,
+  "order": 102,
   "day": 22,
   "share": true,
   "cards": [
@@ -4963,7 +7921,7 @@
     "why": "Geometers reach difficult conclusions through chains of simple, easy reasoning."
    }
   ],
-  "order": 64,
+  "order": 103,
   "day": 22,
   "share": true,
   "cards": [
@@ -5041,7 +7999,7 @@
     "why": "A mutual fund or ETF prospectus contains a standardized table of fees and expenses."
    }
   ],
-  "order": 65,
+  "order": 104,
   "day": 22,
   "share": true,
   "cards": [
@@ -5110,7 +8068,7 @@
     "why": "Next-word prediction pushes a model to give a guess even when it lacks the facts."
    }
   ],
-  "order": 66,
+  "order": 105,
   "day": 23,
   "share": true,
   "cards": [
@@ -5179,7 +8137,7 @@
     "why": "Some fish detect predators less well in more acidic water."
    }
   ],
-  "order": 67,
+  "order": 106,
   "day": 23,
   "share": true,
   "cards": [
@@ -5246,7 +8204,7 @@
     "why": "Asked immediately, the big request clashes with the precise first yes and is easy to turn down."
    }
   ],
-  "order": 68,
+  "order": 107,
   "day": 23,
   "share": true,
   "cards": [
@@ -5316,7 +8274,7 @@
     "why": "Masaoka Shiki named it at the end of the 19th century."
    }
   ],
-  "order": 69,
+  "order": 108,
   "day": 24,
   "share": true,
   "cards": [
@@ -5402,7 +8360,7 @@
     "why": "They chose longer sessions and reported more fatigue and lower concentration."
    }
   ],
-  "order": 70,
+  "order": 109,
   "day": 24,
   "share": true,
   "cards": [
@@ -5487,7 +8445,7 @@
     "why": "Fixing one date cuts the number of useful pairs, so the chance with 23 others is only about 6 percent."
    }
   ],
-  "order": 71,
+  "order": 110,
   "day": 24,
   "share": true,
   "cards": [
@@ -5572,7 +8530,7 @@
     "why": "The drop was modest, and the studies were short with a high risk of bias."
    }
   ],
-  "order": 72,
+  "order": 111,
   "day": 25,
   "share": true,
   "cards": [
@@ -5642,7 +8600,7 @@
     "why": "It compares how work grows, independent of any one machine's speed."
    }
   ],
-  "order": 73,
+  "order": 112,
   "day": 25,
   "share": true,
   "cards": [
@@ -5700,7 +8658,7 @@
     "why": "Readers kept reading the essays as sincere beliefs despite knowing the side was assigned."
    }
   ],
-  "order": 74,
+  "order": 113,
   "day": 25,
   "share": true,
   "cards": [
@@ -5785,7 +8743,7 @@
     "why": "It conceals the content, but details like when a message was sent stay visible."
    }
   ],
-  "order": 75,
+  "order": 114,
   "day": 26,
   "share": true,
   "cards": [
@@ -5863,7 +8821,7 @@
     "why": "Congress ordered the engrossed copy on July 19, and signing began on August 2."
    }
   ],
-  "order": 76,
+  "order": 115,
   "day": 26,
   "share": true,
   "cards": [
@@ -5948,7 +8906,7 @@
     "why": "The interviewer wants to hear what you did, why, and what else you could have done."
    }
   ],
-  "order": 77,
+  "order": 116,
   "day": 26,
   "share": true,
   "cards": [
@@ -6017,7 +8975,7 @@
     "why": "A systolic number from 130 to 139 counts as stage 1, even when the diastolic is under 80."
    }
   ],
-  "order": 78,
+  "order": 117,
   "day": 27,
   "share": true,
   "cards": [
@@ -6095,7 +9053,7 @@
     "why": "Just as red glass makes things look red, the blue air makes distant things look blue."
    }
   ],
-  "order": 79,
+  "order": 118,
   "day": 27,
   "share": true,
   "cards": [
@@ -6174,7 +9132,7 @@
     "why": "He says it is essential to picture opponents armed with a devil's advocate's best case."
    }
   ],
-  "order": 80,
+  "order": 119,
   "day": 27,
   "share": true,
   "cards": [
@@ -6253,7 +9211,7 @@
     "why": "Minimum payments usually will not clear the balance in time, so pay more and aim to finish early."
    }
   ],
-  "order": 81,
+  "order": 120,
   "day": 28,
   "share": true,
   "cards": [
@@ -6329,7 +9287,7 @@
     "why": "His Chinese room argument says passing does not show understanding."
    }
   ],
-  "order": 82,
+  "order": 121,
   "day": 28,
   "share": true,
   "cards": [
@@ -6407,7 +9365,7 @@
     "why": "True extremophiles thrive in harsh places; tardigrades only survive them for a time."
    }
   ],
-  "order": 83,
+  "order": 122,
   "day": 28,
   "share": true,
   "cards": [
@@ -6493,7 +9451,7 @@
     "why": "They are most effective together and tuned to what the audience values."
    }
   ],
-  "order": 84,
+  "order": 123,
   "day": 29,
   "share": true,
   "cards": [
@@ -6571,7 +9529,7 @@
     "why": "The narrator stays unnamed throughout."
    }
   ],
-  "order": 85,
+  "order": 124,
   "day": 29,
   "share": true,
   "cards": [
@@ -6649,7 +9607,7 @@
     "why": "The then-part should be a clear, short action, never the goal itself."
    }
   ],
-  "order": 86,
+  "order": 125,
   "day": 29,
   "share": true,
   "cards": [
@@ -6725,7 +9683,7 @@
     "why": "That reversal on combining groups is the defining feature."
    }
   ],
-  "order": 87,
+  "order": 126,
   "day": 30,
   "share": true,
   "cards": [
@@ -6803,7 +9761,7 @@
     "why": "Studies have not found MBSR to beat traditional cognitive behavioral therapy."
    }
   ],
-  "order": 88,
+  "order": 127,
   "day": 30,
   "share": true,
   "cards": [
@@ -6881,7 +9839,7 @@
     "why": "It is what you see when bytes are decoded with an encoding that does not match."
    }
   ],
-  "order": 89,
+  "order": 128,
   "day": 30,
   "share": true,
   "cards": [
@@ -6959,7 +9917,7 @@
     "why": "Handing routine choices to habit leaves attention for work that needs it."
    }
   ],
-  "order": 90,
+  "order": 129,
   "day": 31,
   "share": true,
   "cards": [
@@ -7038,7 +9996,7 @@
     "why": "SMS codes and one-time codes can be tricked out of people, unlike phishing-resistant FIDO authenticators."
    }
   ],
-  "order": 91,
+  "order": 130,
   "day": 31,
   "share": true,
   "cards": [
@@ -7116,7 +10074,7 @@
     "why": "The new army's core was the Tokyo police, mostly former samurai."
    }
   ],
-  "order": 92,
+  "order": 131,
   "day": 31,
   "share": true,
   "cards": [
@@ -7194,7 +10152,7 @@
     "why": "The SBA suggests a financial outlook for the next five years."
    }
   ],
-  "order": 93,
+  "order": 132,
   "day": 32,
   "share": true,
   "cards": [
@@ -7272,7 +10230,7 @@
     "why": "Confusion, fainting, a rapid heartbeat or rapid breathing can mean severe dehydration."
    }
   ],
-  "order": 94,
+  "order": 133,
   "day": 32,
   "share": true,
   "cards": [
@@ -7357,7 +10315,7 @@
     "why": "Unlike delicate indigo, Prussian blue held its color."
    }
   ],
-  "order": 95,
+  "order": 134,
   "day": 32,
   "share": true,
   "cards": [
@@ -7435,7 +10393,7 @@
     "why": "On this view the disagreement is verbal, not about what happened."
    }
   ],
-  "order": 96,
+  "order": 135,
   "day": 33,
   "share": true,
   "cards": [
@@ -7513,7 +10471,7 @@
     "why": "Benjamin Graham coined it in his 1949 book The Intelligent Investor."
    }
   ],
-  "order": 97,
+  "order": 136,
   "day": 33,
   "share": true,
   "cards": [
@@ -7592,7 +10550,7 @@
     "why": "Computation, algorithms and input data are the three named factors."
    }
   ],
-  "order": 98,
+  "order": 137,
   "day": 33,
   "share": true,
   "cards": [
@@ -7661,7 +10619,7 @@
     "why": "Intensity varies across the area around a quake, mostly with distance from the rupture."
    }
   ],
-  "order": 99,
+  "order": 138,
   "day": 34,
   "share": true,
   "cards": [
@@ -7739,7 +10697,7 @@
     "why": "An over-the-top first request makes the later smaller one feel less like a real concession."
    }
   ],
-  "order": 100,
+  "order": 139,
   "day": 34,
   "share": true,
   "cards": [
@@ -7752,6 +10710,15 @@
   "inflow": {
    "q": 1,
    "after": 2
+  },
+  "image": {
+   "file": "img/communication-4.jpg",
+   "alt": "Best Viewed Large \nesta foto es el ícono del Grupo Babel:  www.flickr.com/groups/babeltower\n\nfoto por Rufino Uribe",
+   "credit": "Rufino",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg",
+   "fit": "cover"
   }
  },
  {
@@ -7808,7 +10775,7 @@
     "why": "Only some few are to be chewed and digested."
    }
   ],
-  "order": 101,
+  "order": 140,
   "day": 34,
   "share": true,
   "cards": [
@@ -7887,7 +10854,7 @@
     "why": "Parkinson wrote it as satire, with a mock-scientific formula."
    }
   ],
-  "order": 102,
+  "order": 141,
   "day": 35,
   "share": true,
   "cards": [
@@ -7956,7 +10923,7 @@
     "why": "That formula gives 6,400 divided by 120, about 53.3, for the trip."
    }
   ],
-  "order": 103,
+  "order": 142,
   "day": 35,
   "share": true,
   "cards": [
@@ -8025,7 +10992,7 @@
     "why": "Reviews question the sample sizes and rate study quality low to moderate."
    }
   ],
-  "order": 104,
+  "order": 143,
   "day": 35,
   "share": true,
   "cards": [
@@ -8094,7 +11061,7 @@
     "why": "The syntax is fine, but the operation fails while the code runs."
    }
   ],
-  "order": 105,
+  "order": 144,
   "day": 36,
   "share": true,
   "cards": [
@@ -8161,7 +11128,7 @@
     "why": "New questions keep the object changing, which holds attention."
    }
   ],
-  "order": 106,
+  "order": 145,
   "day": 36,
   "share": true,
   "cards": [
@@ -8240,7 +11207,7 @@
     "why": "The predicted gap is 38 microseconds a day, which the system corrects for."
    }
   ],
-  "order": 107,
+  "order": 146,
   "day": 36,
   "share": true,
   "cards": [
@@ -8318,7 +11285,7 @@
     "why": "NASA started functioning on 1 October 1958, less than a year after Sputnik 1."
    }
   ],
-  "order": 108,
+  "order": 147,
   "day": 37,
   "share": true,
   "cards": [
@@ -8397,7 +11364,7 @@
     "why": "The SBA says corporations offer the strongest protection, at a higher cost to form."
    }
   ],
-  "order": 109,
+  "order": 148,
   "day": 37,
   "share": true,
   "cards": [
@@ -8473,7 +11440,7 @@
     "why": "Painkillers were considerably more effective when patients knew they were receiving them."
    }
   ],
-  "order": 110,
+  "order": 149,
   "day": 37,
   "share": true,
   "cards": [
@@ -8551,7 +11518,7 @@
     "why": "Blue shadows on snow inspired them to paint shadows with reflected sky blue."
    }
   ],
-  "order": 111,
+  "order": 150,
   "day": 38,
   "share": true,
   "cards": [
@@ -8636,7 +11603,7 @@
     "why": "A 2014 paper argued the setup is too extreme and unconnected to real moral situations."
    }
   ],
-  "order": 112,
+  "order": 151,
   "day": 38,
   "share": true,
   "cards": [
@@ -8715,7 +11682,7 @@
     "why": "The SEC and FINRA offer free databases of brokers' and advisers' disciplinary histories."
    }
   ],
-  "order": 113,
+  "order": 152,
   "day": 38,
   "share": true,
   "cards": [
@@ -8785,7 +11752,7 @@
     "why": "The most equitable algorithms also ranked among the most accurate."
    }
   ],
-  "order": 114,
+  "order": 153,
   "day": 39,
   "share": true,
   "cards": [
@@ -8870,7 +11837,7 @@
     "why": "The Sun is far more massive but so much farther away that its tidal force is a little under half the Moon's."
    }
   ],
-  "order": 115,
+  "order": 154,
   "day": 39,
   "share": true,
   "cards": [
@@ -8937,7 +11904,7 @@
     "why": "Like rain that falls too fast and runs off, ideas delivered too fast do not sink in."
    }
   ],
-  "order": 116,
+  "order": 155,
   "day": 39,
   "share": true,
   "cards": [
@@ -9023,7 +11990,7 @@
     "why": "The nymphs found a flower that bears his name."
    }
   ],
-  "order": 117,
+  "order": 156,
   "day": 40,
   "share": true,
   "cards": [
@@ -9101,7 +12068,7 @@
     "why": "He objects to spending that quiet half hour on newspapers."
    }
   ],
-  "order": 118,
+  "order": 157,
   "day": 40,
   "share": true,
   "cards": [
@@ -9180,7 +12147,7 @@
     "why": "The survival curve for 1851 falls below half before age 50."
    }
   ],
-  "order": 119,
+  "order": 158,
   "day": 40,
   "share": true,
   "cards": [
@@ -9258,7 +12225,7 @@
     "why": "The verse says no parent or relative will do as much as a well-directed mind."
    }
   ],
-  "order": 120,
+  "order": 159,
   "day": 41,
   "share": true,
   "cards": [
@@ -9334,7 +12301,7 @@
     "why": "The phase mismatch made the still radar look like it was moving, flooding the computer."
    }
   ],
-  "order": 121,
+  "order": 160,
   "day": 41,
   "share": true,
   "cards": [

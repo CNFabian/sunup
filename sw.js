@@ -1,4 +1,4 @@
-const V = "sunup-v3";
+const V = "sunup-v4";
 const SHELL = ["./", "index.html", "style.css", "app.js", "lessons.json", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then(async (c) => { await c.addAll(SHELL); const ls = await (await c.match("lessons.json")).json(); await Promise.allSettled(ls.filter((l) => l.image).map((l) => c.add(l.image.file))); }).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
