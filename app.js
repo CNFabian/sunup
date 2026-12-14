@@ -22,7 +22,7 @@ const addDays = (s, n) => { const d = new Date(s + "T12:00:00"); d.setDate(d.get
 
 let LESSONS = [], S, tab = "today", ctx = null;
 
-const fresh = () => ({ start: ymd(), perDay: 3, done: {}, sets: {}, review: {}, met: {}, count: {}, log: [] });
+const fresh = () => ({ start: ymd(), perDay: 3, done: {}, sets: {}, review: {}, met: {}, count: {}, log: [], ratings: {}, questions: [] });
 const load = () => { try { return Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY))); } catch { return fresh(); } };
 const save = () => localStorage.setItem(KEY, JSON.stringify(S));
 const byId = (id) => LESSONS.find((l) => l.id === id);
@@ -88,7 +88,7 @@ function chrome() {
   $("#top").replaceChildren(el("div", { class: "brand" }, "Sunup"), el("div", { class: "pill" }, el("span", {}, el("b", {}, String(n)), n === 1 ? " day streak" : " day streak")));
   const due = dueQs().length;
   $("#tabs").replaceChildren(...[["today", "Today"], ["review", "Review"], ["library", "Library"], ["me", "Progress"]].map(([k, label]) =>
-    el("button", { class: tab === k && (!ctx || ctx.mode === "rev") ? "on" : "", onclick: () => { tab = k; ctx = null; render(); }, "aria-label": label }, icon(k), label, k === "review" && due ? el("span", { class: "badge" }, String(due)) : null)));
+    el("button", { class: tab === k && (!ctx || ctx.mode === "rev") ? "on" : "", onclick: () => { tab = k; ctx = null; showRatings = false; render(); }, "aria-label": label }, icon(k), label, k === "review" && due ? el("span", { class: "badge" }, String(due)) : null)));
 }
 
 function chipFor(l) { const [name, v] = TOPICS[l.topic]; return el("span", { class: "chip", style: `--c:var(${v})` }, name); }
@@ -138,8 +138,8 @@ function go(d) {
   if (d > 0 && steps[ctx.i].t === "q" && ctx.picks[ctx.i] == null) return;
   const n = ctx.i + d;
   if (n < 0) return;
-  if (n >= steps.length) { finishLesson(l, ctx.right); ctx = { mode: "result", l, right: ctx.right, total: l.quiz.length }; render(); return; }
-  ctx.i = n; ctx.dir = d; ctx.picked = ctx.picks[n] ?? null; render();
+  if (n >= steps.length) { finishLesson(l, ctx.right); ctx = { mode: "rate", l, right: ctx.right, total: l.quiz.length }; render(); return; }
+  ctx.asking = false; ctx.asked = null; ctx.i = n; ctx.dir = d; ctx.picked = ctx.picks[n] ?? null; render();
 }
 
 const TTS = "speechSynthesis" in window;
@@ -192,7 +192,7 @@ function viewCards() {
       TTS ? el("button", { class: "ico listen" + (listenOn ? " on" : ""), "aria-pressed": String(listenOn), "aria-label": listenOn ? "Stop listening" : "Listen to this lesson", onclick: toggleListen }, icon("listen"), listenOn ? "Stop" : "Listen") : null),
     el("div", { class: "cv-goal" }, `Daily goal ${Math.min(n, S.perDay)} of ${S.perDay} lessons`, st ? `, ${st} day streak` : ""),
     el("div", { class: "cv-body " + (ctx.dir > 0 ? "fwd" : "bwd"), "data-i": String(i), ontouchstart: (e) => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; },
-      ontouchend: (e) => { const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) go(dx < 0 ? 1 : -1); } }, ...body),
+      ontouchend: (e) => { const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) go(dx < 0 ? 1 : -1); } }, ...body, askBlock(l, s)),
     el("div", { class: "cv-foot" }, i ? el("button", { class: "ico", "aria-label": "Previous card", onclick: () => go(-1) }, icon("back")) : null,
       el("button", { class: "btn", disabled: !answered, onclick: () => go(1) }, s.t === "hook" ? "Start" : !answered ? "Choose an answer" : last ? "Finish" : "Continue")));
 }
@@ -239,6 +239,7 @@ function viewMe() {
     el("div", { class: "stats" }, el("div", { class: "stat" }, el("b", {}, String(streak())), el("span", {}, "day streak")), el("div", { class: "stat" }, el("b", {}, String(done)), el("span", {}, "lessons done")), el("div", { class: "stat" }, el("b", {}, tot ? Math.round((ok / tot) * 100) + "%" : "0%"), el("span", {}, "quiz accuracy"))),
     el("div", { class: "card" }, el("b", {}, "Last 7 days"), el("div", { class: "week" }, ...days)),
     el("div", { class: "card set" }, el("label", {}, "Daily goal", goalSel)),
+    ratingsCard(),
     el("button", { class: "btn ghost", onclick: exportLog }, "Download progress log"),
     el("p", { class: "sub" }, "Everything is stored on this device only. Sources and licenses are listed on every lesson."),
     el("button", { class: "back", onclick: () => { if (confirm("Erase all progress on this device?")) { localStorage.removeItem(KEY); S = load(); render(); } } }, "Erase progress")];
@@ -251,10 +252,12 @@ function exportLog() {
 function render() {
   chrome();
   let v;
-  document.body.classList.toggle("focus", !!ctx && ctx.mode === "cards");
+  document.body.classList.toggle("focus", !!ctx && (ctx.mode === "cards" || ctx.mode === "rate"));
   if (ctx && ctx.mode === "cards") v = viewCards();
+  else if (ctx && ctx.mode === "rate") v = viewRate();
   else if (ctx && ctx.mode === "result") v = viewResult();
   else if (tab === "review") v = viewReview();
+  else if (tab === "me" && showRatings) v = viewRatings();
   else v = { today: viewToday, library: viewLibrary, me: viewMe }[tab]();
   const prev = document.querySelector(".cv-body"), keep = prev ? [prev.dataset.i, prev.scrollTop] : null;
   $("#view").replaceChildren(...[v].flat());

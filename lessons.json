@@ -5,8 +5,8 @@
   "title": "When what you do clashes with what you believe",
   "body": [
    "Cognitive dissonance is the uncomfortable feeling that comes when two things you hold in mind do not fit together, such as a belief and an action. Leon Festinger proposed the idea in the 1950s. His point was that people want to feel consistent inside, so a clash pushes them to fix it. They might change a belief, explain the problem away, or avoid information that makes it worse.",
-   "In a well-known 1959 experiment, Festinger and Carlsmith had students spend an hour on a dull peg-turning task. Each was then asked to tell the next person it was fun. Some were paid $1 for this and some $20. Afterward, the $1 group rated the task more positively than the $20 group did.",
-   "The explanation is about justification. The $20 group had an obvious reason for saying the task was fun. The $1 group did not, so they quietly adjusted their own opinion to match what they had said. The article adds that a rival theory, self-perception, makes the same prediction, but only dissonance theory predicts real psychological distress."
+   "Festinger and Carlsmith's 1959 experiment: students spent an hour on a dull peg-turning task, then were paid $1 or $20 to tell the next person it was fun. Afterward all rated the task from -5 (dull and boring) to +5 (interesting and enjoyable). The $1 group rated it higher: +1.35, against -0.05 for the $20 group. The why comes next.",
+   "So less pay led to a more positive view. The $20 was reason enough to say the task was fun, so nothing inside had to change. The $1 was not, so they shifted their own view to match what they had said. A rival theory, self-perception, makes the same prediction, but only dissonance theory predicts real psychological distress."
   ],
   "takeaway": "When your behavior and your beliefs disagree, you often change the belief to ease the discomfort, especially if you have no other excuse.",
   "source": {
@@ -15,7 +15,7 @@
    "url": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "note": "Rewritten in the app's own words and shortened from the article (revision 1387338351, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0."
+   "note": "Rewritten in the app's own words and shortened from the article (revision 1387338351, read 2026-12-07). Share-alike: this lesson text is also CC BY-SA 4.0. Experiment scores and the rating scale come from the original paper (Festinger and Carlsmith, 1959, public domain, psychclassics.yorku.ca/Festinger)."
   },
   "quiz": [
    {
@@ -59,8 +59,8 @@
   "cards": [
    "Cognitive dissonance is the uncomfortable feeling that comes when two things you hold in mind do not fit together, such as a belief and an action.",
    "Leon Festinger proposed the idea in the 1950s. His point was that people want to feel consistent inside, so a clash pushes them to fix it. They might change a belief, explain the problem away, or avoid information that makes it worse.",
-   "In a well-known 1959 experiment, Festinger and Carlsmith had students spend an hour on a dull peg-turning task. Each was then asked to tell the next person it was fun. Some were paid $1 for this and some $20. Afterward, the $1 group rated the task more positively than the $20 group did. The explanation is about justification.",
-   "The $20 group had an obvious reason for saying the task was fun. The $1 group did not, so they quietly adjusted their own opinion to match what they had said. The article adds that a rival theory, self-perception, makes the same prediction, but only dissonance theory predicts real psychological distress."
+   "Festinger and Carlsmith's 1959 experiment: students spent an hour on a dull peg-turning task, then were paid $1 or $20 to tell the next person it was fun. Afterward all rated the task from -5 (dull and boring) to +5 (interesting and enjoyable). The $1 group rated it higher: +1.35, against -0.05 for the $20 group. The why comes next.",
+   "So less pay led to a more positive view. The $20 was reason enough to say the task was fun, so nothing inside had to change. The $1 was not, so they shifted their own view to match what they had said. A rival theory, self-perception, makes the same prediction, but only dissonance theory predicts real psychological distress."
   ],
   "inflow": {
    "q": 0,
