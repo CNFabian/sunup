@@ -1,5 +1,5 @@
-const V = "sunup-v5";
-const SHELL = ["./", "index.html", "style.css", "app.js", "ratings.js", "lessons.json", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png"];
+const V = "sunup-v6";
+const SHELL = ["./", "index.html", "style.css", "app.js", "ratings.js", "lessons.json", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-192.png", "icon-512.png", "audio/music.m4a", "audio/welcome.m4a", "audio/morning.m4a", "audio/afternoon.m4a", "audio/evening.m4a"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then(async (c) => { await c.addAll(SHELL); const ls = await (await c.match("lessons.json")).json(); await Promise.allSettled(ls.filter((l) => l.image).map((l) => c.add(l.image.file))); }).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", (e) => {

@@ -67,6 +67,87 @@ function grade(key, ok) {
   save();
 }
 
+const SK = "sunup.sound.v1", LV = { idle: 0.14, duck: 0.04 };
+const CLIPS = ["music", "welcome", "morning", "afternoon", "evening"];
+const loadSnd = () => { try { return Object.assign({ music: true, voice: true, muted: false, seen: false, welcomed: false }, JSON.parse(localStorage.getItem(SK))); } catch { return { music: true, voice: true, muted: false, seen: false, welcomed: false }; } };
+const saveSnd = () => localStorage.setItem(SK, JSON.stringify(SND));
+let SND = loadSnd();
+const AUD = { ac: null, gain: null, mEl: null, vEl: null, on: false, ready: false, failed: false, lstn: false, urls: {} };
+window.sunupSound = AUD;
+
+async function preloadAudio() {
+  try {
+    await Promise.all(CLIPS.map(async (k) => { const r = await fetch(`audio/${k}.m4a`); if (!r.ok) throw new Error(k); AUD.urls[k] = URL.createObjectURL(new Blob([await r.arrayBuffer()], { type: "audio/mp4" })); }));
+    AUD.ready = true;
+  } catch { AUD.failed = true; }
+  paintGate();
+}
+
+function duck() {
+  if (!AUD.on) return;
+  const talking = AUD.lstn || (!AUD.vEl.paused && !AUD.vEl.ended);
+  AUD.gain.gain.setTargetAtTime(talking ? LV.duck : LV.idle, AUD.ac.currentTime, 0.2);
+}
+function applySound() {
+  if (!AUD.on) return;
+  const live = !SND.muted && !document.hidden;
+  if (live && SND.music) AUD.mEl.play().catch(() => {}); else AUD.mEl.pause();
+  if (!(live && SND.voice)) AUD.vEl.pause();
+  duck();
+}
+function greet(force) {
+  if (!AUD.on) return;
+  const h = new Date().getHours(), k = force || (!SND.welcomed ? "welcome" : h < 12 ? "morning" : h < 18 ? "afternoon" : "evening");
+  AUD.vEl.src = AUD.urls[k];
+  AUD.vEl.play().catch(() => {});
+  if (k === "welcome") { SND.welcomed = true; saveSnd(); }
+}
+function unlock() {
+  if (AUD.on || !AUD.ready) return;
+  const Ctx = window.AudioContext || window.webkitAudioContext;
+  AUD.ac = new Ctx(); AUD.ac.resume();
+  AUD.mEl = Object.assign(new Audio(AUD.urls.music), { loop: true });
+  AUD.vEl = new Audio();
+  AUD.gain = AUD.ac.createGain(); AUD.gain.gain.value = LV.idle;
+  AUD.ac.createMediaElementSource(AUD.mEl).connect(AUD.gain).connect(AUD.ac.destination);
+  for (const ev of ["playing", "pause", "ended", "error"]) AUD.vEl.addEventListener(ev, duck);
+  AUD.on = true; SND.seen = true; saveSnd();
+  applySound();
+  if (SND.voice && !SND.muted && !listenOn && !(ctx && ctx.mode === "cards")) greet();
+  paintGate();
+}
+const onTap = (e) => { if (!(e.target.closest && e.target.closest("[data-mute],[data-nosound]"))) unlock(); };
+document.addEventListener("click", onTap, true);
+document.addEventListener("keydown", onTap, true);
+document.addEventListener("visibilitychange", () => { if (AUD.on && !document.hidden) AUD.ac.resume(); applySound(); });
+
+function paintGate() {
+  const g = $("#gate"), want = !AUD.on && !AUD.failed && !SND.muted && (SND.music || SND.voice);
+  g.className = want ? (SND.seen ? "hint" : "splash") : "";
+  if (!want) return g.replaceChildren();
+  if (SND.seen) return g.replaceChildren(el("span", {}, AUD.ready ? "Tap anywhere to start the sound" : "Getting the sound ready"));
+  g.replaceChildren(el("img", { src: "icon.svg", alt: "", width: "96", height: "96" }), el("h1", {}, "Sunup"), el("p", { class: "sub" }, "A few short lessons a day."),
+    el("button", { class: "btn", disabled: !AUD.ready }, AUD.ready ? "Tap to begin" : "Getting ready"),
+    el("button", { class: "back", "data-nosound": "1", onclick: () => { SND.music = SND.voice = false; SND.seen = true; saveSnd(); paintGate(); } }, "Continue without sound"),
+    el("p", { class: "sub" }, "Music and a spoken welcome. You can switch both off in Progress."));
+}
+const soundOn = () => SND.music || SND.voice;
+const muteLabel = () => (SND.muted ? "Unmute music and narrator" : "Mute music and narrator");
+function muteBtn() { return el("button", { class: "ico mute" + (SND.muted ? " on" : ""), "data-mute": "1", "aria-pressed": String(SND.muted), "aria-label": muteLabel(), onclick: toggleMute }, icon(SND.muted ? "mute" : "sound")); }
+function toggleMute() {
+  SND.muted = !SND.muted; saveSnd();
+  if (!SND.muted) unlock();
+  applySound(); paintGate();
+  document.querySelectorAll(".mute").forEach((b) => { b.classList.toggle("on", SND.muted); b.setAttribute("aria-pressed", String(SND.muted)); b.setAttribute("aria-label", muteLabel()); b.replaceChildren(icon(SND.muted ? "mute" : "sound")); });
+}
+const switchRow = (label, hint, key) => el("div", { class: "swrow" }, el("div", { class: "grow" }, el("b", {}, label), el("div", { class: "sub" }, hint)),
+  el("button", { class: "sw" + (SND[key] ? " on" : ""), role: "switch", "aria-checked": String(SND[key]), "aria-label": label, onclick: (e) => { SND[key] = !SND[key]; saveSnd(); e.currentTarget.classList.toggle("on", SND[key]); e.currentTarget.setAttribute("aria-checked", String(SND[key])); applySound(); paintGate(); chrome(); } }, el("i")));
+const soundCard = () => el("div", { class: "card sound" }, el("b", {}, "Sound"),
+  switchRow("Music", "A soft loop under the app.", "music"), switchRow("Narrator", "A spoken welcome when you open the app.", "voice"),
+  AUD.failed ? el("p", { class: "sub" }, "The sound files could not be loaded, so the app is silent for now.") : el("button", { class: "btn ghost", onclick: () => greet("welcome") }, "Hear the welcome again"),
+  el("div", { class: "src" }, "Music: “Easy Lemon” by Kevin MacLeod (", el("a", { href: "https://incompetech.com", target: "_blank", rel: "noopener" }, "incompetech.com"), "), licensed under Creative Commons: By Attribution 4.0 (", el("a", { href: "https://creativecommons.org/licenses/by/4.0/", target: "_blank", rel: "noopener" }, "creativecommons.org/licenses/by/4.0"), "). Looped and shortened to mono for this app.",
+    el("div", {}, "Narrator: the Kokoro voice, rendered ahead of time and saved with the app. Nothing is spoken by a server.")));
+
 function icon(name) {
   const p = {
     today: "M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4M8 12a4 4 0 1 0 8 0 4 4 0 0 0-8 0",
@@ -76,6 +157,8 @@ function icon(name) {
     listen: "M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13",
     close: "M6 6l12 12M18 6 6 18",
     back: "M15 5l-7 7 7 7",
+    sound: "M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z",
+    mute: "M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM3 3l18 18",
   }[name];
   const s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true");
@@ -85,7 +168,7 @@ function icon(name) {
 
 function chrome() {
   const n = streak();
-  $("#top").replaceChildren(el("div", { class: "brand" }, "Sunup"), el("div", { class: "pill" }, el("span", {}, el("b", {}, String(n)), n === 1 ? " day streak" : " day streak")));
+  $("#top").replaceChildren(el("div", { class: "brand" }, "Sunup"), el("div", { class: "pill" }, el("span", {}, el("b", {}, String(n)), " day streak"), soundOn() ? muteBtn() : null));
   const due = dueQs().length;
   $("#tabs").replaceChildren(...[["today", "Today"], ["review", "Review"], ["library", "Library"], ["me", "Progress"]].map(([k, label]) =>
     el("button", { class: tab === k && (!ctx || ctx.mode === "rev") ? "on" : "", onclick: () => { tab = k; ctx = null; showRatings = false; render(); }, "aria-label": label }, icon(k), label, k === "review" && due ? el("span", { class: "badge" }, String(due)) : null)));
@@ -106,7 +189,7 @@ const mins = (l) => Math.max(1, Math.round(l.body.join(" ").split(/\s+/).length 
 function lessonCard(l) {
   const d = S.done[l.id];
   return el("button", { class: "card lesson-card", onclick: () => openLesson(l) },
-    el("div", { class: "row" }, l.image ? el("img", { class: "thumb", src: l.image.file, alt: "", loading: "lazy" }) : null, el("div", { class: "grow" }, chipFor(l), el("h3", {}, l.title), el("div", { class: "meta" }, `${l.subject ? l.subject + ", " : ""}${l.cards.length} cards, ${l.quiz.length} questions, about ${mins(l)} min`, d ? `, last score ${d.right}/${d.total}` : "")),
+    el("div", { class: "row" }, l.image ? el("img", { class: "thumb", src: l.image.file, alt: "", loading: "lazy" }) : el("div", { class: "thumb art", style: `--c:var(${TOPICS[l.topic][1]})` }), el("div", { class: "grow" }, chipFor(l), el("h3", {}, l.title), el("div", { class: "meta" }, `${l.subject ? l.subject + ", " : ""}${l.cards.length} cards, ${l.quiz.length} questions, about ${mins(l)} min`, d ? `, last score ${d.right}/${d.total}` : "")),
       el("div", { class: "done-mark" + (d && d.date === ymd() ? " on" : "") }, "✓")));
 }
 
@@ -139,7 +222,24 @@ function go(d) {
   const n = ctx.i + d;
   if (n < 0) return;
   if (n >= steps.length) { finishLesson(l, ctx.right); ctx = { mode: "rate", l, right: ctx.right, total: l.quiz.length }; render(); return; }
-  ctx.asking = false; ctx.asked = null; ctx.i = n; ctx.dir = d; ctx.picked = ctx.picks[n] ?? null; render();
+  ctx.asking = false; ctx.asked = null; ctx.i = n; ctx.dir = d; ctx.picked = ctx.picks[n] ?? null; swap(d);
+}
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+function swap(d) {
+  document.querySelectorAll(".cv-ghost").forEach((g) => g.remove());
+  const old = !calm.matches && document.querySelector(".cv-body");
+  const box = old && old.getBoundingClientRect(), ghost = old && old.cloneNode(true);
+  render();
+  const cur = document.querySelector(".cv-body"), cv = document.querySelector(".cv");
+  if (!ghost || !cur || !cv) return;
+  const at = cv.getBoundingClientRect();
+  ghost.classList.add("cv-ghost");
+  Object.assign(ghost.style, { top: box.top - at.top + "px", left: box.left - at.left + "px", width: box.width + "px", height: box.height + "px" });
+  ghost.removeAttribute("data-i");
+  cv.append(ghost);
+  ghost.querySelectorAll(".pic").forEach((x) => { x.style.visibility = "hidden"; });
+  ghost.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 80, easing: "linear", fill: "forwards" }).onfinish = () => ghost.remove();
+  [...cur.children].filter((c) => !c.matches(".pic")).forEach((c) => c.animate([{ opacity: 0, transform: `translateX(${14 * d}px)` }, { opacity: 1, transform: "none" }], { duration: 220, delay: 100, easing: "cubic-bezier(.3,.7,.2,1)", fill: "backwards" }));
 }
 
 const TTS = "speechSynthesis" in window;
@@ -156,7 +256,9 @@ function stepText() {
 function speak() {
   const tok = ++speakTok, i = ctx.i, u = new SpeechSynthesisUtterance(stepText());
   u.lang = "en-US";
-  u.onend = () => { if (tok === speakTok && ctx && ctx.mode === "cards" && listenOn && ctx.i === i && ctx.steps[i].t !== "q") go(1); };
+  u.onstart = () => { AUD.lstn = true; duck(); };
+  u.onerror = () => { if (tok === speakTok) { AUD.lstn = false; duck(); } };
+  u.onend = () => { if (tok === speakTok) { AUD.lstn = false; duck(); } if (tok === speakTok && ctx && ctx.mode === "cards" && listenOn && ctx.i === i && ctx.steps[i].t !== "q") go(1); };
   speechSynthesis.cancel();
   speechSynthesis.speak(u);
 }
@@ -178,7 +280,7 @@ function goalRing() {
 function viewCards() {
   const { l, steps, i } = ctx, s = steps[i], last = i === steps.length - 1, [name, cv] = TOPICS[l.topic];
   const nq = steps.filter((x) => x.t === "q").length, n = S.count[ymd()] || 0, st = streak();
-  const pic = (big) => l.image ? el("div", { class: "pic" + (big ? " big" : "") + (l.image.fit === "contain" ? " contain" : "") }, el("img", { src: l.image.file, alt: l.image.alt, style: `object-position:50% ${[35, 60, 20][i % 3]}%` })) : el("div", { class: "pic none" + (big ? " big" : "") });
+  const pic = (big) => l.image ? el("div", { class: "pic" + (big ? " big" : "") + (l.image.fit === "contain" ? " contain" : "") }, el("img", { src: l.image.file, alt: l.image.alt, onerror: (e) => e.target.parentNode.remove() })) : big ? el("div", { class: "pic art big", role: "img", "aria-label": `${name} lesson` }) : null;
   let body;
   if (s.t === "hook") body = [pic(true), chipFor(l), el("h1", {}, l.title), el("p", { class: "sub" }, `${l.cards.length} ideas, ${nq} questions, about ${mins(l)} min`)];
   else if (s.t === "idea") body = [pic(false), el("div", { class: "lab" }, `Idea ${s.n + 1} of ${l.cards.length}`), el("p", { class: "idea" }, s.text)];
@@ -189,6 +291,7 @@ function viewCards() {
     el("div", { class: "cv-top" },
       el("button", { class: "ico", "aria-label": "Close lesson", onclick: leave }, icon("close")),
       el("div", { class: "segs", role: "progressbar", "aria-label": "Lesson progress", "aria-valuemin": "1", "aria-valuemax": String(steps.length), "aria-valuenow": String(i + 1) }, ...steps.map((_, k) => el("i", { class: k < i ? "done" : k === i ? "cur" : "" }))),
+      soundOn() ? muteBtn() : null,
       TTS ? el("button", { class: "ico listen" + (listenOn ? " on" : ""), "aria-pressed": String(listenOn), "aria-label": listenOn ? "Stop listening" : "Listen to this lesson", onclick: toggleListen }, icon("listen"), listenOn ? "Stop" : "Listen") : null),
     el("div", { class: "cv-goal" }, `Daily goal ${Math.min(n, S.perDay)} of ${S.perDay} lessons`, st ? `, ${st} day streak` : ""),
     el("div", { class: "cv-body " + (ctx.dir > 0 ? "fwd" : "bwd"), "data-i": String(i), ontouchstart: (e) => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; },
@@ -239,6 +342,7 @@ function viewMe() {
     el("div", { class: "stats" }, el("div", { class: "stat" }, el("b", {}, String(streak())), el("span", {}, "day streak")), el("div", { class: "stat" }, el("b", {}, String(done)), el("span", {}, "lessons done")), el("div", { class: "stat" }, el("b", {}, tot ? Math.round((ok / tot) * 100) + "%" : "0%"), el("span", {}, "quiz accuracy"))),
     el("div", { class: "card" }, el("b", {}, "Last 7 days"), el("div", { class: "week" }, ...days)),
     el("div", { class: "card set" }, el("label", {}, "Daily goal", goalSel)),
+    soundCard(),
     ratingsCard(),
     el("button", { class: "btn ghost", onclick: exportLog }, "Download progress log"),
     el("p", { class: "sub" }, "Everything is stored on this device only. Sources and licenses are listed on every lesson."),
@@ -266,7 +370,7 @@ function render() {
   if (cur && keep && keep[0] === cur.dataset.i) cur.scrollTop = keep[1];
   const why = document.querySelector(".cv .why");
   if (why) why.scrollIntoView({ block: "nearest" });
-  if (TTS) { if (ctx && ctx.mode === "cards" && listenOn) speak(); else speechSynthesis.cancel(); }
+  if (TTS) { if (ctx && ctx.mode === "cards" && listenOn) speak(); else { speechSynthesis.cancel(); AUD.lstn = false; duck(); } }
   const on = document.querySelector(".f.on");
   if (on) on.parentElement.scrollLeft = Math.max(0, on.offsetLeft - 20);
 }
@@ -278,5 +382,7 @@ addEventListener("pagehide", () => { if (TTS) speechSynthesis.cancel(); });
   S = load();
   LESSONS = await (await fetch("lessons.json")).json();
   render();
+  paintGate();
+  preloadAudio();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
